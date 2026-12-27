@@ -1,0 +1,11 @@
+---
+import Page from '../layouts/Page.astro';
+Astro.response.status = 404;
+---
+<Page title="Página não encontrada: civic.tec.br">
+  <main class="message" id="content" tabindex="-1">
+    <h1>Página não encontrada</h1>
+    <p>O endereço pode ter mudado ou o projeto pode ter saído do mapa.</p>
+    <a class="button" href="/">Ir para o início</a>
+  </main>
+</Page>

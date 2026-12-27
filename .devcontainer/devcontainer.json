@@ -1,0 +1,44 @@
+{
+  "name": "${localWorkspaceFolderBasename} sandbox",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "args": {
+      "TZ": "America/Sao_Paulo",
+      "CLAUDE_CODE_VERSION": "latest"
+    }
+  },
+  // Firewall (see init-firewall.sh). To run without it, delete "runArgs" and "postStartCommand" / "waitFor".
+  "runArgs": [
+    "--cap-add=NET_ADMIN",
+    "--cap-drop=NET_RAW"
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "anthropic.claude-code"
+      ],
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "zsh",
+        "terminal.integrated.profiles.linux": {
+          "bash": { "path": "bash", "icon": "terminal-bash" },
+          "zsh": { "path": "zsh" }
+        }
+      }
+    }
+  },
+  "remoteUser": "node",
+  // Per-repo volumes: login, git identity and token never cross between repos.
+  "mounts": [
+    "source=${localWorkspaceFolderBasename}-claude,target=/home/node/.claude,type=volume",
+    "source=${localWorkspaceFolderBasename}-git,target=/home/node/.git-store,type=volume"
+  ],
+  "containerEnv": {
+    "NODE_OPTIONS": "--max-old-space-size=4096",
+    "CLAUDE_CONFIG_DIR": "/home/node/.claude",
+    "GIT_CONFIG_GLOBAL": "/home/node/.git-store/gitconfig",
+    "GH_CONFIG_DIR": "/home/node/.git-store/gh"
+  },
+  "postCreateCommand": "./scripts/setup.sh",
+  "postStartCommand": "sudo /usr/local/bin/init-firewall.sh",
+  "waitFor": "postStartCommand"
+}

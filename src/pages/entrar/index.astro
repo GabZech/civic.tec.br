@@ -1,0 +1,25 @@
+---
+import { maintainerIsHere, siteIsOpen } from '../../lib/access.ts';
+import { localPath } from '../../lib/session.ts';
+import Page from '../../layouts/Page.astro';
+
+const target = localPath(Astro.url.searchParams.get('para'));
+if (maintainerIsHere(Astro.cookies)) return Astro.redirect(target);
+
+const errors: Record<string, string> = {
+  conta: 'Esta conta do GitHub não tem acesso.',
+  falha: 'O GitHub não confirmou a entrada. Tente de novo.',
+};
+const error = errors[Astro.url.searchParams.get('erro') ?? ''];
+---
+<Page title="Entrar: civic.tec.br">
+  <main class="message" id="content" tabindex="-1">
+    <h1>{siteIsOpen() ? 'Área de quem mantém o mapa' : 'O mapa ainda não abriu'}</h1>
+    <p>{siteIsOpen() ? 'Só quem cuida do mapa entra aqui. Para usar o site, não é preciso ter conta.' : 'O site está em construção. Por enquanto, só quem mantém o mapa pode entrar.'}</p>
+    {error && <p class="error" role="alert">{error}</p>}
+    <form method="post" action="/entrar/github">
+      <input type="hidden" name="para" value={target}>
+      <button class="button">Entrar com o GitHub</button>
+    </form>
+  </main>
+</Page>

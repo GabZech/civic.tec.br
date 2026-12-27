@@ -1,0 +1,34 @@
+{
+  "name": "civic-tec-br",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "DATABASE_URL=memory:// SITE_OPEN=true SESSION_SECRET=only-for-local-development-000000 astro dev",
+    "build": "astro build",
+    "migrate": "node src/db/migrate.ts",
+    "check": "astro check",
+    "test": "vitest run",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@astrojs/vercel": "^12.0.3",
+    "@electric-sql/pglite": "^0.6.4",
+    "@fontsource-variable/figtree": "^6.0.0",
+    "@fontsource/jersey-15": "^6.0.0",
+    "@vercel/functions": "^4.0.8",
+    "astro": "^7.5.3",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@playwright/test": "1.63.0",
+    "@types/node": "^22.20.8",
+    "@types/pg": "^8.23.1",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

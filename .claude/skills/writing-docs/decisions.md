@@ -1,0 +1,3 @@
+# decisions
+
+Living, append-only. One file per choice expensive to undo, at `docs/decisions/YYYY-MM-DD-short-title.md`, containing: date, title and PR link (`(#N)`, when one exists), then **Decision**, **Why** (one sentence), **Rejected**, **Revisit when**. Keep each field short; the full reasoning and evidence belong in the PR description, not here. Written by Ship when a change produces one. Threshold: a choice a future session might plausibly reverse, not a design detail already implied by the code. A plan file archived at a git tag once its change ships gets one decision file naming the tag.

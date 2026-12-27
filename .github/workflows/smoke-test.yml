@@ -1,0 +1,18 @@
+name: Smoke test
+
+# Vercel reports each deploy to GitHub.
+on:
+  deployment_status:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke-test:
+    if: github.event_name == 'workflow_dispatch' || (github.event.deployment_status.state == 'success' && startsWith(github.event.deployment.environment, 'Production'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7 # older versions cannot read this repository, which uses SHA-256
+      - run: scripts/smoke-test.sh https://civic-tec-br.vercel.app

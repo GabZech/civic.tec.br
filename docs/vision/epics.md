@@ -1,0 +1,86 @@
+# Épicos
+
+As grandes partes do projeto, na ordem em que devem ser construídas. O MVP tem os cinco primeiros; os dois últimos ficam para depois.
+
+**O MVP cumpre uma promessa:** alguém chega ao mapa, sozinho ou por meio de um agente de IA, encontra um projeto ativo que lhe interessa e vai usá-lo.
+
+**Não há número mínimo de projetos nem prazo para o lançamento.** O mapa é lançado cedo e melhora aos poucos, conforme o uso.
+
+**O primeiro épico a construir é [Abastecer o mapa](#1-abastecer-o-mapa).** Ele não depende de nenhum outro, e sem projetos não há o que encontrar.
+
+## 1. Abastecer o mapa
+
+- **Capacidade:** reunir os projetos que já existem no Brasil e publicá-los com páginas completas.
+- **Pronto quando:** quem mantém o mapa aprova um lote de projetos, e eles ficam publicados sem trabalho manual adicional.
+- **Inclui:** a estrutura das informações de um projeto, seguindo a [taxonomia](taxonomy.md); a busca inicial feita por agentes; páginas preparadas com descrição própria; a fila de aprovação em lotes; a correção e a retirada de um projeto publicado.
+- **Não inclui:** envios de pessoas de fora (épico 4) e a busca semanal (épico 5).
+- **Depende de:** nada.
+- **Jornadas:** [5](journeys.md#5-manter-o-mapa-completo-e-atualizado).
+- **Persona:** [quem mantém o mapa](personas.md#quem-mantém-o-mapa).
+- **Quando:** MVP.
+
+## 2. Encontrar um projeto
+
+- **Capacidade:** descobrir projetos navegando ou buscando, e entender cada um antes de usá-lo.
+- **Pronto quando:** uma pessoa sem conhecimento técnico chega a um projeto que lhe interessa, sabe se ele está ativo e segue para usá-lo.
+- **Inclui:** navegação por categoria, filtros e busca; a página de cada projeto, com o que faz, quem está por trás, a situação e o último sinal de atividade; ativos antes dos inativos; presença no Google em buscas como "civic tech" e "mapa civic tech"; medição do uso, conforme as [métricas](metrics.md).
+- **Não inclui:** conta, favoritos e destaque por qualidade.
+- **Depende de:** épico 1.
+- **Jornadas:** [1](journeys.md#1-descobrir-um-projeto-por-acaso), [2](journeys.md#2-procurar-projetos-sobre-um-tema) e [3](journeys.md#3-ver-o-que-já-existe-antes-de-construir).
+- **Persona:** [cidadão](personas.md#cidadão) e [criador](personas.md#criador), igualmente.
+- **Quando:** MVP.
+
+## 3. Consultar por agentes de IA
+
+- **Capacidade:** permitir que um agente encontre o mapa e leia todas as suas informações públicas.
+- **Pronto quando:** um agente que recebe um pedido como "projetos sobre eleições" responde com projetos atuais do mapa e o cita como fonte.
+- **Inclui:** acesso às informações completas em um formato fácil para agentes, com categoria, filtros e situação de cada projeto; instruções de uso para agentes.
+- **Não inclui:** um assistente de conversa dentro do site e o envio de projetos por agentes de fora.
+- **Depende de:** épico 1.
+- **Jornadas:** [2](journeys.md#2-procurar-projetos-sobre-um-tema) e [3](journeys.md#3-ver-o-que-já-existe-antes-de-construir).
+- **Persona:** [agente de IA](personas.md#agente-de-ia), em nome de cidadãos e criadores.
+- **Quando:** MVP.
+
+## 4. Adicionar um projeto ou sugerir uma mudança
+
+- **Capacidade:** qualquer pessoa ajuda a completar e corrigir o mapa, sem criar uma conta.
+- **Pronto quando:** alguém envia um projeto ou uma mudança, e quem mantém o mapa decide sem que envios falsos atrapalhem.
+- **Inclui:** o formulário para adicionar; o botão "Sugerir mudança" em cada página, que também serve para avisar que um projeto acabou ou pedir sua retirada; um contato, pedido na hora do envio para avisar do resultado; a declaração opcional de que a pessoa faz parte do projeto; a triagem automática; um alerta para revisão de cada mudança sugerida.
+- **Não inclui:** assumir um projeto e aplicar mudanças sem aprovação, ambos [adiados](../roadmap.md#-adiado).
+- **Depende de:** épicos 1 e 2.
+- **Jornadas:** [4](journeys.md#4-tornar-o-próprio-projeto-conhecido).
+- **Persona:** [criador](personas.md#criador) e [cidadão](personas.md#cidadão).
+- **Quando:** MVP.
+
+## 5. Manter o mapa em dia
+
+- **Capacidade:** o mapa cresce e continua correto com pouco trabalho humano.
+- **Pronto quando:** o mapa passa um mês atualizado com uma baixa carga horária semanal.
+- **Inclui:** a busca semanal por projetos novos; a verificação semanal dos existentes; a sinalização automática de inativos e a retirada do aviso quando voltam; correções de links e descrições feitas pelos agentes do mapa; o alerta quando um projeto muda muito depois de aprovado.
+- **Não inclui:** publicar ou retirar projetos sem aprovação.
+- **Depende de:** épico 1.
+- **Jornadas:** [5](journeys.md#5-manter-o-mapa-completo-e-atualizado).
+- **Persona:** [quem mantém o mapa](personas.md#quem-mantém-o-mapa).
+- **Quando:** MVP.
+
+## 6. Destacar projetos bem feitos
+
+- **Capacidade:** ajudar as pessoas a notar projetos de qualidade e com manutenção ativa.
+- **Pronto quando:** uma pessoa reconhece os projetos bem cuidados em uma categoria cheia e entende por que estão em destaque.
+- **Inclui:** critérios públicos de destaque.
+- **Não inclui:** excluir ou esconder os demais.
+- **Depende de:** épicos 2 e 5.
+- **Jornadas:** [1](journeys.md#1-descobrir-um-projeto-por-acaso) e [2](journeys.md#2-procurar-projetos-sobre-um-tema).
+- **Persona:** [cidadão](personas.md#cidadão) e [criador](personas.md#criador).
+- **Quando:** depois do MVP.
+
+## 7. Notícias, eventos, vagas e financiamento
+
+- **Capacidade:** acompanhar o que acontece na civic tech do Brasil, além dos projetos.
+- **Pronto quando:** uma pessoa encontra uma oportunidade ou notícia atual e segue para a fonte.
+- **Inclui:** uma seção própria, separada do mapa.
+- **Não inclui:** produzir reportagens próprias.
+- **Depende de:** épicos 2 e 5.
+- **Jornadas:** nenhuma das atuais. É preciso descrever uma antes de construir.
+- **Persona:** [criador](personas.md#criador) e [cidadão](personas.md#cidadão).
+- **Quando:** depois do MVP.

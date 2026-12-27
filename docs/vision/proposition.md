@@ -1,0 +1,59 @@
+# Proposta
+
+O civic.tec.br trata de civic tech no Brasil: tecnologia que ajuda as pessoas a participar da vida pública, fiscalizar o poder ou resolver um problema coletivo. Diferentemente de gov tech, em que o governo ou servidores públicos são os usuários primários, **civic tech é feita para ser usada por cidadãos**. Qualquer um pode criá-la: moradores, organizações, universidades, empresas ou órgãos públicos.
+
+## ❗ Problema
+
+**É difícil encontrar os projetos de civic tech do Brasil.** Eles aparecem por acaso, por exemplo nas redes sociais durante uma eleição, e passam despercebidos com a mesma facilidade. Cidadãos ficam sem ferramentas que poderiam ajudá-los, e criadores começam do zero quando poderiam ter reaproveitado um projeto anterior, participado dele ou aprendido com ele.
+
+**Isso importa mais agora.** Com ferramentas de programação com IA, muito mais gente consegue criar e lançar projetos, e eles surgem mais rápido do que é possível acompanhar. As listas parciais encontradas até agora ou cobrem o mundo inteiro, com pouca presença do Brasil, ou não foram feitas para navegar.
+
+## Quem é afetado
+
+O mapa atende dois grupos igualmente, sem prioridade de um sobre o outro:
+
+- **Cidadãos:** pessoas que usariam um projeto para sua cidade, seu estado ou sua causa, mas nunca ficam sabendo dele.
+- **Criadores:** pessoas que fazem, ou estão prestes a fazer, um projeto de civic tech. Elas repetem trabalho, e o que lançam é difícil de encontrar.
+
+Quem não tem conhecimento técnico deve se sentir tão à vontade no site quanto quem cria projetos.
+
+**Agentes de IA também são usuários essenciais.** Cada vez mais, cidadãos e criadores pedem a um agente que encontre projetos por eles, por exemplo sobre eleições ou a atuação de deputados. O mapa deve ser fácil de encontrar e de consultar por esses agentes, para servir de fonte às respostas que eles dão.
+
+## 🔭 Visão
+
+**Um mapa aberto e atualizado da civic tech no Brasil.** Qualquer pessoa pode navegar por estado, categoria ou interesse e encontrar algo para usar, apoiar ou aprender. Qualquer pessoa pode adicionar um projeto ou sugerir mudanças em uma página que já existe, inclusive quem criou o projeto. Agentes de IA procuram novos projetos regularmente e verificam se os que estão no mapa continuam funcionando.
+
+**A primeira versão busca abrangência:** o maior número possível de projetos, todos tratados da mesma forma. No longo prazo, o mapa ajuda as pessoas a notar projetos bem feitos e com manutenção ativa.
+
+## O que entra no mapa
+
+Um projeto entra quando cumpre as quatro condições:
+
+- **É para cidadãos:** foi feito para eles usarem, não para o trabalho interno de governos.
+- **Trata do Brasil:** do país todo ou de um lugar específico.
+- **É concreto:** dá para usar ou consultar, como um site, aplicativo, robô ou base de dados.
+- **É acessível:** qualquer pessoa pode usá-lo, mesmo que o projeto peça a criação de uma conta.
+
+Uma organização não entra sozinha: ela aparece como responsável pelos projetos que criou. Nenhum projeto fica de fora por ser simples, feito com IA, de código fechado ou de autoria desconhecida.
+
+**Projetos inativos continuam no mapa, com um aviso claro.** Os ativos aparecem primeiro, para que ninguém perca tempo com algo que não funciona, mas ainda é possível aprender com o que já foi tentado. Um projeto é inativo em dois casos:
+
+- **Saiu do ar:** não funciona em quatro verificações semanais seguidas.
+- **O fim foi anunciado:** os responsáveis disseram que ele acabou ou que o desenvolvimento parou.
+
+O aviso sai se o projeto voltar. A falta de atualizações, sozinha, não torna um projeto inativo: a página mostra a data do último sinal de atividade, e cada pessoa tira a própria conclusão.
+
+## Princípios
+
+- **Código aberto em primeiro lugar:** tudo o que o projeto constrói tem código aberto.
+- **Tratamento igual:** a forma como um projeto foi feito, inclusive com IA, não diz nada sobre sua qualidade e não é uma categoria. Etiquetas podem indicar quem está por trás dele, como uma pessoa ou uma instituição.
+- **Original por concepção:** o produto e sua arquitetura são decididos a partir das necessidades deste projeto.
+
+## ❌ O que não é objetivo
+
+- **Julgar a qualidade no início:** na primeira versão, nada é ranqueado, excluído ou rebaixado por qualidade.
+- **Endossar projetos:** estar no mapa não significa aprovação, o que é ainda mais importante para projetos políticos e eleitorais.
+- **Cobrir outros países:** o mapa é sobre o Brasil.
+- **Construir, hospedar ou manter os projetos listados:** o mapa aponta para eles.
+- **Copiar o diretório de outro país:** outros podem inspirar, mas este não é a edição local de nenhum deles.
+- **Depender de código fechado próprio:** os projetos listados podem ter código fechado; o mapa, não.

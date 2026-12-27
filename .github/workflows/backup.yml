@@ -1,0 +1,27 @@
+name: Backup
+
+on:
+  schedule:
+    - cron: '23 6 * * *' # 03:23 in São Paulo
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      BACKUP_DATABASE_URL: ${{ secrets.BACKUP_DATABASE_URL }}
+      BACKUP_PASSPHRASE: ${{ secrets.BACKUP_PASSPHRASE }}
+    steps:
+      - uses: actions/checkout@v7 # older versions cannot read this repository, which uses SHA-256
+      - run: scripts/backup.sh backup.sql.gz.enc
+      # Anyone can download this file from a public repository. The passphrase is what protects it.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: backup
+          path: backup.sql.gz.enc
+          retention-days: 30
+          if-no-files-found: error

@@ -1,0 +1,11 @@
+---
+import Page from '../layouts/Page.astro';
+Astro.response.status = 500;
+---
+<Page title="Erro: civic.tec.br">
+  <main class="message" id="content" tabindex="-1">
+    <h1>Algo deu errado</h1>
+    <p>O problema é do site, não seu. Tente de novo em alguns minutos.</p>
+    <a class="button" href="/">Ir para o início</a>
+  </main>
+</Page>

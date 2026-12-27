@@ -1,0 +1,42 @@
+---
+import ProjectLogo from '../../components/ProjectLogo.astro';
+import { categoryName, statusName } from '../../data/categories.ts';
+import { findProject } from '../../db/projects.ts';
+import Page from '../../layouts/Page.astro';
+
+const project = await findProject(Astro.params.slug!);
+if (!project) return Astro.rewrite('/404');
+---
+<Page title={`${project.name}: civic.tec.br`} description={project.summary}>
+  <main class="project" id="content" tabindex="-1">
+    <a class="back" href="/">
+      <svg width="24" height="24" viewBox="0 0 12 12" shape-rendering="crispEdges" fill="currentColor" aria-hidden="true"><path d="M3 0h1v1h-1zM2 1h2v1h-2zM1 2h3v1h-3zM0 3h10v1h-10zM0 4h11v1h-11zM1 5h3v1h-3zM8 5h3v1h-3zM2 6h2v1h-2zM9 6h2v1h-2zM3 7h1v1h-1zM9 7h2v1h-2zM8 8h3v1h-3zM3 9h7v1h-7zM3 10h6v1h-6z"/></svg>
+      Ver todas as categorias
+    </a>
+    <div class="project-title">
+      <ProjectLogo project={project} />
+      <div>
+        <h1>{project.name}</h1>
+        <ul class="chips"><li class={project.status}>{statusName[project.status]}</li></ul>
+      </div>
+    </div>
+    <p class="description">{project.summary}</p>
+    {project.why_it_matters && (
+      <section class="why" aria-labelledby="why-title">
+        <h2 id="why-title">Por que importa?</h2>
+        <p>{project.why_it_matters}</p>
+      </section>
+    )}
+    <dl>
+      <div><dt>Quem fez</dt><dd>{project.maker}</dd></div>
+      <div><dt>Onde</dt><dd>{project.place}</dd></div>
+      <div><dt>Categoria</dt><dd><ul class="boxes"><li>{categoryName(project.category)}</li></ul></dd></div>
+      <div><dt>Tema</dt><dd>{project.theme}</dd></div>
+      <div><dt>Último sinal de atividade</dt><dd>{project.last_activity}</dd></div>
+    </dl>
+    <div class="panel-actions">
+      <button type="button" class="link" data-not-built>Sugerir mudança</button>
+      <a class="button light" href={project.url} target="_blank" rel="noopener">Abrir o site</a>
+    </div>
+  </main>
+</Page>
