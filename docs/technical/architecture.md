@@ -14,7 +14,8 @@ O civic.tec.br é um único programa ligado a um banco de dados, os dois em São
 | **Entrada** | Login com o GitHub. Só uma conta é aceita, a de quem mantém o mapa | `src/pages/entrar/`, `src/lib/` |
 | **Proteção** | Decide quem vê o quê, fecha o site antes do lançamento e define as regras de segurança do navegador e das cópias prontas | `src/middleware.ts` |
 | **Área de revisão** | Página que só quem mantém o mapa abre. Ainda não tem fila de aprovação | `src/pages/revisao.astro` |
-| **Banco de dados** | Guarda os projetos. Hoje tem os 133 da pesquisa inicial, ainda não conferidos um a um | `migrations/`, `src/db/` |
+| **Banco de dados** | Guarda os projetos. Hoje tem os 133 da pesquisa inicial, conferidos em dezembro de 2026 | `migrations/`, `src/db/` |
+| **Checagem** | Regras em código decidem a situação de cada projeto a partir das provas que agentes de IA registram, e transformam o resultado em uma migração. Roda fora do site, quando alguém pede | `.claude/skills/check-projects/`, `scripts/check-projects/`, `checks/` |
 
 ## Como os dados circulam
 

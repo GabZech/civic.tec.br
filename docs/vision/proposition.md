@@ -41,7 +41,11 @@ Uma organização não entra sozinha: ela aparece como responsável pelos projet
 - **Saiu do ar:** não funciona em quatro verificações semanais seguidas.
 - **O fim foi anunciado:** os responsáveis disseram que ele acabou ou que o desenvolvimento parou.
 
-O aviso sai se o projeto voltar. A falta de atualizações, sozinha, não torna um projeto inativo: a página mostra a data do último sinal de atividade, e cada pessoa tira a própria conclusão.
+O aviso sai se o projeto voltar.
+
+**Um projeto que funciona, mas parou no tempo, aparece como desatualizado.** Um site com dados de 2021 pode enganar quem procura a situação de hoje, então a página diz o que parou e quando. O prazo depende do ritmo prometido: um mapa de tiroteios envelhece em semanas, um painel anual em mais de um ano, e um guia que não depende de data não envelhece.
+
+**Um projeto que não conseguimos ver funcionando aparece como não verificado.** Isso acontece quando o site recusa a checagem automática ou só abre com uma conta. Não é sinal de problema no projeto, e a checagem nunca tenta burlar um bloqueio.
 
 ## Princípios
 

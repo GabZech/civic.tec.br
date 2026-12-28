@@ -37,7 +37,7 @@ As dúvidas mais prováveis:
 - **Acompanhar política e governo ou verificar informações:** a primeira mostra o que políticos e governos fazem; a segunda confere o que alguém diz ou publica. Checar o discurso de um político é verificar informações.
 - **Escolher em quem votar ou acompanhar política e governo:** a primeira ajuda antes do voto, comparando candidatos; a segunda mostra o que os eleitos fazem depois. O Fato Carimbado, por exemplo, mostra votações e promessas de quem foi eleito, então fica na segunda.
 - **Acompanhar política e governo ou entender direitos e buscar ajuda:** saber o que muda no SUS é a primeira; usar um serviço do SUS é a segunda.
-- **Conhecer e monitorar sua região ou contribuir para o lugar onde vive:** o que conta é o que a pessoa faz ali, e não de onde vêm os dados. Se ela só recebe informação, é a primeira, mesmo que os dados venham de relatos de cidadãos. Se ela envia algo ou age, é a segunda. O projeto só fica nas duas quando permite as duas coisas, como o Onde Fui Roubado, que mostra relatos de crimes e também os recebe.
+- **Conhecer e monitorar sua região ou contribuir para o lugar onde vive:** o que conta é o que a pessoa faz ali, e não de onde vêm os dados. Se ela só recebe informação, é a primeira, mesmo que os dados venham de relatos de cidadãos. Se ela envia algo ou age, é a segunda. O projeto só fica nas duas quando permite as duas coisas, como o Fogo Cruzado, que mostra tiroteios e também recebe avisos deles.
 - **Entender direitos e buscar ajuda ou conhecer e monitorar sua região:** a primeira trata da pessoa diante do governo ou de uma empresa, como pedir um documento ou reclamar; a segunda, do que existe perto dela, como uma escola ou um ponto de reciclagem.
 - **Bases de dados:** ter dados não é um objetivo, por isso não há uma categoria para eles. A Base dos Dados, por exemplo, fica em acompanhar política e governo.
 
@@ -46,7 +46,7 @@ As dúvidas mais prováveis:
 Informações separadas da categoria, que podem ser combinadas com ela:
 
 - **Lugar:** o país todo, um ou mais estados, um ou mais municípios, ou uma região, como a Amazônia. Um projeto municipal também aparece no estado dele.
-- **Situação:** ativo ou inativo, seguindo os [critérios da proposta](proposition.md#o-que-entra-no-mapa).
+- **Situação:** ativo, desatualizado, não verificado ou inativo, seguindo os [critérios da proposta](proposition.md#o-que-entra-no-mapa).
 - **Formato:** por exemplo site, aplicativo, robô ou base de dados.
 - **Quem está por trás:** por exemplo pessoa, organização, universidade, empresa ou governo.
 

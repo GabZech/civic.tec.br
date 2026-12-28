@@ -27,7 +27,7 @@ Tocar em um projeto abre um painel sobre a lista, para ninguém perder o lugar e
 
 - **Mostra:** situação, o que faz, por que importa, quem fez, onde, categorias, cada uma em uma caixa, formato e último sinal de atividade, com a data antes do que ela significa.
 - **Por que importa?:** uma ou duas frases sobre como aquele tipo de ferramenta ajuda a participar da vida pública. Os textos não elogiam os projetos, porque [endossar não é um objetivo](proposition.md#-o-que-não-é-objetivo).
-- **Avisos:** um texto em amarelo explica quando o projeto acabou, não foi verificado ou perdeu o endereço.
+- **Avisos:** um texto em amarelo explica quando o projeto acabou, parou de ser atualizado, não foi verificado ou perdeu o endereço. Também aparece em um projeto ativo quando só uma parte dele parou.
 - **Botões:** o principal, em amarelo claro e à direita, leva ao site do projeto; "Sugerir mudança" abre o [formulário](#adicionar-um-projeto-ou-sugerir-uma-mudança). Quando só conhecemos uma página que fala do projeto, o botão diz "Ler sobre o projeto". Quando o endereço não serve mais, não há botão.
 - **Endereço próprio:** cada projeto tem um link que pode ser compartilhado. Ele também precisa funcionar como página completa, porque o [MVP](epics.md) inclui aparecer no Google.
 
