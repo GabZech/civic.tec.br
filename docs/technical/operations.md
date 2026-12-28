@@ -13,6 +13,7 @@ Só precisa ser feita uma vez.
 
 1. **Vercel:** crie uma conta grátis com o GitHub e importe este repositório com o nome `civic-tec-br`. O repositório precisa ser público, porque o plano grátis recusa commits de outros autores em repositórios privados.
 2. **Neon:** no projeto da Vercel, em Storage, crie um banco Neon no plano grátis, em São Paulo, com Postgres 18. Ao ligá-lo ao projeto, marque a criação de um banco separado para Preview, para que as cópias de teste nunca usem o banco real.
+	Depois, na Vercel, em Settings → Build and Deployment → Deployment Retention Policy, escolha o menor prazo para Pre-Production. O Neon grátis aceita só 10 bancos, contando o real, e cada um de teste só é apagado junto com a sua cópia do site. **Sem espaço, novas cópias de teste podem falhar.**
 3. **GitHub App:** crie um aplicativo sem nenhuma permissão, usado só para o login, com estes endereços de retorno:
 	- `https://civic-tec-br.vercel.app/entrar/retorno`
 	- `https://civic.tec.br/entrar/retorno`
