@@ -45,5 +45,6 @@ For Development and Maintenance sessions.
 - If another session is using this checkout, work in a separate git worktree: switching branches would change the files under it.
 - Pull `main`, then branch: `dev/<name>` for Development, `maint/<name>` for Maintenance, where `<name>` is short, lowercase and hyphenated (e.g. `dev/highlight-export`).
 - Commit as you go. Load `git` before committing, `writing-docs` before editing `docs/`, and `write-skills` before editing a skill.
-- Suggest a PR once the user has signed off the change, and open it on a yes, following `git`. 
+- **Development:** `develop` says when to open the PR.
+- **Maintenance:** suggest a PR once the user has signed off the change, and open it on a yes, following `git`. 
 

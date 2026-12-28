@@ -1,6 +1,6 @@
 # Operação
 
-Como o site é publicado, protegido, copiado e recuperado. O site está no ar desde 27/12/2026, fechado ao público. **⚠️ Ainda faltam** os [segredos do backup](#primeira-configuração), a proteção da `main` e o [aviso de queda](#avisos-de-queda).
+Como o site é publicado, protegido, copiado e recuperado. O site está no ar desde 27/12/2026, fechado ao público.
 
 ## Endereços
 
@@ -13,12 +13,14 @@ Só precisa ser feita uma vez.
 
 1. **Vercel:** crie uma conta grátis com o GitHub e importe este repositório com o nome `civic-tec-br`. O repositório precisa ser público, porque o plano grátis recusa commits de outros autores em repositórios privados.
 2. **Neon:** no projeto da Vercel, em Storage, crie um banco Neon no plano grátis, em São Paulo, com Postgres 18. Ao ligá-lo ao projeto, marque a criação de um banco separado para Preview, para que as cópias de teste nunca usem o banco real.
+	Depois, na Vercel, em Settings → Build and Deployment → Deployment Retention Policy, escolha o menor prazo para Pre-Production. O Neon grátis aceita só 10 bancos, contando o real, e cada um de teste só é apagado junto com a sua cópia do site. **Sem espaço, novas cópias de teste podem falhar.**
 3. **GitHub App:** crie um aplicativo sem nenhuma permissão, usado só para o login, com estes endereços de retorno:
 	- `https://civic-tec-br.vercel.app/entrar/retorno`
 	- `https://civic.tec.br/entrar/retorno`
 4. **Configurações do site:** na Vercel, em Settings → Environment Variables, cadastre as da primeira tabela.
 5. **Segredos do backup:** no GitHub, em Settings → Secrets and variables → Actions, cadastre os da segunda.
 6. **Proteção da `main`:** no GitHub, em Settings → Rules, exija pull request e a verificação `test`. **Sem isso, a Vercel publica até uma versão que falhou nos testes.**
+7. **Aviso de queda:** crie o monitor descrito em [Avisos de queda](#avisos-de-queda).
 
 | Configuração na Vercel | Onde vale | O que é |
 | --- | --- | --- |
@@ -36,7 +38,8 @@ Só precisa ser feita uma vez.
 ## Publicar e desfazer
 
 - **Publicar:** o merge na `main` faz a Vercel atualizar o banco e publicar o site. Se a montagem falhar, a versão anterior continua no ar.
-- **Desfazer:** na Vercel, em Deployments, use Instant Rollback para voltar à versão anterior. Depois, reverta o pull request no GitHub. O banco não volta atrás sozinho.
+- **Desfazer:** o agente que fez o merge confere o site e, se a mudança o quebrou, publica sozinho um pull request que a desfaz. Se o problema aparecer depois, basta pedir a um agente para arrumar. O banco não volta atrás sozinho.
+- **Sem um agente por perto:** na Vercel, em Deployments, o Instant Rollback volta à versão anterior. **⚠️ Depois dele, a Vercel para de publicar os merges** até alguém usar Promote em uma publicação nova.
 
 ## Conferir o site
 
@@ -50,7 +53,7 @@ No lançamento, `SITE_OPEN` passa a `true` em Production, e o teste precisa muda
 
 ## Avisos de queda
 
-Um serviço externo deve visitar `/entrar` a cada poucos minutos e avisar por e-mail. **⚠️ Falta escolher e configurar esse serviço.** Não use `/saude` para isso: esse endereço acorda o banco, e visitas constantes esgotariam o plano grátis do Neon. O backup diário já avisa se o banco parar.
+O [UptimeRobot](https://uptimerobot.com), no plano grátis, visita `https://civic-tec-br.vercel.app/entrar` a cada 5 minutos e avisa se o site não responder. Não use `/saude` para isso: esse endereço acorda o banco, e visitas constantes esgotariam o plano grátis do Neon. O backup diário já avisa se o banco parar.
 
 ## Backup
 
