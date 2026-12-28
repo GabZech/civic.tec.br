@@ -28,6 +28,12 @@ test('a project is only in subcategories of its own categories', async () => {
   expect([...known.keys()].filter(id => !used.has(id))).toEqual([]);
 });
 
+test('every project has a place for the filter', async () => {
+  const projects = await database.query<{ slug: string; places: string[] }>('select slug, places from projects');
+  const known = /^(br|(city|state|region):.+)$/;
+  expect(projects.filter(({ places }) => !places.length || !places.every(place => known.test(place)))).toEqual([]);
+});
+
 test('a script that fails halfway changes nothing', async () => {
   const before = await names();
   await expect(database.script('delete from projects; select broken;')).rejects.toThrow();

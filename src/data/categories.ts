@@ -112,3 +112,25 @@ export const categories: Category[] = [
 export const categoryName = (id: string) => categories.find(category => category.id === id)?.name ?? id;
 
 export const statusName = { active: 'Ativo', unverified: 'Não verificado', inactive: 'Inativo' } as const;
+
+/** Groups of the filters, in the order they are listed. */
+export const formatName = {
+  site: 'Site ou plataforma',
+  app: 'Aplicativo',
+  map: 'Mapa',
+  dashboard: 'Painel ou indicadores',
+  data: 'Dados ou código aberto',
+  bot: 'Robô',
+  archive: 'Acervo ou wiki',
+  community: 'Rede social ou fórum',
+} as const;
+
+export const makerName = {
+  people: 'Pessoas e comunidades',
+  organization: 'Organizações sociais',
+  press: 'Imprensa',
+  company: 'Empresas',
+  university: 'Universidades e pesquisa',
+  government: 'Poder público',
+  unknown: 'Autoria a conferir',
+} as const;

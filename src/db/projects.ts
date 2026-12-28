@@ -13,7 +13,14 @@ export interface Project {
   /** Where the address leads: the project, whoever runs it, a story about it, or nowhere useful any more. */
   link_kind: 'site' | 'organization' | 'news' | 'none';
   place: string;
+  /** For the filter: 'br', or 'city:…', 'state:…' and 'region:…' */
+  places: string[];
+  /** In the project's own words, while formats holds the groups of the filter. */
+  format: string;
+  formats: string[];
   maker: string;
+  maker_type: string;
+  maker_group: string;
   status: 'active' | 'unverified' | 'inactive';
   last_activity: string;
   /** Why an inactive project ended. */
@@ -21,7 +28,7 @@ export interface Project {
   has_icon: boolean;
 }
 
-const COLUMNS = 'slug, name, url, summary, why_it_matters, category, second_category, subcategories, link_kind, place, maker, status, last_activity, ending, has_icon';
+const COLUMNS = 'slug, name, url, summary, why_it_matters, category, second_category, subcategories, link_kind, place, places, format, formats, maker, maker_type, maker_group, status, last_activity, ending, has_icon';
 
 export async function listProjects(): Promise<Project[]> {
   return (await database()).query<Project>(`select ${COLUMNS} from projects order by name`);
