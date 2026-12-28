@@ -7,4 +7,5 @@ Agreed:
 
 Untouched: category ids, database, colours, icons, layout.
 
-Next: apply, run checks, show screenshots.
+Done: applied; check, unit and e2e tests pass; screenshots shown.
+Next: user tries it on the preview deployment (needs a draft PR, ask first) and signs off.
