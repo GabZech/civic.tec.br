@@ -15,8 +15,8 @@ const linkText = {
   none: '',
 }[project.link_kind];
 const warning = [
-  project.status === 'inactive' && (project.ending || 'Este projeto acabou.'),
-  project.status === 'outdated' && (project.ending || 'Este projeto funciona, mas parou de ser atualizado.'),
+  // An active project can also have a part that stopped.
+  project.ending || { inactive: 'Este projeto acabou.', outdated: 'Este projeto funciona, mas parou de ser atualizado.', active: '', unverified: '' }[project.status],
   project.status === 'unverified' && 'Ainda não conseguimos confirmar se este projeto funciona.',
   project.link_kind === 'none' && 'O endereço que conhecíamos não leva mais ao projeto.',
 ].filter(Boolean).join(' ');

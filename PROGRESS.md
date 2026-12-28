@@ -26,3 +26,7 @@ Tipos de mudança: comportamento, dados, sistema externo.
 2. Checagem dos 133 e contestação: não começou
 3. "Desatualizado" no site e migração com o resultado: não começou
 4. Documentos: não começou
+
+## Testar de novo antes de aplicar
+
+- Querido Diário: a busca falhou por uma hora na contestação, mas funcionou na primeira checagem.

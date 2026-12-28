@@ -67,7 +67,7 @@ export interface CheckRecord {
     summary: { value: string; why: string } | null;
     why_it_matters: { value: string; why: string } | null;
   };
-  /** In Portuguese, for the page of an outdated or inactive project: what stopped, in one short sentence. */
+  /** In Portuguese, shown on the project's page: what stopped, in one short sentence. Required when outdated or inactive. */
   notice: string;
   /** One plain question in Portuguese that only a person can settle. */
   for_maintainer: string | null;

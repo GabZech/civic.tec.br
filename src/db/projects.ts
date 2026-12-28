@@ -23,7 +23,7 @@ export interface Project {
   maker_group: string;
   status: 'active' | 'outdated' | 'unverified' | 'inactive';
   last_activity: string;
-  /** What stopped in an outdated project, or why an inactive one ended. */
+  /** What stopped, or why the project ended. */
   ending: string;
   has_icon: boolean;
 }
