@@ -14,7 +14,8 @@ Tipos de mudança: comportamento, dados, sistema externo.
 ## Pedido durante a checagem
 
 - Transições suaves ao abrir categoria (1,5 a 2 segundos) e projeto (mais rápido): feitas, falta quem mantém o mapa ver.
-- Palavras do título paradas: acontecia com "reduzir animações" ligado no aparelho. Agora trocam também nesse caso, sem movimento.
+- Palavras do título: trocam sempre, começam em uma palavra aleatória e não se pausam mais com um toque, a pedido.
+- Movimento travando no iPhone: tudo passou a andar junto, sem rolagem passo a passo. Falta confirmar no iPhone.
 
 ## Partes
 

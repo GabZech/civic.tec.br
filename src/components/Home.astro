@@ -15,7 +15,7 @@ interface Props {
 const { category: open, subcategory: chosen } = Astro.props;
 
 const description = 'Um mapa aberto da tecnologia cívica no Brasil: ferramentas feitas para cidadãos, reunidas em um só lugar.';
-// "participar" comes first because it also reads well when the words do not change.
+// "participar" comes first because it also reads well where scripts do not run.
 const verbs = [...categories].sort((a, b) => Number(b.verb === 'participar') - Number(a.verb === 'participar'));
 
 const order = { active: 0, outdated: 1, unverified: 2, inactive: 3 };
@@ -34,7 +34,7 @@ const filters = [
 <Page title={pageTitle(open?.name, chosen?.name)} description={open ? `Projetos de tecnologia cívica no Brasil: ${chosen ? `${chosen.name}, em ` : ''}${open.name}.` : description}>
   <main class:list={['home', { open }]} id="content" tabindex="-1">
     <div class="intro">
-      <h1>Encontre projetos que te ajudam a <button type="button" class="verbs" id="verbs" aria-label="participar" title="Pausar a troca de palavras" disabled>{verbs.map(({ id, verb }, index) => <span data-category={id} class:list={{ shown: index === 0 }}>{verb}</span>)}</button></h1>
+      <h1>Encontre projetos que te ajudam a <span class="unseen">participar</span><span class="verbs" id="verbs" aria-hidden="true">{verbs.map(({ id, verb }, index) => <span data-category={id} class:list={{ shown: index === 0 }}>{verb}</span>)}</span></h1>
       <p>{description}</p>
     </div>
     <img class="map" src="/img/map.svg" width="360" height="352" fetchpriority="high" alt="Mapa do Brasil em pixels com projetos marcados">
@@ -95,22 +95,19 @@ const filters = [
   import '../scripts/explore.ts';
 </script>
 <script>
-  const button = document.querySelector<HTMLButtonElement>('#verbs')!;
-  const verbs = [...button.children];
+  // Starts at any word, so that short visits do not always see the same one.
+  const box = document.querySelector('#verbs')!;
+  const verbs = [...box.children];
   let current = 0;
-  let paused = false;
 
   function show(next: number) {
     verbs[current]!.classList.remove('shown');
     current = next;
     verbs[current]!.classList.add('shown');
   }
+  show(Math.floor(Math.random() * verbs.length));
+  box.classList.add('ready');
   setInterval(() => {
-    if (!paused && !document.hidden && !document.querySelector('dialog[open]')) show((current + 1) % verbs.length);
+    if (!document.hidden && !document.querySelector('dialog[open]')) show((current + 1) % verbs.length);
   }, 3000);
-  button.disabled = false;
-  button.addEventListener('click', () => {
-    paused = !paused;
-    button.title = paused ? 'Continuar a troca de palavras' : 'Pausar a troca de palavras';
-  });
 </script>

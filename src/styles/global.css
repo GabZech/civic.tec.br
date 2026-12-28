@@ -548,10 +548,12 @@ html:has(dialog[open]) { overflow: hidden; background: #466d92; } /* the dimmed 
 .button.plain { min-height: 44px; background: #fff; }
 .button.plain:hover { background: #eef3ff; }
 /* All the verbs share one cell, as wide as the longest, so nothing moves when they change */
-.verbs { display: inline-grid; padding: 0; border: 0; background: none; font: inherit; letter-spacing: inherit; text-align: left; cursor: pointer; }
-.verbs:disabled { cursor: default; }
+.verbs { display: inline-grid; text-align: left; }
 .verbs span { grid-area: 1 / 1; opacity: 0; }
 .verbs .shown { opacity: 1; }
+@media (scripting: enabled) {
+  .verbs:not(.ready) .shown { opacity: 0; } /* until the script picks the first word */
+}
 /* A fade without movement, so it also suits visitors who asked for less motion */
 .verbs span { transition: opacity 0.15s; }
 .verbs .shown { transition-delay: 0.15s; }

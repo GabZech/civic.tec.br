@@ -171,13 +171,16 @@ function goTo(address: string) {
   openFromAddress();
 }
 
+/** What stays above the categories. */
+const surroundings = findAll('.header, .intro, .map');
+
 /** The other categories leave, the chosen one grows into a title while the page scrolls to it, and what it holds appears. */
 function openCategory(link: HTMLAnchorElement) {
   if (link === category || link.pathname === location.pathname) return;
   history.pushState({ fromList: true }, '', link.pathname);
   void playScene({
     leaving: [...categories.filter(other => other !== link), find('.search')],
-    moving: [...link.children],
+    moving: [...surroundings, ...link.children],
     change: drawFromAddress,
     arriving: () => [
       find('.back'), ...findAll(`.subcategories[data-category="${link.dataset.category}"] :is(.question, li)`),
@@ -193,7 +196,7 @@ function closeCategory() {
   history.pushState({ fromList: true }, '', '/');
   void playScene({
     leaving: [find('.back'), ...findAll('.subcategories:not([hidden])'), find('#results')],
-    moving: [...link.children],
+    moving: [...surroundings, ...link.children],
     frame: link,
     change: drawFromAddress,
     arriving: () => [...categories.filter(other => other !== link), find('.search')],

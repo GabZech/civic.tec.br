@@ -41,7 +41,7 @@ Cada categoria tem uma cor e um ícone. A cor nunca é a única pista.
 ## Peças
 
 - **Mapa:** pixels grandes, cores do relevo, contorno de areia e bandeirinhas com o ícone da categoria. No celular, ele é pequeno, para que as categorias apareçam logo.
-- **Título da página inicial:** a última palavra troca a cada 3 segundos, um verbo por categoria. Um toque pausa a troca.
+- **Título da página inicial:** a última palavra troca a cada 3 segundos, um verbo por categoria, e começa em uma palavra aleatória a cada visita.
 - **Cartão de projeto:** ícone oficial ou primeira letra, nome, quem fez, resumo e etiquetas de lugar e situação. O cartão inteiro é clicável.
 - **Projeto:** situação, resumo, "Por que importa?" em uma caixa azul-clara, lista de informações e, no fim, "Sugerir mudança" à esquerda e "Abrir o site" à direita.
 - **Assunto de uma categoria:** nome, descrição curta e número de projetos à direita. O escolhido fica com o fundo na cor da categoria e o texto sempre branco. A pergunta acima deles usa a mesma cor.

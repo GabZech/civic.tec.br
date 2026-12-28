@@ -183,32 +183,32 @@ test.describe('open to the public', () => {
     await expect(page.getByRole('dialog')).toBeVisible();
   });
 
-  test('the title changes words, also with less motion, and stops when asked', async ({ page }) => {
+  test('the title starts at any word and keeps changing, also with less motion', async ({ page }) => {
     await page.clock.install();
-    await page.goto('/');
     const word = page.locator('.verbs .shown');
-    await expect(word).toHaveText('participar');
-    await page.clock.runFor(3100);
-    await expect(word).toHaveText('acompanhar');
-    await page.locator('#verbs').click();
-    await page.clock.runFor(9000);
-    await expect(word).toHaveText('acompanhar');
-    await page.emulateMedia({ reducedMotion: 'reduce' });
-    await page.reload();
-    await page.clock.runFor(3100);
-    await expect(word).toHaveText('acompanhar');
+    for (const reducedMotion of ['no-preference', 'reduce'] as const) {
+      await page.emulateMedia({ reducedMotion });
+      await page.addInitScript(() => { Math.random = () => 0.99; });
+      await page.goto('/');
+      await expect(word).toHaveText('preservar');
+      await expect(word).toHaveCSS('opacity', '1');
+      await page.clock.runFor(3100);
+      await expect(word).toHaveText('participar');
+    }
+    await expect(page.locator('h1 button')).toHaveCount(0);
   });
 
   test('a category opens step by step, and the way there can be interrupted', async ({ page }) => {
     await page.goto('/');
-    const top = () => page.locator('#categories').evaluate(section => Math.round(section.getBoundingClientRect().top));
+    const icon = page.locator('.category[data-category="voting"] .icon');
+    const top = () => icon.evaluate(element => element.getBoundingClientRect().top);
     const start = await top();
     const question = page.locator('.question:visible');
     await page.getByRole('link', { name: 'Escolher em quem votar' }).click();
     await expect(question).toHaveCSS('opacity', '0');
     await expect.poll(top, { intervals: [20] }).toBeLessThan(start - 5);
-    expect(await top()).toBeGreaterThan(20); // still on its way
-    await expect.poll(top).toBe(12);
+    expect(await top()).toBeGreaterThan(100); // still on its way
+    await expect.poll(top).toBeLessThan(80);
     await expect(question).toHaveCSS('opacity', '1');
 
     await page.getByRole('link', { name: 'Ver todas as categorias' }).click();
