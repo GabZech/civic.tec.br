@@ -1,10 +1,8 @@
 ---
-import ProjectLogo from '../components/ProjectLogo.astro';
-import { categories, statusName } from '../data/categories.ts';
-import { listProjects } from '../db/projects.ts';
+import { categories } from '../data/categories.ts';
 import Page from '../layouts/Page.astro';
+import { categoryPath } from '../lib/addresses.ts';
 
-const projects = await listProjects();
 const description = 'Um mapa aberto da tecnologia cívica no Brasil: ferramentas feitas para cidadãos, reunidas em um só lugar.';
 // "participar" comes first because it also reads well when the words do not change.
 const verbs = [...categories].sort((a, b) => Number(b.verb === 'participar') - Number(a.verb === 'participar'));
@@ -18,8 +16,8 @@ const verbs = [...categories].sort((a, b) => Number(b.verb === 'participar') - N
     <img class="map" src="/img/map.svg" width="360" height="352" fetchpriority="high" alt="Mapa do Brasil em pixels com projetos marcados">
     <section id="categories" aria-label="Categorias">
       <ul class="categories">
-        {categories.map(({ id, name }) => (
-          <li><button type="button" class="category" data-not-built><span class="icon" data-category={id}><img src={`/img/${id}.svg`} alt="" width="28" height="28"></span><span class="name">{name}</span></button></li>
+        {categories.map(category => (
+          <li><a class="category" href={categoryPath(category)}><span class="icon" data-category={category.id}><img src={`/img/${category.id}.svg`} alt="" width="28" height="28"></span><span class="name">{category.name}</span></a></li>
         ))}
       </ul>
     </section>
@@ -27,27 +25,6 @@ const verbs = [...categories].sort((a, b) => Number(b.verb === 'participar') - N
       <input type="search" name="q" autocomplete="off" enterkeyhint="search" aria-label="Buscar projetos por cidade, tema ou nome" placeholder="Ex.: dengue, Curitiba…">
       <button type="submit">Buscar</button>
     </form>
-    <section aria-labelledby="examples" class="examples">
-      <h2 id="examples">Projetos de exemplo</h2>
-      <ul class="cards">
-        {projects.map(project => (
-          <li class="card">
-            <div class="card-header">
-              <ProjectLogo project={project} />
-              <div>
-                <h3><a href={`/projetos/${project.slug}`}>{project.name}</a></h3>
-                <p class="maker">{project.maker}</p>
-              </div>
-            </div>
-            <p>{project.summary}</p>
-            <ul class="chips">
-              <li>{project.place}</li>
-              <li class={project.status}>{statusName[project.status]}</li>
-            </ul>
-          </li>
-        ))}
-      </ul>
-    </section>
   </main>
 </Page>
 <script>

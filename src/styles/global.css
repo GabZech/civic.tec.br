@@ -184,7 +184,7 @@ h1 {
   color: inherit;
   font: 600 14px/1.2 "Figtree Variable", sans-serif;
   text-align: left;
-  cursor: pointer;
+  text-decoration: none;
 }
 
 .category:hover { border-color: var(--ink); }
@@ -202,9 +202,49 @@ h1 {
 .icon img { width: 28px; height: 28px; }
 
 .home > section, .search { grid-column: 1 / -1; min-width: 0; }
-.home h2 { margin: 0; font-size: 22px; font-weight: 800; }
 
 /* One category open: its tile becomes the title of the results */
+.explore { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 16px 24px 24px; }
+.explore h2 { margin: 0; font-size: 22px; font-weight: 800; }
+.category-title { display: flex; align-items: center; gap: 12px; font-size: 26px; line-height: 1.2; }
+.category-title .icon { width: 60px; height: 60px; }
+.category-title .icon img { width: 40px; height: 40px; }
+
+.subcategories {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.subcategories li { display: flex; }
+
+.subcategory {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px;
+  border: 2px solid var(--outline);
+  border-radius: 6px;
+  font-size: 14px;
+  line-height: 1.3;
+  text-decoration: none;
+}
+
+.subcategory strong { font-size: 16px; font-weight: 800; }
+.subcategory .count { margin-top: auto; padding-top: 4px; font-size: 13px; font-weight: 600; }
+.subcategory:hover { background: #eef3ff; }
+.subcategory[aria-current] { background: #1f4fd1; color: #ffffff; }
+.subcategory[aria-current]:hover { background: #1a43b3; }
+
+.results-header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 12px; margin-bottom: 12px; padding-top: 16px; border-top: 1px solid var(--line); }
+.more { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 600; }
+.more:hover { text-decoration-thickness: 3px; }
+
 .back {
   display: inline-flex;
   align-items: center;
@@ -312,6 +352,7 @@ dialog::backdrop { background: rgb(11 23 68 / 55%); }
 html { scrollbar-gutter: stable; }
 html:has(dialog[open]) { overflow: hidden; background: #466d92; } /* the dimmed page colour, for the scrollbar gap */
 
+.warning { margin: 0 0 12px; padding: 10px 12px; border-radius: 6px; background: #fff0bf; color: #5c4400; font-size: 14px; line-height: 1.4; }
 .project .description { margin: 0; font-size: 17px; line-height: 1.45; }
 .why { margin-top: 14px; padding: 12px 14px; border-left: 4px solid var(--focus); border-radius: 0 6px 6px 0; background: #eef3ff; }
 .why h2 { margin: 0 0 4px; font-size: 15px; font-weight: 800; color: var(--focus); }
@@ -358,8 +399,6 @@ html:has(dialog[open]) { overflow: hidden; background: #466d92; } /* the dimmed 
 .icon { background: var(--category); }
 .verbs span { color: var(--category); }
 
-.examples .cards { margin-top: 12px; }
-
 /* A project's own page, with the same parts as the panel that opens over the list */
 .project { max-width: 608px; margin: 0 auto; padding: 16px 24px 12px; }
 .project-title { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 12px; }
@@ -378,7 +417,7 @@ html:has(dialog[open]) { overflow: hidden; background: #466d92; } /* the dimmed 
 @media (max-width: 900px) {
   .home { grid-template-columns: 1fr 300px; }
   h1 { font-size: 32px; }
-  .categories { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .categories, .subcategories { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 /* Phone: a small map, so the categories show without scrolling */
@@ -399,7 +438,18 @@ html:has(dialog[open]) { overflow: hidden; background: #466d92; } /* the dimmed 
   .intro p { margin: 10px 0 0; font-size: 16px; }
   .map { width: 220px; margin: 0 auto; }
   .back { margin-bottom: 4px; }
-  .home h2 { font-size: 20px; }
+  .explore { gap: 12px; padding: 8px 16px 16px; }
+  .explore h2 { font-size: 20px; }
+  .explore #question { font-size: 17px; }
+  .category-title { font-size: 20px; }
+  .category-title .icon { width: 48px; height: 48px; }
+  .category-title .icon img { width: 32px; height: 32px; }
+  .subcategories { gap: 8px; margin-top: 8px; }
+  .subcategory { gap: 2px; padding: 8px 10px; }
+  .subcategory strong { font-size: 14px; line-height: 1.2; }
+  .subcategory .hint { display: none; } /* so the results show without scrolling */
+  .subcategory .count { padding-top: 0; font-size: 12px; }
+  .results-header { padding-top: 10px; }
   .cards { grid-template-columns: minmax(0, 1fr); }
   footer { padding: 12px 16px; }
 

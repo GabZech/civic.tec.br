@@ -16,6 +16,7 @@ test.describe('open to the public', () => {
     await expect(page.locator('.category')).toHaveCount(8);
     // The license asks a site to offer its source code to whoever uses it.
     await expect(page.getByRole('link', { name: 'Ver o código aberto' })).toHaveAttribute('href', /github\.com/);
+    await page.getByRole('link', { name: 'Acompanhar política e governo' }).click();
     await page.getByRole('link', { name: 'Querido Diário' }).click();
     await expect(page.getByRole('heading', { level: 1, name: 'Querido Diário' })).toBeVisible();
     await expect(page.getByRole('link', { name: 'Abrir o site' })).toHaveAttribute('href', 'https://queridodiario.org.br/');
@@ -23,7 +24,7 @@ test.describe('open to the public', () => {
   });
 
   test('themes are not shown', async ({ page, request }) => {
-    await page.goto('/');
+    await page.goto('/categorias/acompanhar-politica-e-governo');
     const card = page.locator('.card', { hasText: 'Querido Diário' });
     await expect(card.locator('.chips li')).toHaveText(['Todo o Brasil', 'Ativo']);
     await page.goto('/projetos/querido-diario');
@@ -32,10 +33,48 @@ test.describe('open to the public', () => {
     expect(projetos[0]).not.toHaveProperty('tema');
   });
 
+  test('a category opens its subcategories, which narrow the list', async ({ page }) => {
+    await page.goto('/');
+    await page.getByRole('link', { name: 'Escolher em quem votar' }).click();
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Escolher em quem votar');
+    await expect(page.locator('.subcategory strong')).toHaveText([
+      'Que candidato pensa como eu', 'Quem são os candidatos', 'Quem financia cada candidato',
+      'O que já fez quem tenta se reeleger', 'Como funciona a eleição',
+    ]);
+    await expect(page.locator('.card')).toHaveCount(13);
+    await page.getByRole('link', { name: 'Que candidato pensa como eu' }).click();
+    // Active projects come first.
+    await expect(page.locator('.card h3')).toHaveText(['MeRepresenta', 'Politicando', 'TemMeuVoto']);
+    await expect(page.locator('.subcategory[aria-current]')).toContainText('Que candidato pensa como eu');
+    await page.reload();
+    await expect(page.locator('.card')).toHaveCount(3);
+    await page.getByRole('link', { name: 'Ver todos desta categoria' }).click();
+    await expect(page.locator('.card')).toHaveCount(13);
+    await page.getByRole('link', { name: 'Ver todas as categorias' }).click();
+    await expect(page.locator('.category')).toHaveCount(8);
+  });
+
+  test('a project appears in both of its categories', async ({ page }) => {
+    for (const category of ['contribuir-para-o-lugar-onde-vive', 'participar-de-decisoes']) {
+      await page.goto(`/categorias/${category}`);
+      await expect(page.getByRole('link', { name: 'Colab', exact: true })).toBeVisible();
+    }
+  });
+
+  test('a project page warns about what does not work', async ({ page }) => {
+    await page.goto('/projetos/temmeuvoto');
+    await expect(page.locator('.warning')).toHaveText('Suspensão anunciada para este ciclo, não necessariamente definitiva.');
+    await page.goto('/projetos/cidadera');
+    await expect(page.locator('.warning')).toContainText('não leva mais ao projeto');
+    await expect(page.getByRole('link', { name: 'Abrir o site' })).toHaveCount(0);
+    await page.goto('/projetos/156-curitiba');
+    await expect(page.getByRole('link', { name: 'Ler sobre o projeto' })).toBeVisible();
+  });
+
   test('nothing is wider than the screen', async ({ page }) => {
     for (const width of [320, 390, 768, 1280]) {
       await page.setViewportSize({ width, height: 800 });
-      for (const path of ['/', '/projetos/pegabot', '/entrar']) {
+      for (const path of ['/', '/categorias/preservar-cultura-e-historia', '/categorias/entender-direitos-e-acessar-servicos', '/projetos/pegabot', '/entrar']) {
         await page.goto(path);
         expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), `${path} at ${width}`).toBeLessThanOrEqual(0);
       }
@@ -44,7 +83,7 @@ test.describe('open to the public', () => {
 
   test('unbuilt parts say so', async ({ page }) => {
     await page.goto('/');
-    await page.getByRole('button', { name: 'Participar de decisões' }).click();
+    await page.getByRole('button', { name: 'Adicionar projeto' }).click();
     await expect(page.getByRole('dialog')).toContainText('ainda não foi construída');
     await page.getByRole('button', { name: 'Fechar' }).click();
     await page.getByRole('button', { name: 'Buscar' }).click();
@@ -69,12 +108,21 @@ test.describe('open to the public', () => {
 
   test('agents read the same projects', async ({ request }) => {
     const { projetos } = await (await request.get('/projetos.json')).json();
-    expect(projetos).toHaveLength(6);
-    expect(projetos[0]).toMatchObject({ nome: 'Colab', pagina: 'http://localhost:4401/projetos/colab', categoria: 'Contribuir para o lugar onde vive' });
+    expect(projetos).toHaveLength(133);
+    const find = (name: string) => projetos.find((project: { nome: string }) => project.nome === name);
+    expect(find('Colab')).toMatchObject({
+      pagina: 'http://localhost:4401/projetos/colab',
+      site: 'https://www.colab.com.br/sou-cidadao/',
+      categoria: 'Contribuir para o lugar onde vive',
+      segunda_categoria: 'Participar de decisões',
+      subcategorias: ['Responder a consultas do governo', 'Falar com quem governa', 'Avisar de um problema na rua'],
+    });
+    // An address that no longer leads to the project is not passed on.
+    expect(find('Cidadera')).toMatchObject({ site: null, segunda_categoria: null });
   });
 
   test('an unknown address is a 404', async ({ page }) => {
-    for (const path of ['/projetos/nada', '/nada']) {
+    for (const path of ['/projetos/nada', '/categorias/nada', '/categorias/escolher-em-quem-votar/nada', '/categorias/escolher-em-quem-votar/quem-sao-os-candidatos/nada', '/nada']) {
       expect((await page.goto(path))!.status()).toBe(404);
       await expect(page.getByRole('heading', { level: 1 })).toHaveText('Página não encontrada');
     }
@@ -89,7 +137,7 @@ test.describe('open to the public', () => {
 
   test('Vercel keeps a copy of public pages, and of nothing else', async ({ request }) => {
     const copy = async (path: string) => (await request.get(path, { maxRedirects: 0 })).headers()['vercel-cdn-cache-control'];
-    for (const path of ['/', '/projetos/colab', '/projetos/nada', '/projetos.json']) expect(await copy(path), path).toBe('max-age=86400');
+    for (const path of ['/', '/categorias/participar-de-decisoes', '/projetos/colab', '/projetos/nada', '/projetos.json']) expect(await copy(path), path).toBe('max-age=86400');
     for (const path of ['/entrar', '/saude', '/revisao', `${CLOSED}/`, `${CLOSED}/projetos.json`]) expect(await copy(path), path).toBeUndefined();
   });
 
