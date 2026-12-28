@@ -12,7 +12,7 @@ npm ci
 npm run dev
 ```
 
-O site abre em `http://localhost:4321`, aberto ao público e com um banco temporário que já traz os projetos de exemplo. Não é preciso instalar o Postgres. A área de revisão pede o login do GitHub, que só funciona no site publicado.
+O site abre em `http://localhost:4321`, aberto ao público e com um banco temporário que já traz os 133 projetos da pesquisa inicial. Não é preciso instalar o Postgres. A área de revisão pede o login do GitHub, que só funciona no site publicado.
 
 ## Testar
 
@@ -40,7 +40,7 @@ Os nomes e o significado de cada configuração estão em [`.env.example`](../..
 
 ## Mudar o banco
 
-Crie um arquivo em `migrations/` com o próximo número, como `003_nome.sql`. Cada arquivo roda uma única vez e por inteiro, ou não muda nada. Nunca altere um arquivo que já foi para o ar.
+Crie um arquivo em `migrations/` com o próximo número, como `009_nome.sql`. Cada arquivo roda uma única vez e por inteiro, ou não muda nada. Nunca altere um arquivo que já foi para o ar.
 
 A versão antiga do site continua no ar enquanto a nova é preparada. Por isso, uma mudança no banco precisa funcionar com as duas: retire uma coluna só depois que a versão no ar deixar de usá-la.
 

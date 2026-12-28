@@ -30,7 +30,7 @@ const { title, description } = Astro.props;
       </nav>
     </header>
     <slot />
-    <footer>Versão inicial, em construção: os projetos são exemplos e ainda não foram conferidos. Algumas partes ainda não funcionam. <a href="https://github.com/GabZech/civic.tec.br">Ver o código aberto</a></footer>
+    <footer>Versão inicial, em construção: as informações dos projetos ainda serão revisadas. Algumas partes ainda não funcionam. <a href="https://github.com/GabZech/civic.tec.br">Ver o código aberto</a></footer>
   </div>
   <dialog id="not-built" class="notice" aria-labelledby="not-built-text">
     <p id="not-built-text">Esta parte ainda não foi construída.</p>
@@ -38,8 +38,11 @@ const { title, description } = Astro.props;
   </dialog>
   <script>
     const notice = document.querySelector<HTMLDialogElement>('#not-built')!;
-    for (const control of document.querySelectorAll('[data-not-built]')) {
-      control.addEventListener(control instanceof HTMLFormElement ? 'submit' : 'click', event => {
+    // On the document, because a project's panel arrives after the page
+    for (const type of ['click', 'submit']) {
+      document.addEventListener(type, event => {
+        const control = (event.target as Element).closest('[data-not-built]');
+        if (!control || (control instanceof HTMLFormElement) !== (type === 'submit')) return;
         event.preventDefault();
         notice.showModal();
       });

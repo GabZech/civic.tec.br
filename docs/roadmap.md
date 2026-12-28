@@ -2,7 +2,7 @@
 
 ## Onde estamos
 
-A versão mínima do site está no ar, fechada ao público e com seis projetos de exemplo. Nenhuma funcionalidade foi feita ainda: tocar em um projeto, por exemplo, abre uma página completa, e o painel sobre a lista, já [aprovado](vision/screens.md), vem com a segunda parte do MVP.
+O site está no ar, fechado ao público, com 133 projetos ainda não conferidos um a um. Já dá para explorá-los por categoria e assunto, filtrar a lista e abrir cada projeto. A busca, o formulário e a área de aprovação ainda não foram feitos.
 
 ### 🔭 Visão
 
@@ -28,8 +28,8 @@ O problema, o público, os limites, as partes do projeto e o visual já estão d
 
 O MVP tem cinco partes, nesta ordem, detalhadas nos [épicos](vision/epics.md):
 
-- [ ] **Abastecer o mapa:** reunir e publicar os projetos que já existem
-- [ ] **Encontrar um projeto:** navegar, buscar e ver a página de cada um
+- [ ] **Abastecer o mapa:** reunir e publicar os projetos que já existem. Os 133 primeiros já estão no mapa; faltam a aprovação em lotes, a correção e a retirada
+- [ ] **Encontrar um projeto:** navegar, buscar e ver a página de cada um. Navegar e filtrar já funcionam; falta a busca, a presença no Google e a medição do uso
 - [ ] **Consultar por agentes de IA:** ler todas as informações do mapa
 - [ ] **Adicionar um projeto ou sugerir uma mudança:** sem criar uma conta
 - [ ] **Manter o mapa em dia:** busca e verificação semanais
@@ -50,12 +50,11 @@ O MVP tem cinco partes, nesta ordem, detalhadas nos [épicos](vision/epics.md):
 - A pessoa entende o que o projeto faz, quem está por trás e se está ativo? "Ativo" pode passar a ideia de que tudo funciona, quando só a página foi conferida.
 - O formulário é simples para quem não tem conhecimento técnico, inclusive em um celular real, com o teclado aberto e a lista de cidades?
 - Pedir o e-mail como opcional deixa envios demais sem resposta?
-- Quais assuntos cada categoria oferece para explorar? Só "Acompanhar política e governo" tem os seus.
 - Como agrupar bandeirinhas próximas no mapa quando houver muitos projetos?
 - Quais opções entram nos filtros de formato e quem está por trás? As [telas aprovadas](vision/screens.md#explorar-uma-categoria) usam grupos provisórios.
-- **Conferir a base inicial:** 133 projetos já foram reunidos, mas ficam fora deste repositório até a aprovação, porque ainda não foram conferidos. Parte deles não tem autoria, e os textos de "Por que importa?" foram feitos por IA e ninguém os revisou.
-- **Revisar os temas e os formatos da base:** falta fazer. Os 133 projetos da base usam 99 temas e 58 formatos diferentes, muitos quase iguais. É preciso chegar a uma lista curta e clara de cada um e aplicá-la a todos os projetos, antes de abastecer o mapa.
-- **Revisar os ícones das categorias:** falta fazer. Rever os oito em conjunto e trocar pelo menos quatro: "Monitorar sua região" (hoje um sino), "Escolher em quem votar" (urna), "Preservar cultura e história" (livro) e "Entender direitos e acessar serviços" (documento). Os mesmos ícones aparecem nas bandeirinhas do mapa.
+- **Conferir a base inicial:** falta fazer, em uma fase própria. Os 133 projetos entram no mapa como foram reunidos, e já se sabe que há vários erros. Falta conferir as informações de cada um, descobrir a autoria dos que não têm e revisar os textos de "Por que importa?", feitos por IA. Também é preciso ver se Fogo Cruzado, OTT e Nohs Somos recebem contribuições, o que decide a [categoria](vision/taxonomy.md#como-escolher-a-categoria) deles.
+- **Revisar os formatos da base:** falta fazer. Os 133 projetos usam 58 descrições de formato diferentes, muitas quase iguais, e os filtros as reúnem em grupos provisórios. Os temas saíram do site por enquanto; é preciso decidir se voltam.
+- **Revisar os ícones das categorias:** falta fazer. Rever os oito em conjunto e trocar pelo menos quatro: "Conhecer e monitorar sua região" (hoje um sino), "Escolher em quem votar" (urna), "Preservar cultura e história" (livro) e "Entender direitos e buscar ajuda" (documento). Os mesmos ícones aparecem nas bandeirinhas do mapa.
 - A base cobre pouco os projetos locais? Só 25 dos 133 são estaduais ou municipais.
 - Onde ficam os projetos que se encaixam mal nas categorias? Apareceram indicadores econômicos, doações, vaquinhas e animais perdidos, fóruns e observatórios, software para instituições, plataformas estrangeiras e organizações sem um produto claro.
 - Como verificar projetos que recusam acesso automatizado ou falham na conexão? Há 29 não verificados, e domínios como Cidadera, Chega de Fiu Fiu e Votaê hoje mostram outra coisa.
@@ -74,11 +73,10 @@ O MVP tem cinco partes, nesta ordem, detalhadas nos [épicos](vision/epics.md):
 
 O que o primeiro épico ainda precisa preparar ou provar:
 
-- A estrutura definitiva de um projeto no banco. A atual é mínima e não cobre segunda categoria, vários lugares nem formato.
+- A estrutura definitiva de um projeto no banco. A atual já cobre segunda categoria, assuntos, vários lugares e formatos, mas não o histórico de mudanças nem os envios.
 - Como os agentes entregam propostas ao site com segurança, sem permissão para publicar, e o tamanho máximo de cada lote.
 - Se a assinatura do Claude dá conta das buscas periódicas, dentro do limite de uso.
 - A fila de aprovação na área de revisão, com histórico para desfazer mudanças, e os avisos no Telegram.
-- A retirada dos seis projetos de exemplo.
 - A atualização das cópias prontas logo que uma mudança é aprovada, sem esperar uma publicação.
 - Como ver a área de revisão nas cópias de teste, onde o login do GitHub não funciona.
 - O que as cópias de teste podem conter quando o banco guardar e-mails, porque elas partem de uma cópia do banco real.

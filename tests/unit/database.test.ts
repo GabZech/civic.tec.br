@@ -1,4 +1,5 @@
 import { afterAll, beforeAll, expect, test } from 'vitest';
+import { categories } from '../../src/data/categories.ts';
 import { connect, withVerifiedServer, type Database } from '../../src/db/index.ts';
 import { migrate } from '../../src/db/migrations.ts';
 
@@ -11,9 +12,69 @@ afterAll(() => database.close());
 
 const names = async () => (await database.query<{ name: string }>('select name from projects')).map(row => row.name);
 
-test('migrations create the example projects and run only once', async () => {
-  expect(await names()).toContain('Querido Diário');
+test('migrations create the first projects and run only once', async () => {
+  expect(await names()).toHaveLength(133);
   expect(await migrate(database)).toEqual([]);
+});
+
+test('a project is only in subcategories of its own categories', async () => {
+  const known = new Map(categories.flatMap(category => category.subcategories.map(({ id }) => [id, category.id] as const)));
+  expect(known.size).toBe(categories.flatMap(category => category.subcategories).length);
+  const projects = await database.query<{ slug: string; category: string; second_category: string | null; subcategories: string[] }>(
+    'select slug, category, second_category, subcategories from projects');
+  const misplaced = projects.filter(project => project.subcategories.some(id => ![project.category, project.second_category].includes(known.get(id) ?? '')));
+  expect(misplaced).toEqual([]);
+  const used = new Set(projects.flatMap(project => project.subcategories));
+  expect([...known.keys()].filter(id => !used.has(id))).toEqual([]);
+});
+
+const slugsIn = async (category: string) => {
+  const { subcategories } = categories.find(({ id }) => id === category)!;
+  const projects = await database.query<{ slug: string; subcategories: string[] }>('select slug, subcategories from projects order by slug');
+  return Object.fromEntries(subcategories.map(({ id }) => [id, projects.filter(project => project.subcategories.includes(id)).map(({ slug }) => slug)]));
+};
+
+test('the decisions category has four subcategories, each with its own projects', async () => {
+  expect(await slugsIn('decisions')).toEqual({
+    consultations: ['banlegis-curitiba-capiban', 'brasil-participativo', 'colab', 'participe', 'portal-e-cidadania', 'votenaweb'],
+    budget: ['consulta-popular-rs', 'orcamento-participativo-digital-do-piaui', 'participe'],
+    campaigns: ['bonde', 'change-org-brasil', 'meu-rio', 'mudamos'],
+    community: ['empurrando-juntas', 'instituto-cidade-democratica'],
+  });
+  expect(await database.query("select slug from projects where 'decisions' in (category, second_category)")).toHaveLength(14);
+});
+
+test('the fact-check category has three subcategories, each with its own projects', async () => {
+  expect(await slugsIn('fact-check')).toEqual({
+    news: ['agencia-lupa', 'boatos-org', 'comprova', 'e-farsas', 'fatima', 'fato-ou-boato', 'fato-ou-fake'],
+    circulating: ['monitor-de-whatsapp', 'pegabot', 'radar-aos-fatos'],
+    protection: ['agencia-lupa', 'ctrl-x', 'lupa-mundi'],
+  });
+});
+
+test('the region category is where a visitor finds out what is around', async () => {
+  const region = await slugsIn('region');
+  expect(Object.keys(region)).toEqual(['safety', 'water', 'air-forests', 'health', 'getting-around', 'nearby']);
+  expect(region['getting-around']).toEqual(['ciclomapa', 'cittamobi', 'cor-rio']);
+  expect(region.nearby).toEqual(['cataki', 'cidades-sustentaveis', 'ecycle-postos', 'geosampa', 'mapa-da-desigualdade', 'mapas-sociais-do-df', 'qedu', 'rota-da-reciclagem']);
+});
+
+test('the care category only has projects in which people do something', async () => {
+  const care = await slugsIn('care');
+  expect(Object.keys(care)).toEqual(['report-problem', 'risk-alerts', 'nature', 'help', 'city-map']);
+  expect(care.help).toEqual(['cataki', 'local-patas', 'para-quem-doar', 'pataachada', 'vakinha', 'voaa']);
+  expect(await database.query("select slug from projects where 'care' in (category, second_category) and slug in ('ciclomapa', 'ecycle-postos', 'rota-da-reciclagem')")).toEqual([]);
+});
+
+test('the rights category no longer has what is only nearby', async () => {
+  expect(Object.keys(await slugsIn('rights'))).toEqual(['violence', 'my-rights', 'public-services', 'complaints', 'accessibility']);
+  expect(await database.query("select slug from projects where 'rights' in (category, second_category)")).toHaveLength(17);
+});
+
+test('every project has a place for the filter', async () => {
+  const projects = await database.query<{ slug: string; places: string[] }>('select slug, places from projects');
+  const known = /^(br|(city|state|region):.+)$/;
+  expect(projects.filter(({ places }) => !places.length || !places.every(place => known.test(place)))).toEqual([]);
 });
 
 test('a script that fails halfway changes nothing', async () => {

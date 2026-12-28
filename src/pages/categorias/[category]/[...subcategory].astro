@@ -1,0 +1,11 @@
+---
+// The home page with a category open, so that a link to it, a reload and a search engine all find the list.
+import Home from '../../../components/Home.astro';
+import { categoryAt, slugOf } from '../../../lib/addresses.ts';
+
+const category = categoryAt(Astro.params.category);
+const asked = Astro.params.subcategory;
+const subcategory = category?.subcategories.find(({ name }) => slugOf(name) === asked);
+if (!category || (asked && !subcategory)) return Astro.rewrite('/404');
+---
+<Home category={category} subcategory={subcategory} />

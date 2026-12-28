@@ -6,12 +6,14 @@ O civic.tec.br é um único programa ligado a um banco de dados, os dois em São
 
 | Parte | O que faz | Onde fica |
 | --- | --- | --- |
-| **Páginas** | Página inicial e uma página por projeto, montadas no servidor para que o Google e os agentes leiam o conteúdo sem depender de JavaScript | `src/pages/`, `src/layouts/`, `src/styles/` |
+| **Páginas** | Página inicial, uma lista por categoria e assunto e uma página por projeto, montadas no servidor para que o Google e os agentes leiam o conteúdo sem depender de JavaScript | `src/pages/`, `src/components/`, `src/layouts/`, `src/styles/` |
+| **Exploração** | Abre categorias, filtros e projetos sem sair da página inicial. O endereço sempre diz o que está aberto | `src/scripts/explore.ts` |
+| **Categorias** | Nomes, perguntas e assuntos. O banco guarda só os identificadores | `src/data/categories.ts` |
 | **Dados para agentes** | Os mesmos projetos das páginas, em `/projetos.json` | `src/pages/projetos.json.ts` |
 | **Entrada** | Login com o GitHub. Só uma conta é aceita, a de quem mantém o mapa | `src/pages/entrar/`, `src/lib/` |
 | **Proteção** | Decide quem vê o quê, fecha o site antes do lançamento e define as regras de segurança do navegador e das cópias prontas | `src/middleware.ts` |
 | **Área de revisão** | Página que só quem mantém o mapa abre. Ainda não tem fila de aprovação | `src/pages/revisao.astro` |
-| **Banco de dados** | Guarda os projetos. Hoje tem seis exemplos | `migrations/`, `src/db/` |
+| **Banco de dados** | Guarda os projetos. Hoje tem os 133 da pesquisa inicial, ainda não conferidos um a um | `migrations/`, `src/db/` |
 
 ## Como os dados circulam
 
@@ -21,7 +23,7 @@ O civic.tec.br é um único programa ligado a um banco de dados, os dois em São
 
 As cópias prontas são descartadas a cada publicação. Elas só existem para páginas públicas: antes do lançamento, nenhuma página é guardada.
 
-Nenhuma página altera o banco nesta versão. As mudanças de estrutura e os exemplos entram pelos arquivos de `migrations/`, aplicados em cada publicação.
+Nenhuma página altera o banco nesta versão. As mudanças de estrutura e os projetos entram pelos arquivos de `migrations/`, aplicados em cada publicação.
 
 ## Ferramentas
 
