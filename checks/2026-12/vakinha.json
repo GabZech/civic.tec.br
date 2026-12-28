@@ -39,7 +39,7 @@
   },
   "care": {
     "last_sign": "2026-12-28",
-    "what": "Publicação no blog do Vakinha",
+    "what": "publicação no blog",
     "ended": false,
     "proof": [
       {
@@ -74,5 +74,10 @@
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "care.what: frase curta para o público"
+    ]
+  }
 }

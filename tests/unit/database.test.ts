@@ -48,7 +48,7 @@ test('the fact-check category has three subcategories, each with its own project
   expect(await slugsIn('fact-check')).toEqual({
     news: ['agencia-lupa', 'boatos-org', 'comprova', 'e-farsas', 'fatima', 'fato-ou-boato', 'fato-ou-fake'],
     circulating: ['monitor-de-whatsapp', 'pegabot', 'radar-aos-fatos'],
-    protection: ['agencia-lupa', 'ctrl-x', 'lupa-mundi'],
+    protection: ['agencia-lupa', 'fato-ou-boato', 'lupa-mundi'],
   });
 });
 
@@ -90,4 +90,11 @@ test('a missing address is an error, not a temporary database', async () => {
 test('an address that asks for encryption also checks who the server is', () => {
   expect(withVerifiedServer('postgres://u:p@h/db?sslmode=require&channel_binding=require')).toBe('postgres://u:p@h/db?sslmode=verify-full&channel_binding=require');
   expect(withVerifiedServer('postgres://localhost/db')).toBe('postgres://localhost/db');
+});
+
+test('the check of December 2026 decided every project, and no link leads to a taken address', async () => {
+  const count = async (status: string) => (await database.query('select slug from projects where status = $1', [status])).length;
+  expect([await count('active'), await count('outdated'), await count('unverified'), await count('inactive')]).toEqual([86, 10, 21, 16]);
+  expect(await database.query("select slug from projects where status in ('outdated', 'inactive') and coalesce(ending, '') = ''")).toEqual([]);
+  expect(await database.query("select slug from projects where link_kind <> 'none' and url ~ '(cidadera|ondefuiroubado|chegadefiufiu|votenaweb|votae[.]com[.]br)'")).toEqual([]);
 });

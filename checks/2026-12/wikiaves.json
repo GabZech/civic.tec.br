@@ -43,7 +43,7 @@
   },
   "care": {
     "last_sign": "2026-12-27",
-    "what": "Registros novos enviados pela comunidade",
+    "what": "novas fotos enviadas pela comunidade",
     "ended": false,
     "proof": [
       {
@@ -64,5 +64,10 @@
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "care.what: frase curta para o público"
+    ]
+  }
 }

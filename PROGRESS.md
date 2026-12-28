@@ -23,12 +23,11 @@ Tipos de mudança: comportamento, dados, sistema externo.
 ## Partes
 
 1. Ferramenta, regras e instruções: feito
-2. Checagem dos 133 e contestação: feita, menos a contestação do lote 11 (Voaa, Museu da Pessoa, WikiParques e outros)
-3. Migração `010_first_check.sql` com `to-sql.ts`: ensaiada, falta gerar com os 133. `cidades-sustentaveis` fica de fora até a resposta sobre a troca pelo IDSC-BR. Um teste de lista exata muda porque o Ctrl+X saiu de "Verificar informações"
+2. Checagem dos 133 e contestação: feita
+3. Migração `010_first_check.sql`: feita com 132. `cidades-sustentaveis` ficou de fora até a resposta sobre a troca pelo IDSC-BR
 4. Documentos: feitos
 5. Levar a quem mantém o mapa: mudanças, perguntas (`for_maintainer` nos registros) e uma amostra. Depois, retiradas e PR
 
 ## Ainda fora do ar em 28/12/2026
 
-- Querido Diário: a busca falha com 503; funcionou na primeira checagem do mesmo dia.
 - Jarbas, da Serenata de Amor: 522. SELVA: 521.

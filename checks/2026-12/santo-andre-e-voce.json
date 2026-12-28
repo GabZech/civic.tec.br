@@ -3,8 +3,8 @@
   "checked": "2026-12-28",
   "identity": {
     "answer": "no",
-    "url": "https://www.dgabc.com.br/Noticia/4237136/projeto-santo-andre-e-voce-ganha-site-para-reunir-memorias-coletivas-andreenses",
-    "link_kind": "news",
+    "url": "https://www3.santoandre.sp.gov.br/cultura/acervosculturais/santoandreevc/",
+    "link_kind": "site",
     "proof": [
       {
         "url": "https://www.dgabc.com.br/Noticia/4237136/projeto-santo-andre-e-voce-ganha-site-para-reunir-memorias-coletivas-andreenses",
@@ -12,13 +12,13 @@
       },
       {
         "url": "https://www3.santoandre.sp.gov.br/cultura/acervosculturais/santoandreevc/",
-        "seen": "Destino do link indicado: erro 404"
+        "seen": "Endereço do próprio site, para onde vai o link divulgado; hoje dá erro 404"
       }
     ]
   },
   "works": {
     "answer": "no",
-    "tried": "Segui o link divulgado pela prefeitura e tentei o portal de acervos culturais que abriga o projeto, em momentos diferentes. Os dois dão erro 404, mas a página da prefeitura ainda aponta para o portal. Não achei outro endereço.",
+    "tried": "Segui o link divulgado pela prefeitura, que dá erro 404, assim como todo o portal de acervos culturais e as outras páginas de cultura do mesmo servidor. A página inicial da prefeitura ainda aponta para o portal. Não achei sinal de que o site mudou de endereço.",
     "failure": "temporary",
     "proof": [
       {
@@ -42,7 +42,7 @@
   },
   "care": {
     "last_sign": "2025-05-31",
-    "what": "Divulgação do lançamento do site",
+    "what": "lançamento do site",
     "ended": false,
     "proof": [
       {
@@ -63,5 +63,11 @@
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "identity.url: o endereço do próprio site no lugar da reportagem, embora esteja fora do ar",
+      "care.what: frase curta para o público"
+    ]
+  }
 }

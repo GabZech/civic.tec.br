@@ -3,24 +3,37 @@
   "checked": "2026-12-28",
   "identity": {
     "answer": "no",
-    "url": "https://diariodorio.com/circo-crescer-e-viver-lanca-projeto-digital-dedicado-a-memoria-da-cidade-nova/",
-    "link_kind": "news",
+    "url": "https://circocrescereviver.org.br/territorio-inventivo/",
+    "link_kind": "site",
     "proof": [
       {
-        "url": "https://diariodorio.com/circo-crescer-e-viver-lanca-projeto-digital-dedicado-a-memoria-da-cidade-nova/",
-        "seen": "Reportagem sobre o lançamento da plataforma, não a plataforma; não traz o endereço dela"
+        "url": "https://circocrescereviver.org.br/territorio-inventivo/",
+        "seen": "Aparece em buscas como a página \"Território Inventivo\", com galeria de verbetes, filtros e busca; hoje dá erro 500"
       },
       {
         "url": "https://istoe.com.br/plataforma-digital-resgata-historia-de-bairro-no-centro-do-rio",
-        "seen": "Endereço atual do mapa: também é uma reportagem, e bloqueia visitas desta rede"
+        "seen": "Endereço atual do mapa: é uma reportagem, e bloqueia visitas desta rede"
       }
     ]
   },
   "works": {
-    "answer": "unknown",
-    "tried": "Procurei o endereço da plataforma em buscas e reportagens e não encontrei. Tentei endereços prováveis com o nome dela, e nenhum respondeu.",
-    "failure": null,
-    "proof": []
+    "answer": "no",
+    "tried": "Abri a plataforma e a página sobre ela em momentos diferentes: as duas dão erro 500, embora o site do circo abra. O endereço citado em uma notícia de julho de 2026, territorioinventivo.br, não existe. O aplicativo está na App Store, mas não o instalei.",
+    "failure": "temporary",
+    "proof": [
+      {
+        "url": "https://circocrescereviver.org.br/territorio-inventivo/",
+        "seen": "Erro 500, página em branco"
+      },
+      {
+        "url": "https://circocrescereviver.org.br/territorio-inventivo/sobre",
+        "seen": "Erro 500"
+      },
+      {
+        "url": "https://circocrescereviver.org.br/",
+        "seen": "O site do circo abre normalmente"
+      }
+    ]
   },
   "freshness": {
     "rhythm": "timeless",
@@ -29,7 +42,7 @@
   },
   "care": {
     "last_sign": "2026-07-24",
-    "what": "Anúncio de exposição no MUHCAB feita com o conteúdo da plataforma",
+    "what": "anúncio de exposição feita com o conteúdo da plataforma",
     "ended": false,
     "proof": [
       {
@@ -57,13 +70,18 @@
     "formats": {
       "value": [
         "map",
-        "archive"
+        "archive",
+        "app"
       ],
-      "why": "É uma enciclopédia com os verbetes localizados no mapa.",
+      "why": "É uma enciclopédia com os verbetes localizados no mapa, e há um aplicativo do projeto.",
       "proof": [
         {
           "url": "https://diariodorio.com/circo-crescer-e-viver-lanca-projeto-digital-dedicado-a-memoria-da-cidade-nova/",
           "seen": "\"enciclopédia interativa com georreferenciamento, fotos e informações\""
+        },
+        {
+          "url": "https://apps.apple.com/br/app/territ%C3%B3rio-inventivo/id6738393160",
+          "seen": "Aplicativo \"Território Inventivo\", do Circo Crescer e Viver, versão 1.03"
         }
       ]
     }
@@ -76,6 +94,15 @@
     "why_it_matters": null
   },
   "notice": "",
-  "for_maintainer": "Você sabe o endereço da plataforma Território Inventivo, do Circo Crescer e Viver? Só encontrei reportagens sobre ela.",
-  "challenge": null
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "identity: encontrado o endereço da plataforma, no site do Circo Crescer e Viver",
+      "works: de \"unknown\" para \"no\", com falha temporária: o endereço dá erro 500, e o resto do site do circo abre",
+      "formats: inclui o aplicativo para iPhone",
+      "care.what: frase curta para o público",
+      "for_maintainer: a pergunta foi respondida"
+    ]
+  }
 }

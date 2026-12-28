@@ -14,7 +14,7 @@
   },
   "works": {
     "answer": "no",
-    "tried": "A página inicial abriu uma vez, com a busca e os verbetes em destaque. Depois disso, ela, um verbete, a página sobre o projeto, as mudanças recentes e a lista de novos verbetes falharam em cerca de dez tentativas ao longo da sessão.",
+    "tried": "A página inicial abriu uma vez, com a busca e os verbetes em destaque. Depois disso, ela, um verbete, a página sobre o projeto, as mudanças recentes e a lista de novos verbetes falharam em cerca de dez tentativas ao longo da sessão. Em uma segunda checagem, cerca de quinze tentativas em 30 minutos também falharam.",
     "failure": "temporary",
     "proof": [
       {
@@ -33,10 +33,15 @@
     "proof": []
   },
   "care": {
-    "last_sign": null,
-    "what": "",
+    "last_sign": "2026-12-09",
+    "what": "novo verbete",
     "ended": false,
-    "proof": []
+    "proof": [
+      {
+        "url": "https://wikifavelas.com.br/index.php/Wikifavelas:Novos_verbetes",
+        "seen": "Em resultado de busca, a lista traz o verbete \"Quilombo Kédi\", de 9 de dezembro de 2026; a página não abriu na checagem"
+      }
+    ]
   },
   "belongs": {
     "answer": "yes",
@@ -50,5 +55,11 @@
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "care: um verbete de dezembro de 2026 aparece na lista de novos verbetes guardada por um buscador",
+      "works: mais tentativas, durante cerca de 30 minutos, com o mesmo resultado"
+    ]
+  }
 }

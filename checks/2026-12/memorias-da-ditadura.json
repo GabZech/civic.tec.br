@@ -39,7 +39,7 @@
   },
   "care": {
     "last_sign": "2026-11-17",
-    "what": "Atualização do texto sobre a ditadura no Uruguai",
+    "what": "atualização de um texto do site",
     "ended": false,
     "proof": [
       {
@@ -94,5 +94,10 @@
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "care.what: frase curta para o público"
+    ]
+  }
 }

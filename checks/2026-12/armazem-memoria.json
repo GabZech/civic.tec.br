@@ -43,7 +43,7 @@
   },
   "care": {
     "last_sign": "2025-02-13",
-    "what": "Atualização da página de publicações",
+    "what": "atualização da página de publicações",
     "ended": false,
     "proof": [
       {
@@ -102,5 +102,10 @@
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "care.what: frase curta para o público"
+    ]
+  }
 }

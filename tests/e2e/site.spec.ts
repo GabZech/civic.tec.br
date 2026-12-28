@@ -48,18 +48,17 @@ test.describe('open to the public', () => {
       'Quem são os candidatos', 'Que candidato pensa como eu', 'Quem financia cada candidato',
       'O que já fez quem tenta se reeleger', 'Como funciona a eleição',
     ]);
-    await expect(page.locator('#total')).toHaveText('13');
+    await expect(page.locator('#total')).toHaveText('12');
     await expect(cards(page)).toHaveCount(12);
-    await page.getByRole('button', { name: 'Mostrar mais' }).click();
-    await expect(cards(page)).toHaveCount(13);
+    await expect(page.getByRole('button', { name: 'Mostrar mais' })).toBeHidden();
     await expect(page.getByRole('button', { name: 'Remover filtros' })).toBeHidden();
 
     await page.getByRole('link', { name: 'Que candidato pensa como eu' }).click();
-    // Active projects come first.
-    await expect(page.locator('.card:visible h3')).toHaveText(['MeRepresenta', 'Politicando', 'TemMeuVoto']);
+    // Active, then outdated, then inactive.
+    await expect(page.locator('.card:visible h3')).toHaveText(['Politicando', 'MeRepresenta', 'TemMeuVoto']);
     await expect(page.locator('.subcategory[aria-current]')).toContainText('Que candidato pensa como eu');
     await page.getByRole('button', { name: 'Remover filtros' }).click();
-    await expect(page.locator('#total')).toHaveText('13');
+    await expect(page.locator('#total')).toHaveText('12');
     await page.goBack();
     await expect(page.locator('.category:visible')).toHaveCount(8);
     await expect(cards(page)).toHaveCount(0);
@@ -85,6 +84,18 @@ test.describe('open to the public', () => {
     }
   });
 
+  test('a long list shows twelve projects at a time', async ({ page }) => {
+    await page.goto('/categorias/conhecer-e-monitorar-sua-regiao');
+    const total = Number(await page.locator('#total').textContent());
+    expect(total).toBeGreaterThan(24);
+    await expect(cards(page)).toHaveCount(12);
+    await page.getByRole('button', { name: 'Mostrar mais' }).click();
+    await expect(cards(page)).toHaveCount(24);
+    await page.getByRole('button', { name: 'Mostrar mais' }).click();
+    await expect(cards(page)).toHaveCount(total);
+    await expect(page.getByRole('button', { name: 'Mostrar mais' })).toBeHidden();
+  });
+
   test('filters narrow the list, stay in the address and never lead to nothing', async ({ page }) => {
     await page.goto('/categorias/entender-direitos-e-buscar-ajuda');
     const total = page.locator('#total');
@@ -92,10 +103,10 @@ test.describe('open to the public', () => {
     const place = page.getByLabel('Lugar');
     await expect(place.locator('option').first()).toHaveText('Todos');
     await place.selectOption('Curitiba');
-    await expect(page.locator('.card:visible h3')).toHaveText(['156 Curitiba']);
+    await expect(page.locator('.card:visible h3')).toHaveText(['Curitiba 156']);
     await expect(page.getByLabel('Formato').locator('option')).toHaveText(['Todos', 'Aplicativo']);
     await page.reload();
-    await expect(page.locator('.card:visible h3')).toHaveText(['156 Curitiba']);
+    await expect(page.locator('.card:visible h3')).toHaveText(['Curitiba 156']);
     await expect(place).toHaveValue('city:Curitiba');
     // The subcategory wins: a filter that would leave it empty goes back to "Todos".
     await page.getByRole('link', { name: 'Buscar ajuda contra a violência' }).click();
@@ -156,11 +167,11 @@ test.describe('open to the public', () => {
 
   test('a project page warns about what does not work', async ({ page }) => {
     await page.goto('/projetos/temmeuvoto');
-    await expect(page.locator('.warning')).toHaveText('Suspensão anunciada para este ciclo, não necessariamente definitiva.');
-    await page.goto('/projetos/cidadera');
+    await expect(page.locator('.warning')).toContainText('A plataforma foi suspensa em 30 de setembro de 2026');
+    await page.goto('/projetos/votenaweb');
     await expect(page.locator('.warning')).toContainText('não leva mais ao projeto');
     await expect(page.getByRole('link', { name: 'Abrir o site' })).toHaveCount(0);
-    await page.goto('/projetos/156-curitiba');
+    await page.goto('/projetos/cidadera');
     await expect(page.getByRole('link', { name: 'Ler sobre o projeto' })).toBeVisible();
   });
 
@@ -275,6 +286,13 @@ test.describe('open to the public', () => {
     expect(await (await request.get('/perto.json')).json()).toBeNull();
   });
 
+  test('an outdated project says what stopped, and still leads to its site', async ({ page }) => {
+    await page.goto('/projetos/meu-municipio');
+    await expect(page.locator('.chips')).toContainText('Desatualizado');
+    await expect(page.locator('main')).toContainText('Os dados param em 2021.');
+    await expect(page.getByRole('link', { name: /Abrir o site/ })).toBeVisible();
+  });
+
   test('agents read the same projects', async ({ request }) => {
     const { projetos } = await (await request.get('/projetos.json')).json();
     expect(projetos).toHaveLength(133);
@@ -287,7 +305,8 @@ test.describe('open to the public', () => {
       subcategorias: ['Opinar sobre leis e planos do governo', 'Avisar de um problema na rua'],
     });
     // An address that no longer leads to the project is not passed on.
-    expect(find('Cidadera')).toMatchObject({ site: null, segunda_categoria: null });
+    expect(projetos.find((project: { pagina: string }) => project.pagina.endsWith('/votenaweb'))).toMatchObject({ site: null });
+    expect(find('Cidadera')).toMatchObject({ segunda_categoria: null });
   });
 
   test('an unknown address is a 404', async ({ page }) => {

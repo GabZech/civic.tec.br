@@ -42,7 +42,7 @@
   },
   "care": {
     "last_sign": "2015-06-09",
-    "what": "Palestra organizada por ((o))eco e WikiParques, a última notícia encontrada sobre ele",
+    "what": "palestra organizada pelo projeto",
     "ended": false,
     "proof": [
       {
@@ -89,13 +89,16 @@
     }
   },
   "texts": {
-    "summary": {
-      "value": "Wiki com verbetes e fotos, enviados por colaboradores, sobre parques e outras áreas protegidas do país.",
-      "why": "O texto atual não diz o que há no site nem de onde vem o conteúdo."
-    },
+    "summary": null,
     "why_it_matters": null
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "texts.summary: desfeito, porque o texto atual já é claro e correto",
+      "care.what: frase curta para o público"
+    ]
+  }
 }

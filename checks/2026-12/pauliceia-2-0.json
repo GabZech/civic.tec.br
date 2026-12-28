@@ -38,7 +38,7 @@
   },
   "care": {
     "last_sign": "2026-12-01",
-    "what": "Mudança no código da plataforma",
+    "what": "mudança no código da plataforma",
     "ended": false,
     "proof": [
       {
@@ -55,12 +55,18 @@
   "changes": {},
   "texts": {
     "summary": {
-      "value": "Mapa de São Paulo entre 1870 e 1940, em que se buscam endereços antigos e se enviam novas camadas de informação.",
+      "value": "Mapas de São Paulo entre 1870 e 1940, em que se buscam endereços antigos e se acrescentam novas informações.",
       "why": "\"Mapeamento colaborativo\" não diz o que a pessoa pode fazer; as funções vêm da descrição do projeto no GitHub."
     },
     "why_it_matters": null
   },
   "notice": "",
   "for_maintainer": "O mapa em pauliceia.unifesp.br/portal/explore abre no seu navegador e mostra as camadas? Ele barra a rede usada na checagem.",
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "texts.summary: menciona também os mapas da época e usa palavras mais simples",
+      "care.what: frase curta para o público"
+    ]
+  }
 }

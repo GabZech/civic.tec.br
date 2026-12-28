@@ -13,50 +13,42 @@
     ]
   },
   "works": {
-    "answer": "no",
-    "tried": "Abri a lista de vaquinhas e cliquei em seis delas, a mais recente mais de uma vez. Todas levaram ao site da Vaquinha do Razões com o aviso \"Nenhuma vaquinha encontrada\", então não há como ler a história nem doar. Uma vaquinha própria desse outro site abriu normalmente.",
-    "failure": "temporary",
+    "answer": "yes",
+    "tried": "Abri a lista e cinco vaquinhas, que levam ao site da Vaquinha do Razões. No horário de Brasília, elas abrem com história e valor arrecadado, mas todas aparecem como \"Encerrada\", sem opção de doar. O filtro \"Abertas\" não mostra nenhuma. Com o navegador em outro fuso, o mesmo clique dá \"Nenhuma vaquinha encontrada\". Não doei.",
+    "failure": null,
     "proof": [
       {
         "url": "https://nova.voaa.me/campanhas",
-        "seen": "Lista com 12 vaquinhas, valores e metas"
+        "seen": "Lista com 12 vaquinhas; com o filtro \"Abertas\", \"Nenhuma vaquinha encontrada\""
+      },
+      {
+        "url": "https://vaquinhadorazoes.com/vaquinha/21082612036308",
+        "seen": "Primeira vaquinha da lista, aberta no horário de Brasília: história, 448 doadores e \"Encerrada\""
       },
       {
         "url": "https://vaquinhadorazoes.com/vaquinha/21082615036308",
-        "seen": "Destino da primeira vaquinha da lista: \"Nenhuma vaquinha encontrada\""
-      },
-      {
-        "url": "https://vaquinhadorazoes.com/vaquinha/17082619143605",
-        "seen": "Destino de outra vaquinha da lista: \"Nenhuma vaquinha encontrada\""
-      },
-      {
-        "url": "https://vaquinhadorazoes.com/vaquinha/04122609387866",
-        "seen": "Vaquinha do outro site, para comparar: abre com texto e chave Pix"
+        "seen": "A mesma vaquinha, com o navegador em outro fuso: \"Nenhuma vaquinha encontrada\""
       }
     ]
   },
   "freshness": {
-    "rhythm": "community",
-    "until": "2026-08-21",
+    "rhythm": "live",
+    "until": "2026-10-30",
     "proof": [
       {
         "url": "https://nova.voaa.me/campanhas",
-        "seen": "A lista não mostra datas. A primeira em \"Mais Recentes\" tem o código 21082615036308, que parece começar pela data de criação (21/08/26)"
-      },
-      {
-        "url": "https://vaquinhadorazoes.com/vaquinha/04122609387866",
-        "seen": "Uma vaquinha listada em \"Este mês\" tem código que começa por 041226, o que apoia essa leitura"
+        "seen": "Os dados que a página carrega trazem 30/10/2026 como o encerramento mais recente entre as 12 vaquinhas da lista"
       }
     ]
   },
   "care": {
     "last_sign": "2026-08-21",
-    "what": "Vaquinha mais recente da lista, com data deduzida do código dela",
+    "what": "lançamento da vaquinha mais recente",
     "ended": false,
     "proof": [
       {
         "url": "https://nova.voaa.me/campanhas",
-        "seen": "Primeira da lista \"Mais Recentes\", de código 21082615036308"
+        "seen": "Os dados que a página carrega trazem 21/08/2026 como a data de criação da primeira vaquinha em \"Mais Recentes\""
       }
     ]
   },
@@ -68,12 +60,23 @@
   "changes": {},
   "texts": {
     "summary": {
-      "value": "Lista vaquinhas para saúde e moradia. A equipe afirma verificar cada história antes de publicar.",
+      "value": "Vaquinhas escolhidas pela equipe, para causas como saúde e moradia. A Voaa afirma verificar cada história antes de publicar.",
       "why": "O texto atual não diz para que são as vaquinhas e trata a verificação como fato, quando é o que a própria Voaa afirma."
     },
     "why_it_matters": null
   },
-  "notice": "",
-  "for_maintainer": "No seu navegador, ao clicar em uma vaquinha de nova.voaa.me/campanhas, a página dela abre ou aparece \"Nenhuma vaquinha encontrada\"?",
-  "challenge": null
+  "notice": "Em 28 de dezembro de 2026, não havia nenhuma vaquinha aberta para doação. As últimas foram encerradas em outubro.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "works: as vaquinhas abrem para quem está no horário de Brasília. O erro \"Nenhuma vaquinha encontrada\" surge quando o navegador usa outro fuso, porque o link inclui a hora local",
+      "Todas as vaquinhas da lista estão encerradas, e o filtro \"Abertas\" não mostra nenhuma",
+      "freshness: ritmo \"live\" no lugar de \"community\", porque quem publica é a equipe e uma vaquinha encerrada já não serve para doar; a data vem do encerramento mais recente",
+      "care: data de lançamento confirmada nos dados da página, e não deduzida do código",
+      "notice: novo",
+      "texts.summary: sem afirmar que só há saúde e moradia",
+      "for_maintainer: a pergunta foi respondida"
+    ]
+  }
 }
