@@ -28,6 +28,18 @@ test('a project is only in subcategories of its own categories', async () => {
   expect([...known.keys()].filter(id => !used.has(id))).toEqual([]);
 });
 
+test('the decisions category has four subcategories, each with its own projects', async () => {
+  const slugs = async (id: string) => (await database.query<{ slug: string }>('select slug from projects where $1 = any(subcategories) order by slug', [id])).map(row => row.slug);
+  const ids = categories.find(({ id }) => id === 'decisions')!.subcategories.map(({ id }) => id);
+  expect(Object.fromEntries(await Promise.all(ids.map(async id => [id, await slugs(id)])))).toEqual({
+    consultations: ['banlegis-curitiba-capiban', 'brasil-participativo', 'colab', 'participe', 'portal-e-cidadania', 'votenaweb'],
+    budget: ['consulta-popular-rs', 'orcamento-participativo-digital-do-piaui', 'participe'],
+    campaigns: ['bonde', 'change-org-brasil', 'meu-rio', 'mudamos'],
+    community: ['empurrando-juntas', 'instituto-cidade-democratica'],
+  });
+  expect(await database.query("select slug from projects where 'decisions' in (category, second_category)")).toHaveLength(14);
+});
+
 test('every project has a place for the filter', async () => {
   const projects = await database.query<{ slug: string; places: string[] }>('select slug, places from projects');
   const known = /^(br|(city|state|region):.+)$/;

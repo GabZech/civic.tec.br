@@ -35,11 +35,9 @@ export const categories: Category[] = [
   {
     id: 'decisions', name: 'Participar de decisões', verb: 'participar', question: DO,
     subcategories: [
-      { id: 'law-proposals', name: 'Opinar sobre leis e propor novas', hint: 'Projetos de lei e iniciativa popular' },
+      { id: 'consultations', name: 'Opinar sobre leis e planos do governo', hint: 'Projetos de lei e consultas públicas' },
       { id: 'budget', name: 'Decidir como gastar o dinheiro público', hint: 'Orçamento participativo' },
-      { id: 'consultations', name: 'Responder a consultas do governo', hint: 'Planos e políticas públicas' },
-      { id: 'campaigns', name: 'Apoiar ou criar uma campanha', hint: 'Abaixo-assinados e mobilização' },
-      { id: 'contact-officials', name: 'Falar com quem governa', hint: 'Ouvidorias e avaliações' },
+      { id: 'campaigns', name: 'Apoiar ou criar uma campanha', hint: 'Abaixo-assinados e leis de iniciativa popular' },
       { id: 'community', name: 'Ouvir a minha comunidade', hint: 'Ferramentas para fazer uma consulta' },
     ],
   },

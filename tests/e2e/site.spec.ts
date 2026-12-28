@@ -71,7 +71,7 @@ test.describe('open to the public', () => {
   });
 
   test('the category colour marks its question and the chosen subcategory', async ({ page }) => {
-    await page.goto('/categorias/participar-de-decisoes/falar-com-quem-governa');
+    await page.goto('/categorias/participar-de-decisoes/apoiar-ou-criar-uma-campanha');
     await expect(page.locator('.subcategory[aria-current]')).toHaveCSS('background-color', 'rgb(232, 101, 10)');
     await expect(page.locator('.question:visible')).toHaveCSS('color', 'rgb(232, 101, 10)');
     // The words turn white in every category, by the maintainer's choice.
@@ -148,7 +148,7 @@ test.describe('open to the public', () => {
   });
 
   test('a project appears in both of its categories', async ({ page }) => {
-    for (const list of ['contribuir-para-o-lugar-onde-vive/avisar-de-um-problema-na-rua', 'participar-de-decisoes/falar-com-quem-governa']) {
+    for (const list of ['contribuir-para-o-lugar-onde-vive/avisar-de-um-problema-na-rua', 'participar-de-decisoes/opinar-sobre-leis-e-planos-do-governo']) {
       await page.goto(`/categorias/${list}`);
       await expect(page.getByRole('link', { name: 'Colab', exact: true })).toBeVisible();
     }
@@ -208,7 +208,7 @@ test.describe('open to the public', () => {
       site: 'https://www.colab.com.br/sou-cidadao/',
       categoria: 'Contribuir para o lugar onde vive',
       segunda_categoria: 'Participar de decisões',
-      subcategorias: ['Responder a consultas do governo', 'Falar com quem governa', 'Avisar de um problema na rua'],
+      subcategorias: ['Opinar sobre leis e planos do governo', 'Avisar de um problema na rua'],
     });
     // An address that no longer leads to the project is not passed on.
     expect(find('Cidadera')).toMatchObject({ site: null, segunda_categoria: null });
