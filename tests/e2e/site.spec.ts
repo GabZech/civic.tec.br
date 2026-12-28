@@ -86,7 +86,7 @@ test.describe('open to the public', () => {
   });
 
   test('filters narrow the list, stay in the address and never lead to nothing', async ({ page }) => {
-    await page.goto('/categorias/entender-direitos-e-acessar-servicos');
+    await page.goto('/categorias/entender-direitos-e-buscar-ajuda');
     const total = page.locator('#total');
     const all = await total.textContent();
     const place = page.getByLabel('Lugar');
@@ -103,12 +103,12 @@ test.describe('open to the public', () => {
     await expect(cards(page).first()).toBeVisible();
     await page.getByRole('button', { name: 'Remover filtros' }).click();
     await expect(total).toHaveText(all!);
-    await expect(page).toHaveURL('/categorias/entender-direitos-e-acessar-servicos');
+    await expect(page).toHaveURL('/categorias/entender-direitos-e-buscar-ajuda');
     await page.getByLabel('Só projetos ativos').check();
     await expect(page.locator('.card:visible .chips .inactive, .card:visible .chips .unverified')).toHaveCount(0);
     expect(Number(await total.textContent())).toBeLessThan(Number(all));
     await page.getByLabel('Quem fez').selectOption('Poder público');
-    await expect(page).toHaveURL('/categorias/entender-direitos-e-acessar-servicos?quem=government&ativos=1');
+    await expect(page).toHaveURL('/categorias/entender-direitos-e-buscar-ajuda?quem=government&ativos=1');
   });
 
   test('a project opens over the list, with an address of its own', async ({ page }) => {
@@ -167,7 +167,7 @@ test.describe('open to the public', () => {
   test('nothing is wider than the screen', async ({ page }) => {
     for (const width of [320, 390, 768, 1280]) {
       await page.setViewportSize({ width, height: 800 });
-      for (const path of ['/', '/categorias/preservar-cultura-e-historia', '/categorias/entender-direitos-e-acessar-servicos', '/projetos/pegabot', '/entrar']) {
+      for (const path of ['/', '/categorias/preservar-cultura-e-historia', '/categorias/entender-direitos-e-buscar-ajuda', '/projetos/pegabot', '/entrar']) {
         await page.goto(path);
         expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), `${path} at ${width}`).toBeLessThanOrEqual(0);
       }

@@ -60,7 +60,7 @@ export const categories: Category[] = [
     ],
   },
   {
-    id: 'rights', name: 'Entender direitos e acessar serviços', verb: 'acessar', question: 'Do que você precisa?',
+    id: 'rights', name: 'Entender direitos e buscar ajuda', verb: 'entender', question: 'Do que você precisa?',
     subcategories: [
       { id: 'violence', name: 'Buscar ajuda contra a violência', hint: 'Apoio jurídico e psicológico' },
       { id: 'my-rights', name: 'Saber quais são os meus direitos', hint: 'Trabalho, leis e internet' },
