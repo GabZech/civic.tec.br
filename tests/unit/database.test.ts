@@ -1,4 +1,5 @@
 import { afterAll, beforeAll, expect, test } from 'vitest';
+import { categories } from '../../src/data/categories.ts';
 import { connect, withVerifiedServer, type Database } from '../../src/db/index.ts';
 import { migrate } from '../../src/db/migrations.ts';
 
@@ -11,9 +12,20 @@ afterAll(() => database.close());
 
 const names = async () => (await database.query<{ name: string }>('select name from projects')).map(row => row.name);
 
-test('migrations create the example projects and run only once', async () => {
-  expect(await names()).toContain('Querido Diário');
+test('migrations create the first projects and run only once', async () => {
+  expect(await names()).toHaveLength(133);
   expect(await migrate(database)).toEqual([]);
+});
+
+test('a project is only in subcategories of its own categories', async () => {
+  const known = new Map(categories.flatMap(category => category.subcategories.map(({ id }) => [id, category.id] as const)));
+  expect(known.size).toBe(categories.flatMap(category => category.subcategories).length);
+  const projects = await database.query<{ slug: string; category: string; second_category: string | null; subcategories: string[] }>(
+    'select slug, category, second_category, subcategories from projects');
+  const misplaced = projects.filter(project => project.subcategories.some(id => ![project.category, project.second_category].includes(known.get(id) ?? '')));
+  expect(misplaced).toEqual([]);
+  const used = new Set(projects.flatMap(project => project.subcategories));
+  expect([...known.keys()].filter(id => !used.has(id))).toEqual([]);
 });
 
 test('a script that fails halfway changes nothing', async () => {
