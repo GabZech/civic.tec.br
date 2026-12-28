@@ -60,7 +60,7 @@ test.describe('open to the public', () => {
   test('agents read the same projects', async ({ request }) => {
     const { projetos } = await (await request.get('/projetos.json')).json();
     expect(projetos).toHaveLength(6);
-    expect(projetos[0]).toMatchObject({ nome: 'Colab', pagina: 'http://localhost:4401/projetos/colab', categoria: 'Cuidar do lugar onde vive' });
+    expect(projetos[0]).toMatchObject({ nome: 'Colab', pagina: 'http://localhost:4401/projetos/colab', categoria: 'Contribuir para o lugar onde vive' });
   });
 
   test('an unknown address is a 404', async ({ page }) => {
