@@ -1,8 +1,8 @@
 ---
 import type { Project } from '../db/projects.ts';
 
-const { project } = Astro.props as { project: Project };
+const { project, loading } = Astro.props as { project: Project; loading?: 'lazy' };
 ---
 {project.has_icon
-  ? <span class="logo"><img src={`/img/projects/${project.slug}.png`} alt="" width="40" height="40"></span>
+  ? <span class="logo"><img src={`/img/projects/${project.slug}.png`} alt="" width="40" height="40" loading={loading}></span>
   : <span class="logo letter" aria-hidden="true">{project.name[0]}</span>}

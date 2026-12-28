@@ -27,7 +27,7 @@ const projectCategories = [project.category, project.second_category].filter(id 
     <div class="project-title">
       <ProjectLogo project={project} />
       <div>
-        <h1>{project.name}</h1>
+        <h1 id="project-name">{project.name}</h1>
         <ul class="chips"><li class={project.status}>{statusName[project.status]}</li></ul>
       </div>
     </div>
@@ -40,9 +40,10 @@ const projectCategories = [project.category, project.second_category].filter(id 
       </section>
     )}
     <dl>
-      <div><dt>Quem fez</dt><dd>{project.maker}</dd></div>
+      <div><dt>Quem fez</dt><dd>{project.maker}{project.maker_type && ` (${project.maker_type.toLowerCase()})`}</dd></div>
       <div><dt>Onde</dt><dd>{project.place}</dd></div>
       <div><dt>Categoria</dt><dd><ul class="boxes">{projectCategories.map(id => <li>{categoryName(id)}</li>)}</ul></dd></div>
+      {project.format && <div><dt>Formato</dt><dd>{project.format}</dd></div>}
       <div><dt>Último sinal de atividade</dt><dd>{project.last_activity}</dd></div>
     </dl>
     <div class="panel-actions">
@@ -51,3 +52,8 @@ const projectCategories = [project.category, project.second_category].filter(id 
     </div>
   </main>
 </Page>
+<script>
+  // After a reload, the browser takes this page for the list behind the panel, and going back would only change the address.
+  const { pathname } = location;
+  addEventListener('popstate', () => { if (location.pathname !== pathname) location.reload(); });
+</script>

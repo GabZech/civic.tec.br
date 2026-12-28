@@ -1,56 +1,11 @@
 ---
-import BackLink from '../../../components/BackLink.astro';
-import ProjectCard from '../../../components/ProjectCard.astro';
-import { listProjects, type Project } from '../../../db/projects.ts';
-import Page from '../../../layouts/Page.astro';
-import { categoryAt, categoryPath, slugOf } from '../../../lib/addresses.ts';
+// The home page with a category open, so that a link to it, a reload and a search engine all find the list.
+import Home from '../../../components/Home.astro';
+import { categoryAt, slugOf } from '../../../lib/addresses.ts';
 
 const category = categoryAt(Astro.params.category);
 const asked = Astro.params.subcategory;
-const chosen = category?.subcategories.find(({ name }) => slugOf(name) === asked);
-if (!category || (asked && !chosen)) return Astro.rewrite('/404');
-
-const order = { active: 0, unverified: 1, inactive: 2 };
-const all = (await listProjects())
-  .filter(project => [project.category, project.second_category].includes(category.id))
-  .sort((a, b) => order[a.status] - order[b.status] || a.name.localeCompare(b.name, 'pt-BR'));
-const inside = (id: string) => all.filter(project => project.subcategories.includes(id));
-const shown = chosen ? inside(chosen.id) : all;
-const count = (projects: Project[]) => projects.length === 1 ? '1 projeto' : `${projects.length} projetos`;
-
-const path = categoryPath(category);
-// A subcategory without projects would be a dead end.
-const subcategories = category.subcategories.map(subcategory => ({ ...subcategory, projects: inside(subcategory.id) })).filter(({ projects }) => projects.length);
-const title = chosen ? `${chosen.name} | ${category.name}` : category.name;
+const subcategory = category?.subcategories.find(({ name }) => slugOf(name) === asked);
+if (!category || (asked && !subcategory)) return Astro.rewrite('/404');
 ---
-<Page title={`${title}: civic.tec.br`} description={`Projetos de tecnologia cívica no Brasil: ${title}.`}>
-  <main class="explore" id="content" tabindex="-1">
-    <div>
-      <BackLink />
-      <h1 class="category-title"><span class="icon" data-category={category.id}><img src={`/img/${category.id}.svg`} alt="" width="40" height="40"></span>{category.name}</h1>
-    </div>
-    {subcategories.length > 0 && (
-      <nav aria-labelledby="question">
-        <h2 id="question">{category.question}</h2>
-        <ul class="subcategories">
-          {subcategories.map(({ id, name, hint, projects }) => (
-            <li>
-              {/* The chosen one leads back to the whole category */}
-              <a class="subcategory" href={id === chosen?.id ? path : `${path}/${slugOf(name)}`} aria-current={id === chosen?.id ? 'true' : undefined}>
-                <strong>{name}</strong><span class="hint">{hint}</span><span class="count">{count(projects)}</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </nav>
-    )}
-    <section aria-labelledby="results">
-      <div class="results-header">
-        <h2 id="results">{chosen?.name ?? 'Tudo desta categoria'}</h2>
-        <span>{count(shown)}</span>
-        {chosen && <a class="more" href={path}>Ver todos desta categoria</a>}
-      </div>
-      <ul class="cards">{shown.map(project => <ProjectCard project={project} />)}</ul>
-    </section>
-  </main>
-</Page>
+<Home category={category} subcategory={subcategory} />

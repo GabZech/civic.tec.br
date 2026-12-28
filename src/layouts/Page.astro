@@ -38,8 +38,11 @@ const { title, description } = Astro.props;
   </dialog>
   <script>
     const notice = document.querySelector<HTMLDialogElement>('#not-built')!;
-    for (const control of document.querySelectorAll('[data-not-built]')) {
-      control.addEventListener(control instanceof HTMLFormElement ? 'submit' : 'click', event => {
+    // On the document, because a project's panel arrives after the page
+    for (const type of ['click', 'submit']) {
+      document.addEventListener(type, event => {
+        const control = (event.target as Element).closest('[data-not-built]');
+        if (!control || (control instanceof HTMLFormElement) !== (type === 'submit')) return;
         event.preventDefault();
         notice.showModal();
       });
