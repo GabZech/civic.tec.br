@@ -41,7 +41,6 @@ const verbs = [...categories].sort((a, b) => Number(b.verb === 'participar') - N
             </div>
             <p>{project.summary}</p>
             <ul class="chips">
-              <li><span class="dot" data-category={project.category}></span>{project.theme}</li>
               <li>{project.place}</li>
               <li class={project.status}>{statusName[project.status]}</li>
             </ul>

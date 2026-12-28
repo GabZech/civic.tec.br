@@ -288,7 +288,6 @@ h1 {
   font-weight: 600;
 }
 
-.chips .dot { width: 9px; height: 9px; border-radius: 50%; }
 .chips .active { background: #d9f0dc; color: #14532d; }
 .chips .unverified { background: #fff0bf; color: #5c4400; }
 .chips .inactive { background: #3a4263; color: #ffffff; }
@@ -356,7 +355,7 @@ html:has(dialog[open]) { overflow: hidden; background: #466d92; } /* the dimmed 
 [data-category="care"] { --category: #0b5d2a; }
 [data-category="culture"] { --category: #ffc400; }
 .verbs [data-category="culture"] { --category: #a07000; }
-.icon, .dot { background: var(--category); }
+.icon { background: var(--category); }
 .verbs span { color: var(--category); }
 
 .examples .cards { margin-top: 12px; }

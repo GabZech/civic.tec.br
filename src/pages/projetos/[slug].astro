@@ -31,7 +31,6 @@ if (!project) return Astro.rewrite('/404');
       <div><dt>Quem fez</dt><dd>{project.maker}</dd></div>
       <div><dt>Onde</dt><dd>{project.place}</dd></div>
       <div><dt>Categoria</dt><dd><ul class="boxes"><li>{categoryName(project.category)}</li></ul></dd></div>
-      <div><dt>Tema</dt><dd>{project.theme}</dd></div>
       <div><dt>Último sinal de atividade</dt><dd>{project.last_activity}</dd></div>
     </dl>
     <div class="panel-actions">

@@ -13,7 +13,6 @@ export const GET: APIRoute = async () => {
     resumo: project.summary,
     por_que_importa: project.why_it_matters,
     categoria: categoryName(project.category),
-    tema: project.theme,
     lugar: project.place,
     quem_fez: project.maker,
     situacao: statusName[project.status],

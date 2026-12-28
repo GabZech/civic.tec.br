@@ -22,6 +22,16 @@ test.describe('open to the public', () => {
     expect(problems).toEqual([]);
   });
 
+  test('themes are not shown', async ({ page, request }) => {
+    await page.goto('/');
+    const card = page.locator('.card', { hasText: 'Querido Diário' });
+    await expect(card.locator('.chips li')).toHaveText(['Todo o Brasil', 'Ativo']);
+    await page.goto('/projetos/querido-diario');
+    await expect(page.locator('dt')).toHaveText(['Quem fez', 'Onde', 'Categoria', 'Último sinal de atividade']);
+    const { projetos } = await (await request.get('/projetos.json')).json();
+    expect(projetos[0]).not.toHaveProperty('tema');
+  });
+
   test('nothing is wider than the screen', async ({ page }) => {
     for (const width of [320, 390, 768, 1280]) {
       await page.setViewportSize({ width, height: 800 });

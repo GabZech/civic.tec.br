@@ -7,7 +7,6 @@ export interface Project {
   summary: string;
   why_it_matters: string;
   category: string;
-  theme: string;
   place: string;
   maker: string;
   status: 'active' | 'unverified' | 'inactive';
@@ -15,7 +14,7 @@ export interface Project {
   has_icon: boolean;
 }
 
-const COLUMNS = 'slug, name, url, summary, why_it_matters, category, theme, place, maker, status, last_activity, has_icon';
+const COLUMNS = 'slug, name, url, summary, why_it_matters, category, place, maker, status, last_activity, has_icon';
 
 export async function listProjects(): Promise<Project[]> {
   return (await database()).query<Project>(`select ${COLUMNS} from projects order by name`);
