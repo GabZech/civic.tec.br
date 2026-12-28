@@ -1,0 +1,82 @@
+{
+  "slug": "mapa-do-acolhimento",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.mapadoacolhimento.org/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.mapadoacolhimento.org/",
+        "seen": "Site do Mapa do Acolhimento, com pedido de ajuda e mapa de serviços públicos"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abriu o mapa de serviços públicos, que funciona, e a página de pedido de atendimento, que está no ar mas não aceita novos pedidos por enquanto. Nada foi enviado.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.mapadoacolhimento.org/servicos-publicos/",
+        "seen": "Página com filtros por tipo de ajuda e mapa incorporado"
+      },
+      {
+        "url": "https://www.google.com/maps/d/viewer?mid=14r7iFNNFtXVNN5wz3TTP6BVvcBwgu-I",
+        "seen": "Mapa com delegacias, defensorias, casas-abrigo e outros serviços em todo o país"
+      },
+      {
+        "url": "https://atendimento.mapadoacolhimento.org/",
+        "seen": "“Cadastro temporariamente fechado”: há fila e faltam voluntárias"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": "2025-06-05",
+    "proof": [
+      {
+        "url": "https://www.google.com/maps/d/viewer?mid=14r7iFNNFtXVNN5wz3TTP6BVvcBwgu-I",
+        "seen": "Mapa publicado em 5 de junho de 2025"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-11-19",
+    "what": "mudança na página “Como atuamos”",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.mapadoacolhimento.org/wp-json/wp/v2/pages?per_page=8&orderby=modified&_fields=modified,link",
+        "seen": "Página como-atuamos modificada em 19/11/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Mapa do Acolhimento",
+      "why": "O campo atual descreve um tipo de organização, e não quem faz.",
+      "proof": [
+        {
+          "url": "https://www.mapadoacolhimento.org/",
+          "seen": "“Somos uma organização feita por mulheres e para mulheres”"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Mostra onde mulheres que sofreram violência encontram ajuda e, quando há vagas, as liga a psicólogas e advogadas voluntárias.",
+      "why": "O pedido de atendimento com voluntárias está fechado por enquanto, e o texto atual o prometia sem ressalva e omitia o mapa."
+    },
+    "why_it_matters": null
+  },
+  "notice": "O cadastro para atendimento com voluntárias está fechado por enquanto; o mapa de serviços públicos continua funcionando.",
+  "for_maintainer": "O pedido de atendimento com voluntárias está fechado por enquanto, mas o mapa de serviços públicos funciona. O projeto continua como ativo?",
+  "challenge": null
+}

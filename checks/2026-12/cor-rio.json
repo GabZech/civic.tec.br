@@ -1,0 +1,93 @@
+{
+  "slug": "cor-rio",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://cor.rio/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://cor.rio/",
+        "seen": "Centro de Operações e Resiliência da Prefeitura do Rio"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Leu a situação atual da cidade e os avisos mais novos. Conferiu o aplicativo na loja, sem instalar.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://cor.rio/",
+        "seen": "Cidade em Estágio 1 e aviso das 9h10 de 28/12/2026"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=bugarin.t.comando&hl=pt_BR",
+        "seen": "Aplicativo disponível, com mais de 100 mil downloads"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "live",
+    "until": "2026-12-28",
+    "proof": [
+      {
+        "url": "https://cor.rio/",
+        "seen": "“Município do Rio de Janeiro retornou ao Estágio 1”, 28/12/2026 às 09:11"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-28",
+    "what": "aviso novo no site",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://cor.rio/",
+        "seen": "Avisos de 28/12/2026"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=bugarin.t.comando&hl=pt_BR",
+        "seen": "Aplicativo atualizado em 14 de dez. de 2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "second_category": {
+      "value": "care",
+      "why": "O aplicativo também recebe relatos de problemas na cidade.",
+      "proof": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=bugarin.t.comando&hl=pt_BR",
+          "seen": "“O cidadão poderá ainda reportar um problema que afete a mobilidade da cidade”"
+        }
+      ]
+    },
+    "subcategories": {
+      "value": [
+        "water",
+        "getting-around",
+        "report-problem"
+      ],
+      "why": "Acompanha a segunda categoria.",
+      "proof": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=bugarin.t.comando&hl=pt_BR",
+          "seen": "Relatos de acidentes, queda de árvore e alagamentos"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

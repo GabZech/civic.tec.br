@@ -1,0 +1,68 @@
+{
+  "slug": "tainacan",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://tainacan.org/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://tainacan.org/",
+        "seen": "\"Um software livre, flexível e poderoso para criação de repositórios de acervos digitais em WordPress\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri a página do programa no WordPress, confirmei que o arquivo da versão atual está disponível e naveguei na lista de casos de uso, feita com o próprio Tainacan.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://br.wordpress.org/plugins/tainacan/",
+        "seen": "Página do plugin com botão \"Baixar\""
+      },
+      {
+        "url": "https://downloads.wordpress.org/plugin/tainacan.1.5.3.zip",
+        "seen": "O arquivo da versão 1.5.3 responde, com 11,6 MB"
+      },
+      {
+        "url": "https://tainacan.org/casos-de-uso/",
+        "seen": "Acervo com filtros por estado e país"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": "2026-12-15",
+    "proof": [
+      {
+        "url": "https://api.wordpress.org/plugins/info/1.0/tainacan.json",
+        "seen": "Versão 1.5.3, de 15/12/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-15",
+    "what": "Lançamento da versão 1.5.3",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://api.wordpress.org/plugins/info/1.0/tainacan.json",
+        "seen": "Última atualização em 15/12/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

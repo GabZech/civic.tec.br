@@ -1,0 +1,71 @@
+{
+  "slug": "fatima",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.aosfatos.org/fatima/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.aosfatos.org/fatima/",
+        "seen": "'Fale com a robô checadora Fátima para verificar informações e interagir com o conteúdo do Aos Fatos'"
+      }
+    ]
+  },
+  "works": {
+    "answer": "unknown",
+    "tried": "Opened the chat: it loads, starts a guest session and suggests questions. No question was sent, because the checking rules forbid sending messages, so an answer was not seen.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.aosfatos.org/fatima/",
+        "seen": "Text box 'Pergunte para a Fátima' and suggestions 'Trump fugiu do jantar do G20?' and 'Lula tem um clone?'"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-22",
+    "proof": [
+      {
+        "url": "https://www.aosfatos.org/fatima/",
+        "seen": "Suggests the question 'Trump fugiu do jantar do G20?'"
+      },
+      {
+        "url": "https://www.aosfatos.org/noticias/video-trump-fugindo-jantar-g20/",
+        "seen": "The check behind that suggestion was published on 22/12/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-22",
+    "what": "Sugestão de pergunta baseada em uma checagem publicada nesse dia",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.aosfatos.org/noticias/video-trump-fugindo-jantar-g20/",
+        "seen": "Published 22/12/2026"
+      },
+      {
+        "url": "https://www.aosfatos.org/noticias/robo-checadora-fatima-ganha-novo-design-e-integracao-com-o-site-do-aos-fatos/",
+        "seen": "07/07/2025: new design and integration with the site"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Robô de conversa que responde se uma informação é verdadeira, com base nas checagens do Aos Fatos.",
+      "why": "The current text does not say where the answers come from; they use only the outlet's own checks and reports."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": "A conversa abre, mas não enviamos mensagens. Você pode fazer uma pergunta à Fátima e confirmar que ela responde?",
+  "challenge": null
+}

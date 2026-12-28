@@ -1,0 +1,88 @@
+{
+  "slug": "cittamobi",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.cittamobi.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.cittamobi.com.br/",
+        "seen": "Site do próprio aplicativo, com links para as lojas e para a consulta de linhas no navegador"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Consulta de linhas no navegador: Pernambuco, Recife e a linha 011, com paradas, horários e mapa. O aplicativo está na loja, mas não foi instalado, então a previsão em tempo real não foi testada.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://linhas.cittamobi.com.br/linha/transporte_publico-Recife-Borborema-Imperial-BV-011-Piedade-Derby-d5be97409482",
+        "seen": "Linha 011 Piedade / Derby com 54 paradas, primeira partida às 05:45 e trajeto no mapa"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=br.com.cittabus&hl=pt_BR",
+        "seen": "Aplicativo disponível, com mais de 10 milhões de downloads"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "live",
+    "until": "2026-12-11",
+    "proof": [
+      {
+        "url": "https://play.google.com/store/apps/details?id=br.com.cittabus&hl=pt_BR",
+        "seen": "'Atualizado em 11 de dez. de 2026'. É a data do aplicativo: as páginas de linhas não mostram quando os horários foram atualizados"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-11",
+    "what": "Atualização do aplicativo na loja do Google",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://play.google.com/store/apps/details?id=br.com.cittabus&hl=pt_BR",
+        "seen": "Atualizado em 11 de dez. de 2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "format": {
+      "value": "Aplicativo e site",
+      "why": "As linhas e os horários também podem ser consultados no navegador",
+      "proof": [
+        {
+          "url": "https://linhas.cittamobi.com.br/linha/transporte_publico-Recife-Borborema-Imperial-BV-011-Piedade-Derby-d5be97409482",
+          "seen": "Horários e paradas de uma linha abertos sem instalar nada"
+        }
+      ]
+    },
+    "formats": {
+      "value": [
+        "app",
+        "site"
+      ],
+      "why": "As linhas e os horários também podem ser consultados no navegador",
+      "proof": [
+        {
+          "url": "https://linhas.cittamobi.com.br/linha/transporte_publico-Recife-Borborema-Imperial-BV-011-Piedade-Derby-d5be97409482",
+          "seen": "Horários e paradas de uma linha abertos sem instalar nada"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

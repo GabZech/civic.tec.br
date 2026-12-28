@@ -1,0 +1,68 @@
+{
+  "slug": "qedu",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://qedu.org.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://portaliede.org.br/contribuicao/dados-do-censo-escolar-2025-ja-estao-disponiveis-no-qedu/",
+        "seen": "Iede: 'Na plataforma qedu.org.br, selecione a aba Censo Escolar'"
+      }
+    ]
+  },
+  "works": {
+    "answer": "unknown",
+    "tried": "Opened the home page twice and the page of São Paulo's schools: the server refused this network every time (403). Its makers said in 08/2026 that the Ideb 2025 data were on it, but nobody was seen using it since.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://qedu.org.br/",
+        "seen": "403, 'Request blocked'"
+      },
+      {
+        "url": "https://portaliede.org.br/contribuicao/apontamentos-dos-resultados-do-ideb-2025/",
+        "seen": "07/08/2026: 'Para navegar pelos dados atualizados, acesse o portal QEdu'"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "yearly",
+    "until": "2025",
+    "proof": [
+      {
+        "url": "https://portaliede.org.br/contribuicao/apontamentos-dos-resultados-do-ideb-2025/",
+        "seen": "Ideb e Saeb 2025: 'Dados já estão disponíveis no QEdu'"
+      },
+      {
+        "url": "https://portaliede.org.br/contribuicao/dados-do-censo-escolar-2025-ja-estao-disponiveis-no-qedu/",
+        "seen": "Censo Escolar 2025 'já pode ser consultado no portal QEdu'"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-08-07",
+    "what": "Inclusão dos dados do Ideb 2025",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://portaliede.org.br/contribuicao/apontamentos-dos-resultados-do-ideb-2025/",
+        "seen": "text of 07/08/2026 by Iede, which runs QEdu"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

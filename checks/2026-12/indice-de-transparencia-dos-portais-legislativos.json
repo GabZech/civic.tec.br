@@ -1,0 +1,93 @@
+{
+  "slug": "indice-de-transparencia-dos-portais-legislativos",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.senado.leg.br/institucional/transparencia/itpl/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.senado.leg.br/institucional/transparencia/itpl/",
+        "seen": "page of the Índice de Transparência dos Portais Legislativos"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "The page failed once (502) and opened later. The spreadsheet, manual and report downloaded; their contents were not opened.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www12.senado.leg.br/transparencia/indice-de-transparencia-dos-portais-legislativos/itpl.zip",
+        "seen": "zip file, 80 KB"
+      },
+      {
+        "url": "https://www12.senado.leg.br/transparencia/indice-de-transparencia-dos-portais-legislativos/manual_itpl",
+        "seen": "PDF, 803 KB"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": "2022",
+    "proof": [
+      {
+        "url": "https://www.senado.leg.br/institucional/transparencia/itpl/",
+        "seen": "the only result shown is the Senate's own, first quarter of 2022"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2022-10-27",
+    "what": "Revisão da planilha de aplicação",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www12.senado.leg.br/transparencia/indice-de-transparencia-dos-portais-legislativos",
+        "seen": "file 'indice de transparencia portal - REVISAO EM 27-10-22.ods'"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "doubt",
+    "reason": "É um método para avaliar portais, com manual e planilha. Qualquer pessoa pode aplicar, mas a monitoria é só para servidores, e não há notas de outras casas para consultar.",
+    "repeats": null
+  },
+  "changes": {
+    "format": {
+      "value": "Manual e planilha",
+      "why": "It is a kit to run an evaluation, not a published index",
+      "proof": [
+        {
+          "url": "https://www.senado.leg.br/institucional/transparencia/itpl/",
+          "seen": "'A equipe que deseja aplicar o Índice escolhe uma Casa Legislativa'; buttons for planilha, manual and relatório"
+        }
+      ]
+    },
+    "formats": {
+      "value": [
+        "site"
+      ],
+      "why": "There is no panel with scores to consult",
+      "proof": [
+        {
+          "url": "https://www.senado.leg.br/institucional/transparencia/itpl/",
+          "seen": "'A equipe que deseja aplicar o Índice escolhe uma Casa Legislativa'; buttons for planilha, manual and relatório"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Manual e planilha para avaliar a transparência do site de uma câmara, assembleia ou do Congresso.",
+      "why": "The old text suggested that scores of legislative houses can be consulted; the page offers the method and only the Senate's own result."
+    },
+    "why_it_matters": {
+      "value": "Com um roteiro pronto, um grupo de moradores pode checar o site da câmara da sua cidade e cobrar o que falta.",
+      "why": "The old text spoke of evaluations already made."
+    }
+  },
+  "notice": "",
+  "for_maintainer": "O índice do Senado é um manual com planilha para avaliar sites de câmaras, com monitoria só para servidores: ele fica no mapa?",
+  "challenge": null
+}

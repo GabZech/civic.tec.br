@@ -1,0 +1,68 @@
+{
+  "slug": "instituto-cidade-democratica",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://cidadedemocratica.org.br/",
+    "link_kind": "organization",
+    "proof": [
+      {
+        "url": "https://cidadedemocratica.org.br/",
+        "seen": "\"O Cidade Democrática é uma organização da sociedade civil que, desde 2008, atua na promoção de processos participativos\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the home page, the list of past work and the accounts. The site presents the organisation and has a contact form; there is no tool to use on it.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://cidadedemocratica.org.br/oque-ja-fizemos/",
+        "seen": "List of projects made for governments and partners"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": "2025",
+    "proof": [
+      {
+        "url": "https://cidadedemocratica.org.br/oque-ja-fizemos/",
+        "seen": "Newest project: \"Participação Zero Click (2025 – atual)\""
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-09-16",
+    "what": "Alteração em uma página do site",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://cidadedemocratica.org.br/wp-json/wp/v2/pages?per_page=3&orderby=modified",
+        "seen": "Page \"teste\" modified on 2026-09-16"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "no",
+    "reason": "É uma organização que presta serviços a governos e a outras organizações, não uma ferramenta para cidadãos. O projeto dela que cabe no mapa, a Empurrando Juntas, já tem página própria.",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Organização que ajuda governos e grupos a fazer consultas à população, com plataformas digitais e encontros.",
+      "why": "The current text reads as if the visitor could use tools on the site, but it only presents the services of an organisation."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": "O Instituto Cidade Democrática é uma organização, e não um projeto. Tiramos do mapa e deixamos só a Empurrando Juntas, que já tem página?",
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "care.last_sign: 2025 to 2026-09-16, from the page dates of the site"
+    ]
+  }
+}

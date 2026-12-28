@@ -1,0 +1,53 @@
+{
+  "slug": "rota-da-reciclagem",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.rotadareciclagem.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.rotadareciclagem.com.br/",
+        "seen": "\"Rota da Reciclagem\", com mapa e \"Conceito e conteúdo desenvolvido por Tetra Pak\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Busquei \"Avenida Paulista, São Paulo\" no mapa.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.rotadareciclagem.com.br/",
+        "seen": "O mapa mostrou cooperativas, comércios e pontos de entrega em volta, com nome e endereço do mais próximo (PEV Extra Brigadeiro)"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": null,
+    "what": "O site não mostra a data de atualização dos pontos.",
+    "ended": false,
+    "proof": []
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Mapa de cooperativas, comércios e pontos de entrega que recebem recicláveis, com busca por endereço.",
+      "why": "O texto era vago e não dizia que é um mapa com busca."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "dicionario-de-favelas-marielle-franco",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://wikifavelas.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://wikifavelas.com.br/",
+        "seen": "\"Descubra, produza e compartilhe histórias e memórias das favelas e periferias\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "A página inicial abriu uma vez, com a busca e os verbetes em destaque. Depois disso, ela, um verbete, a página sobre o projeto, as mudanças recentes e a lista de novos verbetes falharam em cerca de dez tentativas ao longo da sessão.",
+    "failure": "temporary",
+    "proof": [
+      {
+        "url": "https://wikifavelas.com.br/index.php/P%C3%A1gina_principal",
+        "seen": "Abriu na primeira visita; depois, erro 502 ou nenhuma resposta"
+      },
+      {
+        "url": "https://wikifavelas.com.br/index.php/Batalha_de_Slam",
+        "seen": "Erro 502 (Bad Gateway)"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": null,
+    "what": "",
+    "ended": false,
+    "proof": []
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

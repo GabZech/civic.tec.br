@@ -1,0 +1,77 @@
+{
+  "slug": "politicando-apuracao",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "link_kind": "site",
+    "url": "https://www.politicando.site/",
+    "proof": [
+      {
+        "url": "https://www.politicando.site/",
+        "seen": "\"Politicando: acompanhe o 2º turno ao vivo\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "failure": null,
+    "tried": "Abri a lista de candidatos e a apuração. Nas primeiras tentativas a apuração veio vazia ou bloqueada; depois mostrou o resultado final. O mapa e os resultados por estado pedem conta, e não os abri.",
+    "proof": [
+      {
+        "url": "https://www.politicando.site/apuracao?turno=2",
+        "seen": "100% apurado, com votos e porcentagens dos dois candidatos a presidente"
+      },
+      {
+        "url": "https://www.politicando.site/candidatos",
+        "seen": "Candidatos com a votação do 1º turno"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "election",
+    "until": "2026",
+    "proof": [
+      {
+        "url": "https://www.politicando.site/apuracao?turno=2",
+        "seen": "\"Totalização encerrada pelo TSE\", 2º turno de 2026"
+      }
+    ]
+  },
+  "care": {
+    "ended": false,
+    "last_sign": "2026-10",
+    "what": "Resultado final do 2º turno publicado",
+    "proof": [
+      {
+        "url": "https://www.politicando.site/apuracao?turno=2",
+        "seen": "Resultado final do 2º turno, com 100% apurado"
+      },
+      {
+        "url": "https://votae.org/eleicoes-2026",
+        "seen": "2º turno em 25 de outubro de 2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "doubt",
+    "reason": "É o mesmo projeto que o Politicando, com o mesmo nome e a mesma empresa. Este é o endereço oficial, com a apuração no menu; o quiz só aparece no menu do outro endereço.",
+    "repeats": "politicando"
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Mostra os candidatos de 2026 e o resultado do 1º e do 2º turno, com dados do TSE. Parte dos resultados exige conta.",
+      "why": "A apuração terminou e inclui os dois turnos; o mapa e os resultados por estado pedem cadastro."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": "O Politicando aparece duas vezes no mapa. Posso juntar as duas páginas em uma só, com o endereço oficial politicando.site, mesmo que o quiz só apareça no menu do outro endereço?",
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "belongs e pergunta: não dá para afirmar que o quiz só existe no endereço antigo, porque a página do quiz no novo nos bloqueou; ele apenas saiu do menu",
+      "care.last_sign: de 25/10/2026 para 10/2026, porque a página não mostra a data"
+    ]
+  }
+}

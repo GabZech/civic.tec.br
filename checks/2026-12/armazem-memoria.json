@@ -1,0 +1,106 @@
+{
+  "slug": "armazem-memoria",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://armazemmemoria.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://armazemmemoria.com.br/",
+        "seen": "\"Bem-vindos e bem-vindas ao nosso acervo virtual. Boa pesquisa!\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri o centro de referência indígena, a biblioteca de documentos e um dos acervos, que mostrou as pastas digitalizadas.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://armazemmemoria.com.br/centros-indigena/",
+        "seen": "Coleções com número de páginas e link para cada uma"
+      },
+      {
+        "url": "https://app.docvirt.com/listaarmmemcrv_t_doc",
+        "seen": "Biblioteca de documentos com 8 acervos e 1.167.199 páginas"
+      },
+      {
+        "url": "https://app.docvirt.com/DocIndio",
+        "seen": "Leitor abre com as pastas de microfilmes do acervo do SPI"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": "2025-02-10",
+    "proof": [
+      {
+        "url": "https://armazemmemoria.com.br/wp-json/wp/v2/pages?orderby=modified",
+        "seen": "Página \"Casos Esquecidos da CNV\" alterada em 10/02/2025"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2025-02-13",
+    "what": "Atualização da página de publicações",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://armazemmemoria.com.br/wp-json/wp/v2/pages?orderby=modified",
+        "seen": "Página \"Publicações\" alterada em 13/02/2025"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Armazém Memória",
+      "why": "O projeto assina o próprio site e tem equipe, criada por Marcelo Zelic em 2001.",
+      "proof": [
+        {
+          "url": "https://armazemmemoria.com.br/marcelo-zelic-presente/",
+          "seen": "\"Marcelo criou o Armazém Memória em 2001\""
+        },
+        {
+          "url": "https://armazemmemoria.com.br/lives-e-palestras",
+          "seen": "\"Desenvolvido por Armazém Memória. Coordenação: Marcelo Zelic\""
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Iniciativa da sociedade civil",
+      "why": "Foi criado por um pesquisador, junto a entidades e organizações populares.",
+      "proof": [
+        {
+          "url": "https://armazemmemoria.com.br/marcelo-zelic-presente/",
+          "seen": "Centros criados \"junto a entidades e organizações populares\""
+        }
+      ]
+    },
+    "maker_group": {
+      "value": "organization",
+      "why": "É uma iniciativa coletiva da sociedade civil, com equipe própria.",
+      "proof": [
+        {
+          "url": "https://armazemmemoria.com.br/publicacoes/",
+          "seen": "Livros com textos \"produzidos por sua equipe de pesquisadores indígenas\""
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Acervo com milhões de páginas digitalizadas sobre povos indígenas, ditadura, luta pela terra e outras lutas sociais.",
+      "why": "\"Centros de referência digitais\" é vago; o texto novo diz o que se encontra."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

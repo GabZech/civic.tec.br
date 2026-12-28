@@ -1,0 +1,70 @@
+{
+  "slug": "nohs-somos",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "no",
+    "url": "https://nohssomos.com.br/mapa-lgbti/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://nohssomos.com.br/",
+        "seen": "Home page of the company, which also sells diversity consulting to businesses"
+      },
+      {
+        "url": "https://nohssomos.com.br/mapa-lgbti/",
+        "seen": "The page about the map itself, \"1º mapa LGBTI+ no Brasil\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "Opened the map from the link on the company site, twice in the session, and looked up its address in the public DNS. The page about the map opens, the map does not. No app was found on Google Play.",
+    "failure": "permanent",
+    "proof": [
+      {
+        "url": "https://mapalgbti.nohssomos.com.br/onboarding",
+        "seen": "Did not open in any attempt"
+      },
+      {
+        "url": "https://dns.google/resolve?name=mapalgbti.nohssomos.com.br",
+        "seen": "The name points to a Heroku address that has no server behind it any more: no IP in the answer"
+      },
+      {
+        "url": "https://play.google.com/store/search?q=nohs%20somos%20mapa%20lgbti&c=apps&hl=pt_BR",
+        "seen": "No Nohs Somos app in the results"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2023-09-04",
+    "what": "Último texto no blog da empresa",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://nohssomos.com.br/2023/09/04/diversidade-e-inclusao-na-maratona-do-orgulho/",
+        "seen": "Newest post linked on the home page and first on the blog, dated 4 September 2023 in its address"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Mostrava lugares acolhedores para a comunidade LGBTI+, avaliados por pessoas da própria comunidade.",
+      "why": "O mapa não abre mais, então o texto vai para o passado e diz de onde vinham as avaliações."
+    },
+    "why_it_matters": null
+  },
+  "notice": "O mapa saiu do ar. O site da empresa continua aberto.",
+  "for_maintainer": null,
+  "challenge": null
+}

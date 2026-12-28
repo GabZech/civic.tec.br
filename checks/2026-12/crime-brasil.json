@@ -1,0 +1,103 @@
+{
+  "slug": "crime-brasil",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://crimebrasil.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://crimebrasil.com.br/",
+        "seen": "Página do próprio projeto, com busca por cidade ou bairro"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Busca por Porto Alegre e Pinheiros, e abertura das páginas de Feira de Santana (BA) e do bairro de Pinheiros (SP). Não foi encontrado um mapa interativo nas páginas abertas.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://crimebrasil.com.br/bairro/sp/sao-paulo/pinheiros",
+        "seen": "12.397 ocorrências de nov/2025 a out/2026, por tipo, com fonte SSP/SP"
+      },
+      {
+        "url": "https://crimebrasil.com.br/cidade/ba/feira-de-santana",
+        "seen": "Página da cidade com registros, tipos de crime e comparação com o estado"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-10",
+    "proof": [
+      {
+        "url": "https://crimebrasil.com.br/bairro/sp/sao-paulo/pinheiros",
+        "seen": "'Dados atualizados em Out/2026'"
+      },
+      {
+        "url": "https://crimebrasil.com.br/rankings",
+        "seen": "Análise com dados de janeiro a outubro de 2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-22",
+    "what": "Análise publicada na página de rankings",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://crimebrasil.com.br/rankings",
+        "seen": "'Análise do Crime Brasil, 22/12/2026'"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "format": {
+      "value": "Site com indicadores",
+      "why": "O que se consulta de graça são páginas com números, gráficos e rankings. Não há mapa interativo nas páginas abertas, e a API é vendida sob orçamento",
+      "proof": [
+        {
+          "url": "https://crimebrasil.com.br/bairro/sp/sao-paulo/pinheiros",
+          "seen": "Página inteira com gráficos e listas, sem mapa"
+        },
+        {
+          "url": "https://crimebrasil.com.br/servicos/api",
+          "seen": "API oferecida em 'Sob orçamento e API', com botão 'Pedir orçamento'"
+        }
+      ]
+    },
+    "formats": {
+      "value": [
+        "site",
+        "dashboard"
+      ],
+      "why": "Sem mapa interativo nas páginas abertas, e a API não é aberta ao público",
+      "proof": [
+        {
+          "url": "https://crimebrasil.com.br/bairro/sp/sao-paulo/pinheiros",
+          "seen": "Gráficos e listas, sem mapa"
+        },
+        {
+          "url": "https://crimebrasil.com.br/servicos/api",
+          "seen": "'Pedir orçamento' para receber dados por API"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Mostra registros de crimes por cidade e bairro, com dados oficiais, rankings e comparações. Relatórios por endereço são pagos.",
+      "why": "O texto falava em mapa e API: não foi visto mapa interativo e a API só é entregue por orçamento"
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

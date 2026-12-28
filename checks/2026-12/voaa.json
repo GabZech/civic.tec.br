@@ -1,0 +1,79 @@
+{
+  "slug": "voaa",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://nova.voaa.me/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://nova.voaa.me/",
+        "seen": "Página da Voaa: \"plataforma de vaquinhas do Brasil com 100% das histórias verificadas\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "Abri a lista de vaquinhas e cliquei em seis delas, a mais recente mais de uma vez. Todas levaram ao site da Vaquinha do Razões com o aviso \"Nenhuma vaquinha encontrada\", então não há como ler a história nem doar. Uma vaquinha própria desse outro site abriu normalmente.",
+    "failure": "temporary",
+    "proof": [
+      {
+        "url": "https://nova.voaa.me/campanhas",
+        "seen": "Lista com 12 vaquinhas, valores e metas"
+      },
+      {
+        "url": "https://vaquinhadorazoes.com/vaquinha/21082615036308",
+        "seen": "Destino da primeira vaquinha da lista: \"Nenhuma vaquinha encontrada\""
+      },
+      {
+        "url": "https://vaquinhadorazoes.com/vaquinha/17082619143605",
+        "seen": "Destino de outra vaquinha da lista: \"Nenhuma vaquinha encontrada\""
+      },
+      {
+        "url": "https://vaquinhadorazoes.com/vaquinha/04122609387866",
+        "seen": "Vaquinha do outro site, para comparar: abre com texto e chave Pix"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": "2026-08-21",
+    "proof": [
+      {
+        "url": "https://nova.voaa.me/campanhas",
+        "seen": "A lista não mostra datas. A primeira em \"Mais Recentes\" tem o código 21082615036308, que parece começar pela data de criação (21/08/26)"
+      },
+      {
+        "url": "https://vaquinhadorazoes.com/vaquinha/04122609387866",
+        "seen": "Uma vaquinha listada em \"Este mês\" tem código que começa por 041226, o que apoia essa leitura"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-08-21",
+    "what": "Vaquinha mais recente da lista, com data deduzida do código dela",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://nova.voaa.me/campanhas",
+        "seen": "Primeira da lista \"Mais Recentes\", de código 21082615036308"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Lista vaquinhas para saúde e moradia. A equipe afirma verificar cada história antes de publicar.",
+      "why": "O texto atual não diz para que são as vaquinhas e trata a verificação como fato, quando é o que a própria Voaa afirma."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": "No seu navegador, ao clicar em uma vaquinha de nova.voaa.me/campanhas, a página dela abre ou aparece \"Nenhuma vaquinha encontrada\"?",
+  "challenge": null
+}

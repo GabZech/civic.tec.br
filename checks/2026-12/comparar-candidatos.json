@@ -1,0 +1,74 @@
+{
+  "slug": "comparar-candidatos",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "no",
+    "url": "https://compararcandidatos.com.br/",
+    "link_kind": "none",
+    "proof": [
+      {
+        "url": "https://compararcandidatos.com.br/",
+        "seen": "404 DEPLOYMENT_NOT_FOUND, from the hosting company: nothing is published at the address"
+      },
+      {
+        "url": "https://fastcompanybrasil.com/news/tem-meu-voto-huck-sai-do-ar-comparar-candidatos/",
+        "seen": "Story of 1 October 2026: \"O Comparar Candidatos reúne fichas eleitorais e organiza por tema os planos de governo apresentados ao TSE\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "Opened the home page several times over the session, and the search and themes pages: all answer that nothing is published there. A web search still shows its old pages, and found no new address.",
+    "failure": "permanent",
+    "proof": [
+      {
+        "url": "https://compararcandidatos.com.br/",
+        "seen": "404 DEPLOYMENT_NOT_FOUND in every visit"
+      },
+      {
+        "url": "https://compararcandidatos.com.br/temas",
+        "seen": "Same error"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "election",
+    "until": "2026",
+    "proof": [
+      {
+        "url": "https://fastcompanybrasil.com/news/tem-meu-voto-huck-sai-do-ar-comparar-candidatos/",
+        "seen": "Story of 1 October 2026: \"O Comparar Candidatos reúne fichas eleitorais e organiza por tema os planos de governo apresentados ao TSE\""
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-10-01",
+    "what": "Site no ar para as eleições de 2026, segundo a imprensa",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://fastcompanybrasil.com/news/tem-meu-voto-huck-sai-do-ar-comparar-candidatos/",
+        "seen": "Story of 1 October 2026: \"O Comparar Candidatos reúne fichas eleitorais e organiza por tema os planos de governo apresentados ao TSE\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "O site ajudou a comparar candidatos nas eleições de 2026 e depois saiu do ar.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "freshness and care: replaced a title kept by a web search with a dated news story that describes the site working on 2026-10-01",
+      "notice: no longer says it went down after the elections, which has no dated proof"
+    ]
+  }
+}

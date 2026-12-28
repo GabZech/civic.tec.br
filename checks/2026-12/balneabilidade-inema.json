@@ -1,0 +1,84 @@
+{
+  "slug": "balneabilidade-inema",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://balneabilidade.inema.ba.gov.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://balneabilidade.inema.ba.gov.br/",
+        "seen": "Balneabilidade, INEMA: mapa e busca por costa, município e praia"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abriu o mapa, a lista de boletins e o resultado da busca pelas praias de Salvador.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://balneabilidade.inema.ba.gov.br/index.php/index/resultadoPesquisa/?idcosta=1&idpraia=-1&municipio=-1&idpontomedicao=-1&dataDaColeta=-1&filtrarPhone=false",
+        "seen": "Lista das praias de Salvador com a qualidade; Periperi aparece como “Imprópria”"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "live",
+    "until": "2026-12-21",
+    "proof": [
+      {
+        "url": "https://balneabilidade.inema.ba.gov.br/index.php/relatoriodebalneabilidade/boletim",
+        "seen": "Campanha 44/2026, de 21/12/2026, em todas as sete costas"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-21",
+    "what": "boletim novo",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://balneabilidade.inema.ba.gov.br/index.php/relatoriodebalneabilidade/boletim",
+        "seen": "“Atualizado em 21/12/2026”"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "formats": {
+      "value": [
+        "site",
+        "map"
+      ],
+      "why": "A página inicial é um mapa das praias.",
+      "proof": [
+        {
+          "url": "https://balneabilidade.inema.ba.gov.br/",
+          "seen": "Mapa com legenda Própria, Imprópria e Indisponível"
+        }
+      ]
+    },
+    "format": {
+      "value": "Site e mapa",
+      "why": "A página inicial é um mapa das praias.",
+      "proof": [
+        {
+          "url": "https://balneabilidade.inema.ba.gov.br/",
+          "seen": "Mapa com legenda Própria, Imprópria e Indisponível"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

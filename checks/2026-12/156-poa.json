@@ -1,0 +1,59 @@
+{
+  "slug": "156-poa",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://prefeitura.poa.br/smtc/aplicativo-156poa",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://prefeitura.poa.br/smtc/aplicativo-156poa",
+        "seen": "Página \"Aplicativo 156+POA\" da prefeitura; o endereço antigo (node/26109) leva a ela"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Li a página do serviço, a Google Play e o balanço da prefeitura. Não entrei, porque os pedidos exigem conta gov.br.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://prefeitura.poa.br/smtc/noticias/central-do-cidadao-156-registra-mais-de-2423-mil-interacoes-em-outubro",
+        "seen": "19.342 solicitações pelo aplicativo em outubro de 2026"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=br.gov.rs.portoalegre.app&hl=pt_BR&gl=BR",
+        "seen": "Disponível para instalar; duas avaliações do fim de 2026 reclamam do agendamento de consultas"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2026-12-14",
+    "what": "Atualização do aplicativo na Google Play.",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://play.google.com/store/apps/details?id=br.gov.rs.portoalegre.app&hl=pt_BR&gl=BR",
+        "seen": "\"Atualizado em 14 de dez. de 2026\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

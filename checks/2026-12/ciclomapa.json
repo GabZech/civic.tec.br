@@ -1,0 +1,98 @@
+{
+  "slug": "ciclomapa",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://ciclomapa.app/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://ciclomapa.app/",
+        "seen": "O próprio mapa, com busca, rotas e métricas por cidade"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abriu o mapa em São Paulo e as métricas da cidade. Nas duas primeiras tentativas deu erro (403 em alguns arquivos); depois abriu normalmente três vezes. Não calculou rota.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://ciclomapa.app/?lat=-23.55&lng=-46.63&z=12",
+        "seen": "Ciclovias, ciclofaixas, bicicletários e oficinas desenhados no mapa; São Paulo com 280 km de ciclovias"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": "2026-12-22",
+    "proof": [
+      {
+        "url": "https://ciclomapa.app/?lat=-23.55&lng=-46.63&z=12",
+        "seen": "Métricas de São Paulo: “Dados obtidos do OSM há 6 dias”, visto em 28/12/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-26",
+    "what": "mudança no código do projeto",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://github.com/cmdalbem/ciclomapa/commits/",
+        "seen": "Várias mudanças em 26/12/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "União de Ciclistas do Brasil e ITDP Brasil",
+      "why": "A autoria estava por conferir.",
+      "proof": [
+        {
+          "url": "https://www.uniaodeciclistas.org.br/atuacao/ciclomapa/",
+          "seen": "“surgiu do esforço conjunto da União dos Ciclistas do Brasil (UCB) e do […] ITDP Brasil”"
+        },
+        {
+          "url": "https://github.com/cmdalbem/ciclomapa",
+          "seen": "UCB e ITDP são “two civil society organizations”"
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Organizações da sociedade civil",
+      "why": "A autoria estava por conferir.",
+      "proof": [
+        {
+          "url": "https://github.com/cmdalbem/ciclomapa",
+          "seen": "UCB e ITDP são “two civil society organizations”"
+        }
+      ]
+    },
+    "maker_group": {
+      "value": "organization",
+      "why": "A autoria estava por conferir.",
+      "proof": [
+        {
+          "url": "https://github.com/cmdalbem/ciclomapa",
+          "seen": "UCB e ITDP são “two civil society organizations”"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Mapa de ciclovias, bicicletários e oficinas nas cidades do país, que também sugere rotas de bicicleta.",
+      "why": "“Rotas mais seguras” é promessa do projeto; ele mesmo avisa que as rotas são sugestões automáticas."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "cruzagrafos",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://cruzagrafos.abraji.org.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://cruzagrafos.abraji.org.br/",
+        "seen": "\"ferramenta gráfica de software livre para verificações cruzadas e investigações avançadas de dados\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "unknown",
+    "tried": "Abri a página inicial, a metodologia e os números da base. A busca e os grafos exigem conta de associado da Abraji, então não foram testados.",
+    "failure": null,
+    "proof": []
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2026",
+    "what": "A página do projeto na Abraji cita reportagens de 2026 feitas com a ferramenta",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.abraji.org.br/projetos/cruzagrafos",
+        "seen": "Usos da ferramenta por Repórter Brasil, BBC News Brasil e revista piauí em 2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "doubt",
+    "reason": "O acesso é exclusivo para associados da Abraji, que só aceita jornalistas, professores e estudantes de jornalismo.",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Abraji e Brasil.IO",
+      "why": "A Abraji credita os dois pela criação.",
+      "proof": [
+        {
+          "url": "https://www.abraji.org.br/projetos/cruzagrafos",
+          "seen": "\"Lançado em 2020 pela Abraji e pelo Brasil.IO\""
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Mostra em grafos os vínculos entre empresas, sócios, candidatos e multas ambientais. Só associados da Abraji podem usar.",
+      "why": "O texto atual diz só que exige login, mas a conta é restrita a associados da Abraji."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": "Só associados da Abraji, que são jornalistas, professores e estudantes de jornalismo, podem usar o CruzaGrafos. Ele deve ficar no mapa, que pede acesso para qualquer pessoa?",
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "belongs.reason e for_maintainer: a Abraji também aceita professores de jornalismo como associados."
+    ]
+  }
+}

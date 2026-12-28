@@ -1,0 +1,69 @@
+{
+  "slug": "achados-e-pedidos",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.achadosepedidos.org.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.achadosepedidos.org.br/",
+        "seen": "Título \"Achados e Pedidos (2017-2026): Missão Cumprida\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "Abri a página inicial: não há mais busca nem pedidos, só uma mensagem de despedida e links para relatórios.",
+    "failure": "permanent",
+    "proof": [
+      {
+        "url": "https://www.achadosepedidos.org.br/",
+        "seen": "\"A plataforma Achados e Pedidos foi desativada em 31 de janeiro de 2026.\""
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-01-31",
+    "proof": [
+      {
+        "url": "https://www.achadosepedidos.org.br/",
+        "seen": "Data em que a plataforma foi desativada"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-01-31",
+    "what": "Anúncio do encerramento da plataforma",
+    "ended": true,
+    "proof": [
+      {
+        "url": "https://www.achadosepedidos.org.br/",
+        "seen": "\"encerra suas atividades\"; \"a busca ativa tenha sido encerrada\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Reunia pedidos de informação feitos pela Lei de Acesso à Informação e suas respostas. Hoje o site só leva a relatórios e guias.",
+      "why": "O texto atual diz que o acervo segue disponível, mas a busca de pedidos saiu do ar; restam relatórios, manuais e guias."
+    },
+    "why_it_matters": {
+      "value": "Uma resposta dada a uma pessoa pode servir a muitas. O acervo evitava pedidos repetidos, e os guias ainda ensinam a cobrar respostas.",
+      "why": "O texto atual fala do acervo no presente, mas ele não pode mais ser consultado."
+    }
+  },
+  "notice": "A plataforma foi desativada em 31 de janeiro de 2026, e os pedidos não podem mais ser consultados.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

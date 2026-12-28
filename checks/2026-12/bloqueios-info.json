@@ -1,0 +1,71 @@
+{
+  "slug": "bloqueios-info",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://bloqueios.info/pt/linha-do-tempo/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://bloqueios.info/pt/linha-do-tempo/",
+        "seen": "\"plataforma de monitoramento de casos que levaram, puderam levar ou podem levar a bloqueios de aplicações de Internet no Brasil\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri a linha do tempo, a lista de casos (Bloqueioteca), o blog e a página Sobre.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://bloqueios.info/pt/linha-do-tempo/",
+        "seen": "Casos de 2007 a 2024, cada um com data, resumo e link"
+      },
+      {
+        "url": "https://bloqueios.info/pt/bloqueioteca/",
+        "seen": "Tabela de casos com data e motivo"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2024-09-19",
+    "proof": [
+      {
+        "url": "https://bloqueios.info/pt/bloqueioteca/",
+        "seen": "Caso mais recente: Jogo Ilegal, 19/09/2024"
+      },
+      {
+        "url": "https://teletime.com.br/21/02/2025/anatel-informa-operadoras-de-telecom-sobre-bloqueio-da-plataforma-rumble/",
+        "seen": "O bloqueio do Rumble, de fevereiro de 2025, não aparece na linha do tempo"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2024-09-19",
+    "what": "Inclusão do caso mais recente (data do caso; a da publicação não aparece)",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://bloqueios.info/pt/linha-do-tempo/",
+        "seen": "Caso Jogo Ilegal, 19/09/2024"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "A linha do tempo não recebe casos novos desde setembro de 2024.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

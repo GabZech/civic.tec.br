@@ -1,0 +1,81 @@
+{
+  "slug": "territorio-inventivo",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "no",
+    "url": "https://diariodorio.com/circo-crescer-e-viver-lanca-projeto-digital-dedicado-a-memoria-da-cidade-nova/",
+    "link_kind": "news",
+    "proof": [
+      {
+        "url": "https://diariodorio.com/circo-crescer-e-viver-lanca-projeto-digital-dedicado-a-memoria-da-cidade-nova/",
+        "seen": "Reportagem sobre o lançamento da plataforma, não a plataforma; não traz o endereço dela"
+      },
+      {
+        "url": "https://istoe.com.br/plataforma-digital-resgata-historia-de-bairro-no-centro-do-rio",
+        "seen": "Endereço atual do mapa: também é uma reportagem, e bloqueia visitas desta rede"
+      }
+    ]
+  },
+  "works": {
+    "answer": "unknown",
+    "tried": "Procurei o endereço da plataforma em buscas e reportagens e não encontrei. Tentei endereços prováveis com o nome dela, e nenhum respondeu.",
+    "failure": null,
+    "proof": []
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2026-07-24",
+    "what": "Anúncio de exposição no MUHCAB feita com o conteúdo da plataforma",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://diariodorio.com/muhcab-recebe-exposicao-imersiva-sobre-a-historia-da-pequena-africa/",
+        "seen": "Notícia de 24/07/26: a mostra \"foi criada a partir do conteúdo da plataforma digital Território Inventivo\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Circo Crescer e Viver",
+      "why": "É o nome completo de quem criou a plataforma.",
+      "proof": [
+        {
+          "url": "https://diariodorio.com/circo-crescer-e-viver-lanca-projeto-digital-dedicado-a-memoria-da-cidade-nova/",
+          "seen": "\"o Circo lança no dia 28 de junho o projeto 'Território Inventivo'\""
+        }
+      ]
+    },
+    "formats": {
+      "value": [
+        "map",
+        "archive"
+      ],
+      "why": "É uma enciclopédia com os verbetes localizados no mapa.",
+      "proof": [
+        {
+          "url": "https://diariodorio.com/circo-crescer-e-viver-lanca-projeto-digital-dedicado-a-memoria-da-cidade-nova/",
+          "seen": "\"enciclopédia interativa com georreferenciamento, fotos e informações\""
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Enciclopédia com mapa, fotos e cerca de 300 verbetes sobre a história da Cidade Nova, no Rio, e arredores, desde 1811.",
+      "why": "O texto atual não diz o que há na plataforma."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": "Você sabe o endereço da plataforma Território Inventivo, do Circo Crescer e Viver? Só encontrei reportagens sobre ela.",
+  "challenge": null
+}

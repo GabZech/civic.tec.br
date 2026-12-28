@@ -1,0 +1,98 @@
+{
+  "slug": "memorias-da-ditadura",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://memoriasdaditadura.org.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://memoriasdaditadura.org.br/",
+        "seen": "Título \"Memorias da Ditadura\", com história, acervo, projetos e apoio ao educador"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri a coleção de personagens, com filtros, e a página do relatório sobre a Comissão Nacional da Verdade.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://memoriasdaditadura.org.br/acervo/personagens/",
+        "seen": "Biografias e memorial de mortos e desaparecidos, com filtros por coleção"
+      },
+      {
+        "url": "https://memoriasdaditadura.org.br/monitoramento-cnv/",
+        "seen": "Página do relatório, com botão para baixar"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": "2025-11-19",
+    "proof": [
+      {
+        "url": "https://memoriasdaditadura.org.br/monitoramento-cnv/",
+        "seen": "Arquivo do relatório datado de 19 nov 2025"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-11-17",
+    "what": "Atualização do texto sobre a ditadura no Uruguai",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://memoriasdaditadura.org.br/wp-json/wp/v2/posts?orderby=modified",
+        "seen": "Texto \"ditadura-no-uruguai\" alterado em 17/11/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Instituto Vladimir Herzog",
+      "why": "A ficha técnica do site informa quem o mantém.",
+      "proof": [
+        {
+          "url": "https://memoriasdaditadura.org.br/ficha-tecnica-2/",
+          "seen": "Ficha técnica com direção e equipe do Instituto Vladimir Herzog"
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Organização sem fins lucrativos",
+      "why": "Descreve o Instituto Vladimir Herzog.",
+      "proof": [
+        {
+          "url": "https://memoriasdaditadura.org.br/ficha-tecnica-2/",
+          "seen": "Instituto Vladimir Herzog, com conselho e diretoria executiva"
+        }
+      ]
+    },
+    "maker_group": {
+      "value": "organization",
+      "why": "O responsável é um instituto da sociedade civil.",
+      "proof": [
+        {
+          "url": "https://memoriasdaditadura.org.br/ficha-tecnica-2/",
+          "seen": "Instituto Vladimir Herzog"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Textos, documentos, fotos, vídeos e biografias sobre a ditadura militar no Brasil, com material de apoio para educadores.",
+      "why": "\"Acervo de referência\" elogia e não diz o que há no site."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

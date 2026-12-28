@@ -1,0 +1,103 @@
+{
+  "slug": "ctrl-x",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.ctrlx.org.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.ctrlx.org.br/",
+        "seen": "\"Projeto para medir a retirada de conteúdo e o assédio judicial contra o jornalismo\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri o infográfico, o filtro por data e a lista de processos.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.ctrlx.org.br/",
+        "seen": "Infográfico com 3.690 ações de políticos, por estado, partido e político"
+      },
+      {
+        "url": "https://www.ctrlx.org.br/oficios",
+        "seen": "Lista com 6.018 processos, com número, autor e réu"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2023",
+    "proof": [
+      {
+        "url": "https://www.ctrlx.org.br/#/infografico",
+        "seen": "O filtro por data vai de 2002 a 2023"
+      },
+      {
+        "url": "https://www.ctrlx.org.br/",
+        "seen": "Notícia mais recente: 21/12/2023"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2023-12-21",
+    "what": "Relatório sobre as eleições de 2022",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.ctrlx.org.br/noticia/abraji-divulga-relatorio-inedito-sobre-as-eleicoes-de-2022",
+        "seen": "Publicado em 21/12/2023"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "second_category": {
+      "value": null,
+      "why": "O projeto trata de ações na Justiça contra conteúdos e jornalistas, não de checar informações nem de se proteger da desinformação.",
+      "proof": [
+        {
+          "url": "https://www.ctrlx.org.br/",
+          "seen": "\"Projeto para medir a retirada de conteúdo e o assédio judicial contra o jornalismo\""
+        }
+      ]
+    },
+    "subcategories": {
+      "value": [
+        "politicians",
+        "research"
+      ],
+      "why": "Mostra quais políticos e partidos foram à Justiça. O assunto \"Como se proteger da desinformação\" não corresponde ao projeto.",
+      "proof": [
+        {
+          "url": "https://www.ctrlx.org.br/",
+          "seen": "Rankings de ações por político e por partido"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Reúne processos, registrados até 2023, que pedem para tirar conteúdos do ar ou miram jornalistas, com filtro por político.",
+      "why": "O texto atual limita o projeto ao período eleitoral, mas a lista traz também processos da Justiça comum, e o projeto registra o assédio judicial a jornalistas."
+    },
+    "why_it_matters": {
+      "value": "Pedidos para tirar conteúdo do ar podem limitar o que o público sabe. Reunir os processos mostra quem pede e com que argumento.",
+      "why": "O texto atual fala só do período eleitoral."
+    }
+  },
+  "notice": "Os processos vão só até 2023, e a última notícia do site é de dezembro daquele ano.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "texts.summary.why: retirado o ano de 2015, que não consegui confirmar; os processos da Justiça comum aparecem na lista."
+    ]
+  }
+}

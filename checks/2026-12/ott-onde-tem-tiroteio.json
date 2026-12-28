@@ -1,0 +1,88 @@
+{
+  "slug": "ott-onde-tem-tiroteio",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://ondetemtiroteio.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://ondetemtiroteio.com.br/",
+        "seen": "Página do próprio OTT, com o panorama de alertas por estado"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Leitura do panorama por estado das últimas 24 horas. Em ondetemtiroteio.com, a lista de cada alerta ficou em 'Carregando'. O aplicativo não foi instalado.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://ondetemtiroteio.com.br/",
+        "seen": "108 alertas validados em 24 horas, em 14 estados"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.ondetemtiroteio.app&hl=pt_BR",
+        "seen": "Aplicativo disponível para instalar"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "live",
+    "until": "2026-12-28",
+    "proof": [
+      {
+        "url": "https://ondetemtiroteio.com.br/",
+        "seen": "'Atualização em 28/12/2026, 11:43'"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-10-14",
+    "what": "Atualização do aplicativo na loja do Google",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.ondetemtiroteio.app&hl=pt_BR",
+        "seen": "Atualizado em 14 de out. de 2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "second_category": {
+      "value": "care",
+      "why": "Além de consultar, a pessoa pode avisar sobre ocorrências",
+      "proof": [
+        {
+          "url": "https://ondetemtiroteio.com/",
+          "seen": "'Usuários e canais monitorados enviam informações sobre uma possível ocorrência'"
+        }
+      ]
+    },
+    "subcategories": {
+      "value": [
+        "safety",
+        "risk-alerts"
+      ],
+      "why": "Acrescenta o envio de avisos sobre ocorrências",
+      "proof": [
+        {
+          "url": "https://ondetemtiroteio.com/",
+          "seen": "'Usuários e canais monitorados enviam informações sobre uma possível ocorrência'"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

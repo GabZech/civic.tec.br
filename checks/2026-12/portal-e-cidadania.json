@@ -1,0 +1,77 @@
+{
+  "slug": "portal-e-cidadania",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www12.senado.leg.br/ecidadania",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www12.senado.leg.br/ecidadania",
+        "seen": "\"Portal e-Cidadania - Senado Federal\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the home page, the bills open to opinion, the events, the ideas with open support and the full list of ideas. The full list failed for the first agent and loaded in the second check. Did not vote, support an idea or log in.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www12.senado.leg.br/ecidadania/principalideia",
+        "seen": "Ideas gathering support until 30 January, 2 and 20 February 2027, and the button \"Enviar ideia\""
+      },
+      {
+        "url": "https://www12.senado.leg.br/ecidadania/principalmateria",
+        "seen": "Bills with votes for and against; 16.001 bills received votes"
+      },
+      {
+        "url": "https://www12.senado.leg.br/ecidadania/visualizacaoideia?id=211193",
+        "seen": "Idea with its support count and timeline"
+      },
+      {
+        "url": "https://www12.senado.leg.br/ecidadania/pesquisaideia",
+        "seen": "\"Todas as ideias\", with the support count and deadline of each one"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-18",
+    "proof": [
+      {
+        "url": "https://www12.senado.leg.br/ecidadania/principalaudiencia",
+        "seen": "Newest closed event: public hearing on 18/12/26"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-18",
+    "what": "Audiência pública com perguntas do público",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www12.senado.leg.br/ecidadania/principalaudiencia",
+        "seen": "18/12/26 | 09:25 | CDH"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "works: the list of all ideas loaded, so its earlier failure was temporary; added it and the page of open ideas as proof"
+    ]
+  }
+}

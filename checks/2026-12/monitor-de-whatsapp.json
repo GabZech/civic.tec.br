@@ -1,0 +1,75 @@
+{
+  "slug": "monitor-de-whatsapp",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "no",
+    "url": "https://monitor.semfake.org/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.monitor-de-whatsapp.dcc.ufmg.br/",
+        "seen": "The address on the map does not answer (502), on repeated visits"
+      },
+      {
+        "url": "https://sol.sbc.org.br/index.php/sbbd_estendido/article/view/30780",
+        "seen": "2024 paper on 'Monitor de WhatsApp 2.0'; the web search summary quotes 'Sistema Disponível em: https://monitor.semfake.org/'"
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "Opened the old address several times: no answer. Opened version 2.0: a panel shows for a moment with zero messages and groups in the day and month, then it goes to a login page with no way to create an account.",
+    "failure": "temporary",
+    "proof": [
+      {
+        "url": "https://www.monitor-de-whatsapp.dcc.ufmg.br/",
+        "seen": "502, no answer"
+      },
+      {
+        "url": "https://monitor.semfake.org/",
+        "seen": "'Área restrita do monitor de mensagens'; counters at 0"
+      },
+      {
+        "url": "https://dns.google/resolve?name=www.eleicoessemfake.dcc.ufmg.br&type=A",
+        "seen": "The address of the parent project, Eleições Sem Fake, no longer exists"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "live",
+    "until": "2024-07",
+    "proof": [
+      {
+        "url": "https://monitor.semfake.org/",
+        "seen": "Newest messages the panel loads are from July 2024; the chart stops at 01-08, with no year"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2024-10-14",
+    "what": "Artigo da equipe sobre a versão 2.0 do sistema",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://sol.sbc.org.br/index.php/sbbd_estendido/article/view/30780",
+        "seen": "Published 14/10/2024 in the proceedings of SBBD 2024"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "doubt",
+    "reason": "A versão atual é uma área restrita, sem opção de criar conta. O critério pede que qualquer pessoa possa usar.",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Reúne os conteúdos mais compartilhados em grupos públicos de WhatsApp, para apoiar jornalistas e pesquisadores.",
+      "why": "The current text suggests anyone can see it; the makers describe a tool for journalists and researchers."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": "A versão nova do Monitor pede login e não oferece cadastro. Um projeto só para jornalistas e pesquisadores deve ficar no mapa?",
+  "challenge": null
+}

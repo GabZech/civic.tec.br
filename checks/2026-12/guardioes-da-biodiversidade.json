@@ -1,0 +1,140 @@
+{
+  "slug": "guardioes-da-biodiversidade",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "no",
+    "url": "https://guardioesdospolinizadores.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://revistapesquisa.fapesp.br/o-publico-a-servico-da-ciencia/",
+        "seen": "A news story on citizen science that mentions the project among others"
+      },
+      {
+        "url": "https://guardioes.cria.org.br/",
+        "seen": "\"o sistema foi transferido com o nome de Guardiões dos Polinizadores, está hoje sob a responsabilidade da Universidade Federal de Sergipe (UFS)\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the site and ran a search with no filters: 1880 observations came up with photos, places and dates. Sending an observation needs an account and was not tried. The Android app linked by the site is gone from Google Play.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://guardioesdospolinizadores.com.br/search",
+        "seen": "1880 observações, the newest with photo and place"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=br.org.cria.guardioes&hl=pt_BR",
+        "seen": "Page not found: the app the project links to is no longer on Google Play"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": "2026-12-23",
+    "proof": [
+      {
+        "url": "https://guardioesdospolinizadores.com.br/search",
+        "seen": "Record r0000002491, Monte Sião-MG, \"Enviado em: 23-dez-2026\""
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2025-05",
+    "what": "Aviso de que o sistema passou para a Universidade Federal de Sergipe, com novo nome e endereço",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://guardioes.cria.org.br/",
+        "seen": "\"o sistema foi transferido com o nome de Guardiões dos Polinizadores, está hoje sob a responsabilidade da Universidade Federal de Sergipe (UFS)\""
+      },
+      {
+        "url": "https://guardioes.cria.org.br/",
+        "seen": "Notice signed \"Equipe do CRIA, Maio de 2025\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "name": {
+      "value": "Guardiões dos Polinizadores",
+      "why": "O projeto mudou de nome.",
+      "proof": [
+        {
+          "url": "https://guardioes.cria.org.br/",
+          "seen": "\"o sistema foi transferido com o nome de Guardiões dos Polinizadores, está hoje sob a responsabilidade da Universidade Federal de Sergipe (UFS)\""
+        },
+        {
+          "url": "https://guardioesdospolinizadores.com.br/",
+          "seen": "\"Seja bem-vindo aos Guardiões dos Polinizadores\""
+        }
+      ]
+    },
+    "maker": {
+      "value": "Universidade Federal de Sergipe (UFS)",
+      "why": "A UFS é a responsável atual. O INCT IN-TREE, a A.B.E.L.H.A. e o CRIA criaram o sistema.",
+      "proof": [
+        {
+          "url": "https://guardioes.cria.org.br/",
+          "seen": "\"o sistema foi transferido com o nome de Guardiões dos Polinizadores, está hoje sob a responsabilidade da Universidade Federal de Sergipe (UFS)\""
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Universidade",
+      "why": "A responsável atual é uma universidade.",
+      "proof": [
+        {
+          "url": "https://guardioes.cria.org.br/",
+          "seen": "\"o sistema foi transferido com o nome de Guardiões dos Polinizadores, está hoje sob a responsabilidade da Universidade Federal de Sergipe (UFS)\""
+        }
+      ]
+    },
+    "format": {
+      "value": "Site",
+      "why": "O aplicativo saiu do Google Play.",
+      "proof": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=br.org.cria.guardioes&hl=pt_BR",
+          "seen": "Page not found: the app the project links to is no longer on Google Play"
+        },
+        {
+          "url": "https://guardioesdospolinizadores.com.br/",
+          "seen": "Working site"
+        }
+      ]
+    },
+    "formats": {
+      "value": [
+        "site"
+      ],
+      "why": "O aplicativo saiu do Google Play.",
+      "proof": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=br.org.cria.guardioes&hl=pt_BR",
+          "seen": "Page not found: the app the project links to is no longer on Google Play"
+        },
+        {
+          "url": "https://guardioesdospolinizadores.com.br/",
+          "seen": "Working site"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Site para enviar fotos de animais em flores e outras plantas, que especialistas identificam, e consultar os registros.",
+      "why": "O texto antigo não dizia que dá para consultar os registros nem que especialistas identificam as espécies."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "museu-das-favelas",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.museudasfavelas.org.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.museudasfavelas.org.br/",
+        "seen": "Site do Museu das Favelas, com programação, exposições e conteúdos digitais"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri a programação de dezembro e a página de publicações; os arquivos das publicações respondem.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.museudasfavelas.org.br/programacao-de-dezembro-2/",
+        "seen": "Atividades de dezembro de 2026, com horário e local"
+      },
+      {
+        "url": "https://www.museudasfavelas.org.br/publicacoes-e-artigos/",
+        "seen": "Publicações do museu para baixar em PDF"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-02",
+    "proof": [
+      {
+        "url": "https://www.museudasfavelas.org.br/programacao-de-dezembro-2/",
+        "seen": "Publicada em 2 de dezembro de 2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-19",
+    "what": "Atualização da página com a programação de dezembro",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.museudasfavelas.org.br/wp-json/wp/v2/posts",
+        "seen": "Programação de dezembro alterada em 19/12/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "doubt",
+    "reason": "É o site de um museu físico, usado sobretudo para programação, ingressos e visitas. A parte que se consulta on-line são publicações em PDF e vídeos. Pela proposta, uma organização não entra sozinha.",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Site do museu no centro de São Paulo, com a programação, as exposições e publicações para baixar sobre favelas e periferias.",
+      "why": "O texto atual descreve o museu, não o que se encontra no site."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": "O site de um museu físico, com programação e algumas publicações para baixar, deve ficar no mapa?",
+  "challenge": null
+}

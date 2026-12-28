@@ -1,0 +1,60 @@
+{
+  "slug": "geosampa",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://geosampa.prefeitura.sp.gov.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://prefeitura.sp.gov.br/web/licenciamento/w/geosampa-disponibiliza-novas-camadas-sobre-instrumentos-urban%C3%ADsticos-da-cidade",
+        "seen": "A prefeitura trata o Portal GeoSampa como o mapa digital oficial da cidade; o endereço não abriu nesta checagem"
+      }
+    ]
+  },
+  "works": {
+    "answer": "unknown",
+    "tried": "Cinco tentativas de abrir o mapa durante a sessão, todas com erro 502 ou 503, a partir de uma rede fora do Brasil. O serviço de dados do GeoSampa (WFS) respondeu com a lista de camadas, então o problema pode ser só de acesso.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "http://wms.geosampa.prefeitura.sp.gov.br/geoserver/geoportal/ows?service=WFS&request=GetCapabilities",
+        "seen": "Serviço de dados respondeu com a lista de camadas"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-14",
+    "proof": [
+      {
+        "url": "https://prefeitura.sp.gov.br/web/licenciamento/w/geosampa-disponibiliza-nova-camada-para-consulta-de-investimentos-aprovados-pelo-fundurb",
+        "seen": "Nova camada com investimentos do Fundurb, anunciada em 14 de dezembro de 2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-14",
+    "what": "Inclusão de uma camada com os investimentos do Fundurb",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://prefeitura.sp.gov.br/web/licenciamento/w/geosampa-disponibiliza-nova-camada-para-consulta-de-investimentos-aprovados-pelo-fundurb",
+        "seen": "'GeoSampa disponibiliza nova camada para consulta de investimentos aprovados pelo FUNDURB'"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": "Abra geosampa.prefeitura.sp.gov.br no Brasil: o mapa aparece e mostra as camadas?",
+  "challenge": null
+}

@@ -1,0 +1,95 @@
+{
+  "slug": "infodengue",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://info.dengue.mat.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://info.dengue.mat.br/",
+        "seen": "Página do próprio Infodengue, com busca por município e relatórios"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abertura do relatório do Rio de Janeiro na semana 50 de 2026 e consulta aos dados da cidade pela API.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://info.dengue.mat.br/report/RJ/3304557/202650",
+        "seen": "Relatório com nível de alerta, gráficos e tabela de casos de dengue e chikungunya"
+      },
+      {
+        "url": "https://info.dengue.mat.br/api/alertcity?geocode=3304557&disease=dengue&format=json&ew_start=44&ew_end=52&ey_start=2026&ey_end=2026",
+        "seen": "API respondeu com os dados semanais do Rio de Janeiro"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "live",
+    "until": "2026-12-19",
+    "proof": [
+      {
+        "url": "https://info.dengue.mat.br/report/RJ/3304557/202650",
+        "seen": "Semana epidemiológica 50/2026"
+      },
+      {
+        "url": "https://info.dengue.mat.br/api/alertcity?geocode=3304557&disease=dengue&format=json&ew_start=44&ew_end=52&ey_start=2026&ey_end=2026",
+        "seen": "Semana 50 começa em 13/12/2026; modelo rodado em 2026-12-21"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-21",
+    "what": "Novo cálculo dos alertas semanais",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://info.dengue.mat.br/api/alertcity?geocode=3304557&disease=dengue&format=json&ew_start=44&ew_end=52&ey_start=2026&ey_end=2026",
+        "seen": "Campo versao_modelo: 2026-12-21"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "format": {
+      "value": "Painel, relatórios e base de dados",
+      "why": "Os dados também podem ser baixados por uma API aberta",
+      "proof": [
+        {
+          "url": "https://info.dengue.mat.br/api/alertcity?geocode=3304557&disease=dengue&format=json&ew_start=44&ew_end=52&ey_start=2026&ey_end=2026",
+          "seen": "API respondeu sem cadastro"
+        }
+      ]
+    },
+    "formats": {
+      "value": [
+        "dashboard",
+        "data"
+      ],
+      "why": "Os dados também podem ser baixados por uma API aberta",
+      "proof": [
+        {
+          "url": "https://info.dengue.mat.br/api/alertcity?geocode=3304557&disease=dengue&format=json&ew_start=44&ew_end=52&ey_start=2026&ey_end=2026",
+          "seen": "API respondeu sem cadastro"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Mostra o nível de alerta e os casos de dengue, chikungunya e zika em cada cidade, com relatórios semanais.",
+      "why": "O texto era vago e só citava a dengue; a página cobre também chikungunya e zika, por cidade"
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "selva",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://appselva.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://appselva.com.br/",
+        "seen": "\"SELVA — Qualidade do ar na Amazônia\", desenvolvido no Programa EducAIR"
+      }
+    ]
+  },
+  "works": {
+    "answer": "unknown",
+    "tried": "Abri o mapa e a lista de cidades mais de 20 vezes em 28/12/2026. O servidor falhava (erro 521) na maioria, e o mapa e a lista nunca carregaram. O aplicativo não foi testado.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://appselva.com.br/",
+        "seen": "Erro \"521: Web server is down\" ou página sem o mapa"
+      },
+      {
+        "url": "https://apps.apple.com/br/app/selvaapp/id6473133697",
+        "seen": "Avaliação de 9 de dezembro elogia o aplicativo, o que sugere uma falha recente"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "live",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2026-12-07",
+    "what": "Versão 3.0.1 do aplicativo.",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://apps.apple.com/br/app/selvaapp/id6473133697",
+        "seen": "\"Versão 3.0.1\", 7 de dez."
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.gugarauj07.selvaapp&hl=pt_BR&gl=BR",
+        "seen": "\"Atualizado em 6 de dez. de 2026\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Programa EducAIR, da Universidade do Estado do Amazonas (UEA)",
+      "why": "O nome do programa sozinho não diz quem é o responsável.",
+      "proof": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.gugarauj07.selvaapp&hl=pt_BR&gl=BR",
+          "seen": "\"É um projeto de pesquisa da Universidade do Estado do Amazonas (UEA)\""
+        },
+        {
+          "url": "https://appselva.com.br/",
+          "seen": "\"desenvolvida no âmbito do Programa EducAIR\""
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

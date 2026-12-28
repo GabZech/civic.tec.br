@@ -1,0 +1,71 @@
+{
+  "slug": "povodb",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://povodb.org/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://povodb.org/",
+        "seen": "'O que o Congresso vota e para onde vai o dinheiro público'"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the page of a deputy: votes, amendments, expenses and attendance loaded.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://povodb.org/deputados/204534",
+        "seen": "votes up to 21/12/2026, R$ 2.054.327 in expenses, 98 de 98 sessões"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-21",
+    "proof": [
+      {
+        "url": "https://povodb.org/deputados/204534",
+        "seen": "vote on PLP 226/2025, 21/12/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-21",
+    "what": "Notícia sobre a votação do PL da Inteligência Artificial",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://povodb.org/",
+        "seen": "'A Câmara não chegou a votar em 21/12; com o recesso até 1º/02, a votação fica para 2027'"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Waldir Bertazzi Junior",
+      "why": "The site names its author; the map has a user name",
+      "proof": [
+        {
+          "url": "https://povodb.org/sobre",
+          "seen": "'Projeto independente, feito por Waldir Bertazzi Junior'"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

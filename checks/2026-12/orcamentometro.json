@@ -1,0 +1,94 @@
+{
+  "slug": "orcamentometro",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://orcamentometro.agenciamural.org.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://agenciamural.substack.com/p/voce-fiscal-do-gasto-publico",
+        "seen": "Agência Mural's own newsletter launches the tool and links 'Navegue pelo Orçamentômetro' to orcamentometro.agenciamural.org.br; the map links to the agency's home page"
+      }
+    ]
+  },
+  "works": {
+    "answer": "unknown",
+    "tried": "Opened the tool's own address three times: Cloudflare asked to confirm a human each time, so the tool itself was not seen. Independent signs that it worked: an article of 09/09/2026 quotes its figures up to 25/08/2026.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://orcamentometro.agenciamural.org.br/",
+        "seen": "Cloudflare check, 403"
+      },
+      {
+        "url": "https://www.giro19.com.br/ultimas-noticias/2026/09/295609-a-quatro-meses-do-fim-do-ano-23-subprefeituras-de-sp-ainda-nao-gastaram-metade-do-orcamento-do-ano.html",
+        "seen": "'Segundo o Orçamentômetro... até 25 de agosto de 2026, era de 46%'"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-08-25",
+    "proof": [
+      {
+        "url": "https://www.giro19.com.br/ultimas-noticias/2026/09/295609-a-quatro-meses-do-fim-do-ano-23-subprefeituras-de-sp-ainda-nao-gastaram-metade-do-orcamento-do-ano.html",
+        "seen": "figures from the tool up to 25/08/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-09-09",
+    "what": "Reportagem da Agência Mural com dados da ferramenta",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.giro19.com.br/ultimas-noticias/2026/09/295609-a-quatro-meses-do-fim-do-ano-23-subprefeituras-de-sp-ainda-nao-gastaram-metade-do-orcamento-do-ano.html",
+        "seen": "article by an Agência Mural reporter, republished on 09/09/2026, based on the tool"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "format": {
+      "value": "Site com mapa interativo",
+      "why": "It is a site people use, not a code repository",
+      "proof": [
+        {
+          "url": "https://www.portaldosjornalistas.com.br/agencia-mural-lanca-ferramenta-que-monitora-gastos-publicos-em-sao-paulo/",
+          "seen": "'permite a consulta por CEP', monitora as 32 subprefeituras, secretarias e emendas dos vereadores, com 'um mapa interativo'"
+        }
+      ]
+    },
+    "formats": {
+      "value": [
+        "site",
+        "map"
+      ],
+      "why": "Search by CEP and an interactive map; no public repository was found",
+      "proof": [
+        {
+          "url": "https://www.portaldosjornalistas.com.br/agencia-mural-lanca-ferramenta-que-monitora-gastos-publicos-em-sao-paulo/",
+          "seen": "'permite a consulta por CEP', monitora as 32 subprefeituras, secretarias e emendas dos vereadores, com 'um mapa interativo'"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Mostra quanto do orçamento de São Paulo foi gasto em cada subprefeitura e secretaria. Dá para buscar por CEP e ver no mapa.",
+      "why": "The old text described code; the project is a site that residents search by CEP."
+    },
+    "why_it_matters": {
+      "value": "Entre o valor prometido e o gasto pode haver distância. Ver isso na sua subprefeitura ajuda a cobrar a prefeitura.",
+      "why": "The old text spoke of areas; the tool's point is the visitor's own region."
+    }
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

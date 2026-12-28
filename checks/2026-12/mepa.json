@@ -1,0 +1,70 @@
+{
+  "slug": "mepa",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://mepaenergia.org/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://mepaenergia.org/",
+        "seen": "MEPA, Monitoramento de Energia em Plataforma Aberta"
+      }
+    ]
+  },
+  "works": {
+    "answer": "unknown",
+    "tried": "Abriu o site e as duas ferramentas. O MEPA Contratos pede e-mail institucional e senha. A plataforma de monitoramento respondeu erro 502 em três tentativas no mesmo dia.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://mepaenergia.org/mepa",
+        "seen": "Tela de entrada com “E-mail institucional” e senha"
+      },
+      {
+        "url": "https://monitoramento.mepaenergia.org/painel",
+        "seen": "Erro 502: upstream request failed"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2026-12-19",
+    "what": "mudança no código do projeto",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://gitlab.com/lappis-unb/projetos-energia/mepa",
+        "seen": "Última atividade no repositório mepa-infra em 19/12/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "no",
+    "reason": "É feito para gestores de instituições públicas cuidarem dos próprios contratos de energia, e a entrada pede e-mail institucional. Não é uma ferramenta para cidadãos nem aberta a qualquer pessoa.",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Universidade de Brasília (UnB)",
+      "why": "O campo atual não diz qual universidade.",
+      "proof": [
+        {
+          "url": "https://mepaenergia.org/",
+          "seen": "“desenvolvida pelo Lab Energia e pelo Lab Livre, ambos da Universidade de Brasília (UnB)”"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": "O MEPA é usado por gestores de instituições públicas, com e-mail institucional, e não por cidadãos. Ele deve sair do mapa?",
+  "challenge": null
+}

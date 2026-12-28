@@ -1,0 +1,111 @@
+{
+  "slug": "empurrando-juntas",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://ejparticipe.org/conversations/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://ejparticipe.org/conversations/",
+        "seen": "List of public conversations; the current address is only the login form of the same platform"
+      },
+      {
+        "url": "https://ejparticipe.org/usage/",
+        "seen": "Terms of use of the \"plataforma digital Empurrando Juntas (EJ)\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the list of public conversations and two of them without an account: comments and the buttons to agree, disagree or skip appear. Did not vote. The terms of use say that taking part requires registration, and creating a conversation needs an account; neither was tried.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.ejplatform.org/boards/enquetecgi/conversations/135/regulacao-plataformas-digitais/",
+        "seen": "Conversation with 55 comments and the choices \"concorda, discorda, pular\""
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2026-12-10",
+    "what": "Mudança no código do projeto",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://gitlab.com/pencillabs/ej/ej-application/-/commits/develop",
+        "seen": "Dec 10, 2026: Merge branch login-with-decidim into develop"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Pencillabs e Instituto Cidade Democrática",
+      "why": "The authorship was still to be checked; both present the tool as their work.",
+      "proof": [
+        {
+          "url": "https://www.ejplatform.org/docs/",
+          "seen": "\"A Pencillabs em parceria com o Instituto Cidade Democrática pode auxiliar na adoção da EJ\""
+        },
+        {
+          "url": "https://cidadedemocratica.org.br/oque-ja-fizemos/",
+          "seen": "\"Desenvolvimento da EJ (2016 – 2025)\", financed by the institute and the Lappis laboratory of UnB"
+        },
+        {
+          "url": "https://gitlab.com/pencillabs/ej/ej-application/-/commits/develop",
+          "seen": "Code kept by Pencil Labs"
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Empresa e organização sem fins lucrativos",
+      "why": "It was empty.",
+      "proof": [
+        {
+          "url": "https://www.ejplatform.org/docs/user-guides/pt-br/tools.html",
+          "seen": "\"oferecidos pela empresa Pencillabs como serviço\""
+        },
+        {
+          "url": "https://cidadedemocratica.org.br/oque-ja-fizemos/",
+          "seen": "The institute lists the EJ among its projects"
+        }
+      ]
+    },
+    "maker_group": {
+      "value": "company",
+      "why": "It was unknown. The company maintains it now; the institute lists its own work on it as finished in 2025.",
+      "proof": [
+        {
+          "url": "https://gitlab.com/pencillabs/ej/ej-application/-/commits/develop",
+          "seen": "Commits of December 2026 in the Pencil Labs repository"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Permite criar consultas em que cada pessoa vota nas opiniões das outras e mostra os grupos que pensam parecido. Exige conta.",
+      "why": "The current text does not say what sets the tool apart."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "changes.format: removed. Conversations can be read without an account, but the terms (3.1) say \"Para participar, o USUÁRIO deverá registrar-se\"",
+      "texts.summary: rewritten, because the sentence was ambiguous about who forms the groups and had dropped the need for an account"
+    ]
+  }
+}

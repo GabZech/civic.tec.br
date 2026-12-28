@@ -1,0 +1,89 @@
+{
+  "slug": "votaai",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "link_kind": "site",
+    "url": "https://votaai.com.br/",
+    "proof": [
+      {
+        "url": "https://votaai.com.br/enquete/quem-voce-escolheria-para-presidente-do-brasil-em-2026-vote-na-enquete-20",
+        "seen": "Logotipo \"Votaaí\" em um site de enquetes"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "failure": null,
+    "tried": "Abri a página inicial e a enquete para presidente, que mostra opções e porcentagens. Não votei.",
+    "proof": [
+      {
+        "url": "https://votaai.com.br/enquete/quem-voce-escolheria-para-presidente-do-brasil-em-2026-vote-na-enquete-20",
+        "seen": "Enquete com 14 votos, porcentagens e botões para votar"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": "2026-08",
+    "proof": [
+      {
+        "url": "https://votaai.com.br/",
+        "seen": "A imagem da enquete mais recente tem no nome um código de tempo de agosto de 2026; não há data visível"
+      }
+    ]
+  },
+  "care": {
+    "ended": false,
+    "last_sign": "2026-08",
+    "what": "Enquete mais recente, sobre a eleição para presidente",
+    "proof": [
+      {
+        "url": "https://votaai.com.br/",
+        "seen": "A imagem da enquete mais recente tem no nome um código de tempo de agosto de 2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "no",
+    "reason": "É um site de enquetes de entretenimento, com duas das três enquetes sobre o BBB. Não ajuda a conhecer candidatos nem a participar de uma decisão pública.",
+    "repeats": null
+  },
+  "changes": {
+    "format": {
+      "value": "Site de enquetes",
+      "why": "O formato não estava informado.",
+      "proof": [
+        {
+          "url": "https://votaai.com.br/",
+          "seen": "Título \"Enquetes Online\""
+        }
+      ]
+    },
+    "formats": {
+      "value": [
+        "site"
+      ],
+      "why": "O formato não estava informado.",
+      "proof": [
+        {
+          "url": "https://votaai.com.br/",
+          "seen": "Título \"Enquetes Online\""
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Publica enquetes abertas sobre o BBB e a eleição para presidente, com resultado na hora. Não são pesquisas eleitorais.",
+      "why": "A página não tinha resumo."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": "O VotaAí é um site de enquetes, a maioria sobre o BBB. Posso tirá-lo do mapa?",
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

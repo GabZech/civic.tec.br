@@ -1,0 +1,78 @@
+{
+  "slug": "fato-ou-boato",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.justicaeleitoral.jus.br/fato-ou-boato/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.tnh1.com.br/noticia/nid/fato-ou-boato-nova-pagina-amplia-ferramentas-de-combate-a-desinformacao/",
+        "seen": "TSE press text of 22/08/2026 presents the 'Fato ou Boato' page of the Justiça Eleitoral"
+      },
+      {
+        "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Dezembro/tse-supera-139-milhoes-de-acessos-nas-redes-e-reforca-combate-a-desinformacao-em-2026",
+        "seen": "Web search summary gives this address for the page; the article itself refuses this machine (403)"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "The page refuses this machine (403 'Access Denied'), so it was not seen. The answer rests on a news story from the last 90 days that links to checks inside the page.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://fastcompanybrasil.com/news/eleicoes-2026-verdade-mentira-sobre-2-turno/",
+        "seen": "15/10/2026: links to two checks inside the page and says they 'estão disponíveis no portal'"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-10",
+    "proof": [
+      {
+        "url": "https://fastcompanybrasil.com/news/eleicoes-2026-verdade-mentira-sobre-2-turno/",
+        "seen": "15/10/2026: cites checks from the page about the second round of 2026. The date of the newest check was not seen"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-08-22",
+    "what": "Página reformulada para as eleições de 2026",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.tnh1.com.br/noticia/nid/fato-ou-boato-nova-pagina-amplia-ferramentas-de-combate-a-desinformacao/",
+        "seen": "22/08/2026: 'A página Fato ou Boato foi reformulada e atualizada para as Eleições 2026'"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "subcategories": {
+      "value": [
+        "news",
+        "protection"
+      ],
+      "why": "It also teaches how to spot false information.",
+      "proof": [
+        {
+          "url": "https://www.tnh1.com.br/noticia/nid/fato-ou-boato-nova-pagina-amplia-ferramentas-de-combate-a-desinformacao/",
+          "seen": "'A página também apresenta as últimas checagens e materiais educativos sobre como identificar informações falsas'"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": "O site bloqueia acessos de fora do Brasil ou automáticos. Você consegue abrir a página no seu navegador e ver a data da checagem mais recente?",
+  "challenge": null
+}

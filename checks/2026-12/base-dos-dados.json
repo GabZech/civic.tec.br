@@ -1,0 +1,67 @@
+{
+  "slug": "base-dos-dados",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://basedosdados.org/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://basedosdados.org/",
+        "seen": "\"ONG que mantém a maior plataforma pública de dados do Brasil\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Fiz uma busca no catálogo e abri a tabela Novo Bolsa Família. Não baixei os dados.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://basedosdados.org/search?q=transfermarkt",
+        "seen": "502 conjuntos encontrados, com filtros e cobertura de cada um"
+      },
+      {
+        "url": "https://basedosdados.org/dataset/a9a5b35d-2b41-4be5-be07-7256e713ba53?table=ab22fc2f-8fd1-4d0c-9a1d-e35491bbf8b3",
+        "seen": "Tabela com colunas, período coberto e opções de acesso por BigQuery, pacotes e download"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-11",
+    "proof": [
+      {
+        "url": "https://basedosdados.org/dataset/a9a5b35d-2b41-4be5-be07-7256e713ba53?table=ab22fc2f-8fd1-4d0c-9a1d-e35491bbf8b3",
+        "seen": "Benefícios ao Cidadão: cobertura de 2013 a 2026-11 (a parte grátis do Novo Bolsa Família vai até 2026-06)"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-08",
+    "what": "Texto novo no blog",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://basedosdados.org/blog",
+        "seen": "Caso de uso publicado em 8 de dezembro de 2026; notas de atualização dos dados em 27 de novembro"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "brasil-participativo",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://brasilparticipativo.presidencia.gov.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://agenciagov.ebc.com.br/noticias/202612/2018ninguem-sabe-melhor-o-que-um-bairro-precisa-do-que-quem-mora-la2019-diz-boulos-sobre-orcamento-participativo-federal",
+        "seen": "9 December 2026, the minister: \"Nós temos uma plataforma, que é gerida na Secretaria-Geral da Presidência da República, que é o Brasil Participativo\""
+      },
+      {
+        "url": "https://www.correiobraziliense.com.br/opiniao/2026/01/7333071-brasil-participativo-tecnologia-publica-feita-na-unb-a-servico-da-democracia.html",
+        "seen": "Article by its developers at UnB: \"Plataforma digital do governo federal permite aos cidadãos propor, debater e votar\""
+      },
+      {
+        "url": "https://agenciagov.ebc.com.br/noticias/202508/o-brasil-participativo-esta-de-cara-nova-1",
+        "seen": "The government news agency links to brasilparticipativo.presidencia.gov.br"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "The site itself was never seen: it answered 502 to both agents in every visit from this network, which is outside Brazil. The answer rests on dated news from December 2026 about a consultation running on the platform.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.jb.com.br/economia/2026/12/1061735-consulta-publica-do-plano-aeroviario-nacional-2026-2056-e-aberta-pelo-governo.html",
+        "seen": "Agência Brasil story of 3 December 2026: \"A participação ficará aberta até 13 de dezembro, por meio da plataforma Brasil Participativo\""
+      },
+      {
+        "url": "https://agenciagov.ebc.com.br/noticias/202612/2018ninguem-sabe-melhor-o-que-um-bairro-precisa-do-que-quem-mora-la2019-diz-boulos-sobre-orcamento-participativo-federal",
+        "seen": "9 December 2026: \"Uma plataforma que é capaz de fazer consultas\""
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-03",
+    "proof": [
+      {
+        "url": "https://www.jb.com.br/economia/2026/12/1061735-consulta-publica-do-plano-aeroviario-nacional-2026-2056-e-aberta-pelo-governo.html",
+        "seen": "Agência Brasil story of 3 December 2026: \"A participação ficará aberta até 13 de dezembro, por meio da plataforma Brasil Participativo\""
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-03",
+    "what": "Consulta pública sobre o Plano Aeroviário Nacional aberta na plataforma",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.jb.com.br/economia/2026/12/1061735-consulta-publica-do-plano-aeroviario-nacional-2026-2056-e-aberta-pelo-governo.html",
+        "seen": "Agência Brasil story of 3 December 2026: \"A participação ficará aberta até 13 de dezembro, por meio da plataforma Brasil Participativo\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Reúne consultas públicas do governo federal, em que qualquer pessoa pode opinar, propor ideias e votar.",
+      "why": "The current text is vague and names Decidim, the software behind it, which means nothing to most readers."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Proof: replaced the consultation page known only from a search copy with two dated stories that were opened, from 3 and 9 December 2026",
+      "freshness.until and care.last_sign: 2026-11-30 to 2026-12-03, the date of the story"
+    ]
+  }
+}

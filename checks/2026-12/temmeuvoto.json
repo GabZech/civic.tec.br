@@ -1,0 +1,69 @@
+{
+  "slug": "temmeuvoto",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "link_kind": "site",
+    "url": "https://temmeuvoto.org.br/",
+    "proof": [
+      {
+        "url": "https://temmeuvoto.org.br/",
+        "seen": "\"Nota oficial: TemMeuVoto 2026\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "failure": "temporary",
+    "tried": "Abri o site: só há uma nota oficial de suspensão, sem questionário nem candidatos.",
+    "proof": [
+      {
+        "url": "https://temmeuvoto.org.br/",
+        "seen": "\"Plataforma suspensa neste ciclo eleitoral\""
+      },
+      {
+        "url": "https://fastcompanybrasil.com/news/tem-meu-voto-huck-sai-do-ar-comparar-candidatos/",
+        "seen": "Reportagem: \"Tem Meu Voto, divulgado por Huck, sai do ar\""
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "election",
+    "until": "2026",
+    "proof": [
+      {
+        "url": "https://temmeuvoto.org.br/",
+        "seen": "Nota de 30 de setembro de 2026 sobre as eleições de 2026"
+      }
+    ]
+  },
+  "care": {
+    "ended": true,
+    "last_sign": "2026-09-30",
+    "what": "Nota oficial de suspensão da plataforma",
+    "proof": [
+      {
+        "url": "https://temmeuvoto.org.br/",
+        "seen": "\"Coalizão pelo Voto Consciente, 30 de setembro de 2026\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "A plataforma foi suspensa em 30 de setembro de 2026, porque poucas candidaturas participaram.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "care.ended: de false para true, porque os responsáveis suspenderam a plataforma"
+    ]
+  }
+}

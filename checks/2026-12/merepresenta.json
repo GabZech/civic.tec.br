@@ -1,0 +1,115 @@
+{
+  "slug": "merepresenta",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "link_kind": "site",
+    "url": "https://merepresenta.org.br/",
+    "proof": [
+      {
+        "url": "https://merepresenta.org.br/",
+        "seen": "\"Encontre Candidaturas que te representam!\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "failure": null,
+    "tried": "Abri a busca para eleitores, que lista 33 candidaturas de 2022 com partido, número e estado. Com o filtro \"Mulheres\", a lista caiu para 24.",
+    "proof": [
+      {
+        "url": "https://app.merepresenta.org.br/eleitores",
+        "seen": "\"33 Candidatas/os\", com filtros de identidade, partido, estado e prioridades"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "election",
+    "until": "2022",
+    "proof": [
+      {
+        "url": "https://app.merepresenta.org.br/eleitores",
+        "seen": "Logotipo \"Eleições 2022\" e rodapé \"#MeRepresenta 2022\""
+      },
+      {
+        "url": "https://merepresenta.org.br/",
+        "seen": "A página inicial ainda fala das eleições de 2020"
+      }
+    ]
+  },
+  "care": {
+    "ended": false,
+    "last_sign": "2022",
+    "what": "Busca de candidaturas das eleições de 2022",
+    "proof": [
+      {
+        "url": "https://app.merepresenta.org.br/eleitores",
+        "seen": "Logotipo \"Eleições 2022\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "MeRepresenta",
+      "why": "\"Coletivo\" não diz quem é; o projeto se apresenta como uma ONG.",
+      "proof": [
+        {
+          "url": "https://merepresenta.org.br/",
+          "seen": "\"O #MeRepresenta é uma ONG formada por entidades de mulheres, pessoas negras e LGBT+\""
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Organização da sociedade civil",
+      "why": "Começou como coletivo e é uma ONG desde 2018.",
+      "proof": [
+        {
+          "url": "https://merepresenta.org.br/faq",
+          "seen": "\"desde 2018, é uma organização não-governamental (ONG)\""
+        }
+      ]
+    },
+    "maker_group": {
+      "value": "organization",
+      "why": "É uma ONG desde 2018.",
+      "proof": [
+        {
+          "url": "https://merepresenta.org.br/faq",
+          "seen": "\"desde 2018, é uma organização não-governamental (ONG)\""
+        }
+      ]
+    },
+    "format": {
+      "value": "Site com filtros",
+      "why": "O eleitor escolhe filtros e prioridades; não responde a um quiz.",
+      "proof": [
+        {
+          "url": "https://app.merepresenta.org.br/eleitores",
+          "seen": "Filtros de identidade, partido, estado e prioridades, e botão \"Filtrar\""
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Lista 33 candidaturas de 2022, com filtros por estado, partido, identidade e prioridades em direitos humanos.",
+      "why": "O texto atual é vago e não diz que são poucas candidaturas, todas de 2022."
+    },
+    "why_it_matters": null
+  },
+  "notice": "As candidaturas são das eleições de 2022; não há busca para as eleições de 2024 nem de 2026.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Resumo: digo que são só 33 candidaturas",
+      "Autoria: \"MeRepresenta\", sem #, como no nome do projeto",
+      "works: testei o filtro \"Mulheres\", que reduziu a lista de 33 para 24"
+    ]
+  }
+}

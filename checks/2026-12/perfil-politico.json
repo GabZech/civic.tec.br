@@ -1,0 +1,78 @@
+{
+  "slug": "perfil-politico",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "link_kind": "site",
+    "url": "https://perfilpolitico.serenata.ai/",
+    "proof": [
+      {
+        "url": "https://perfilpolitico.serenata.ai/",
+        "seen": "\"Conheça o Perfil Político das pessoas candidatas em 2022\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "failure": "temporary",
+    "tried": "Abri as candidaturas a governador de São Paulo e consultei a API direto. A lista nunca carrega, porque a API responde com erro. O primeiro agente teve o mesmo resultado para presidente, senador e governador.",
+    "proof": [
+      {
+        "url": "https://perfilpolitico.serenata.ai/candidaturas/2022/se/governador",
+        "seen": "A página fica em \"Loading...\" e não mostra nenhuma candidatura"
+      },
+      {
+        "url": "https://api-perfilpolitico.serenata.ai/api/candidate/2022/sp/governador/",
+        "seen": "\"Bad Request (400)\" em todas as consultas tentadas"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "election",
+    "until": "2022",
+    "proof": [
+      {
+        "url": "https://perfilpolitico.serenata.ai/",
+        "seen": "\"Pessoas candidatas em 2022\"; dados do TSE coletados desde agosto de 2022"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2024-09-26",
+    "what": "Arquivamento do código do site e da API pelos responsáveis",
+    "ended": true,
+    "proof": [
+      {
+        "url": "https://github.com/okfn-brasil/perfil-politico",
+        "seen": "\"This repository was archived by the owner on Sep 26, 2024. It is now read-only\""
+      },
+      {
+        "url": "https://github.com/okfn-brasil/perfil-politico-frontend",
+        "seen": "\"This repository was archived by the owner on Sep 26, 2024. It is now read-only\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Comparava a trajetória, o patrimônio e o perfil de candidaturas até as eleições de 2022.",
+      "why": "O texto atual é vago e está no presente, mas a comparação não funciona mais."
+    },
+    "why_it_matters": null
+  },
+  "notice": "Os responsáveis arquivaram o código em setembro de 2024, e a lista de candidatos não carrega mais.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "care.ended: de false para true, porque os responsáveis arquivaram o código do site e da API em 26/09/2024",
+      "A lista de candidatos continua sem carregar na nova tentativa: a API responde erro 400 em todos os endereços testados",
+      "Resumo e aviso reescritos: a falha saiu do resumo e ficou no aviso"
+    ]
+  }
+}

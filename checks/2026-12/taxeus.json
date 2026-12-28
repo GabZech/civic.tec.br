@@ -1,0 +1,89 @@
+{
+  "slug": "taxeus",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.taxeus.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.taxeus.com.br/",
+        "seen": "\"Táxeus, listas de espécies\", now only a farewell notice"
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "Opened the address: only the farewell notice is left, with no lists, search or sign-in.",
+    "failure": "permanent",
+    "proof": [
+      {
+        "url": "https://www.taxeus.com.br/",
+        "seen": "\"A plataforma Táxeus foi descontinuada\""
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2025",
+    "what": "Aviso de encerramento no site",
+    "ended": true,
+    "proof": [
+      {
+        "url": "https://www.taxeus.com.br/",
+        "seen": "\"Agradecemos a todas as pessoas e instituições que colaboraram conosco durante os 14 anos que ficamos no ar. Copyright 2025\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Integrantes da ONG Ecoavis",
+      "why": "A autoria estava a conferir. A fonte atribui a ideia a integrantes da ONG.",
+      "proof": [
+        {
+          "url": "https://www2.ufjf.br/biologia/2011/12/16/informativo-473-taxeus-game-e-veta-dilma/",
+          "seen": "\"A ideia surgiu em Belo Horizonte, quando integrantes da ONG Ecoavis se viam com dificuldades em organizar\" species lists"
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Observadores de aves",
+      "why": "Faltava o tipo.",
+      "proof": [
+        {
+          "url": "https://www2.ufjf.br/biologia/2011/12/16/informativo-473-taxeus-game-e-veta-dilma/",
+          "seen": "\"A ideia surgiu em Belo Horizonte, quando integrantes da ONG Ecoavis se viam com dificuldades em organizar\" species lists"
+        }
+      ]
+    },
+    "maker_group": {
+      "value": "people",
+      "why": "A ideia partiu de integrantes da ONG, e não há prova de que a ONG era a responsável.",
+      "proof": [
+        {
+          "url": "https://www2.ufjf.br/biologia/2011/12/16/informativo-473-taxeus-game-e-veta-dilma/",
+          "seen": "\"A ideia surgiu em Belo Horizonte, quando integrantes da ONG Ecoavis se viam com dificuldades em organizar\" species lists"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Permitia criar, manter e consultar listas de espécies de cada lugar. Encerrada após 14 anos no ar.",
+      "why": "O texto antigo não dizia o que a pessoa fazia ali."
+    },
+    "why_it_matters": null
+  },
+  "notice": "Os responsáveis encerraram a plataforma após 14 anos no ar.",
+  "for_maintainer": null,
+  "challenge": null
+}

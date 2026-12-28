@@ -1,0 +1,67 @@
+{
+  "slug": "santo-andre-e-voce",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "no",
+    "url": "https://www.dgabc.com.br/Noticia/4237136/projeto-santo-andre-e-voce-ganha-site-para-reunir-memorias-coletivas-andreenses",
+    "link_kind": "news",
+    "proof": [
+      {
+        "url": "https://www.dgabc.com.br/Noticia/4237136/projeto-santo-andre-e-voce-ganha-site-para-reunir-memorias-coletivas-andreenses",
+        "seen": "Reportagem sobre o lançamento, não o site do projeto. Ela indica bit.ly/santoandreevc"
+      },
+      {
+        "url": "https://www3.santoandre.sp.gov.br/cultura/acervosculturais/santoandreevc/",
+        "seen": "Destino do link indicado: erro 404"
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "Segui o link divulgado pela prefeitura e tentei o portal de acervos culturais que abriga o projeto, em momentos diferentes. Os dois dão erro 404, mas a página da prefeitura ainda aponta para o portal. Não achei outro endereço.",
+    "failure": "temporary",
+    "proof": [
+      {
+        "url": "https://www3.santoandre.sp.gov.br/cultura/acervosculturais/santoandreevc/",
+        "seen": "\"404 Not Found\""
+      },
+      {
+        "url": "https://www3.santoandre.sp.gov.br/cultura/acervosculturais/",
+        "seen": "\"404 Not Found\" no portal inteiro"
+      },
+      {
+        "url": "https://web.santoandre.sp.gov.br/",
+        "seen": "A página inicial da prefeitura ainda tem link para o portal de acervos culturais"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2025-05-31",
+    "what": "Divulgação do lançamento do site",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.dgabc.com.br/Noticia/4237136/projeto-santo-andre-e-voce-ganha-site-para-reunir-memorias-coletivas-andreenses",
+        "seen": "Reportagem de 31/05/2025"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

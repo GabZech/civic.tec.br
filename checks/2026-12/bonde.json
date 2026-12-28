@@ -1,0 +1,103 @@
+{
+  "slug": "bonde",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://bonde.org/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://bonde.org/sobre/",
+        "seen": "'plataforma brasileira de formação política e mobilização'"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the courses, the plans and the campaigns. The campaign cards do not lead anywhere, but the petition Brasil Contra Bets opens at its own address, with its form (not filled in). The members' area asks for a human check.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://bonde.org/agir/",
+        "seen": "campaigns such as Brasil contra bets, Fim da escala 6×1 and Busão 0800"
+      },
+      {
+        "url": "https://brasilcontrabets.com/",
+        "seen": "open petition form; the page links to bonde.org"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-11-17",
+    "proof": [
+      {
+        "url": "https://bonde.org/wp-json/wp/v2/curso?per_page=3&orderby=modified",
+        "seen": "course by Ynaê Lopes dos Santos published on 2026-11-17"
+      },
+      {
+        "url": "https://lp.bonde.org/aula-aberta-com-ynae-lopes-dos-santos",
+        "seen": "free open class, 17 de novembro às 20h"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-16",
+    "what": "Atualização da página de cursos e, na véspera, de uma campanha",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://bonde.org/wp-json/wp/v2/pages?per_page=3&orderby=modified",
+        "seen": "page 'aprender' modified on 2026-12-16"
+      },
+      {
+        "url": "https://bonde.org/wp-json/wp/v2/campanha?per_page=3&orderby=modified",
+        "seen": "campaign 'avenida-paulista-livre' modified on 2026-12-15"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "doubt",
+    "reason": "Hoje o centro do site são cursos por assinatura. As campanhas são abertas a todos, mas são da própria organização, e não uma ferramenta para criar as suas.",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "BONDE (antigo NOSSAS)",
+      "why": "The map has a type of organisation in place of a name",
+      "proof": [
+        {
+          "url": "https://bonde.org/transparencia/",
+          "seen": "'Nossa história começou como NOSSAS e continua como BONDE'"
+        },
+        {
+          "url": "https://nossas.org/",
+          "seen": "'O NOSSAS está mudando... Estamos nos tornando BONDE'"
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Organização sem fins lucrativos",
+      "why": "It was empty",
+      "proof": [
+        {
+          "url": "https://bonde.org/sobre/",
+          "seen": "'Somos uma organização sem fins lucrativos'"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Cursos de formação política por assinatura e campanhas abertas, como a petição por limites às apostas online.",
+      "why": "The old text hid that the courses are paid and suggested a tool for running one's own campaign."
+    },
+    "why_it_matters": {
+      "value": "Quem quer mudar algo aprende com quem já fez campanhas e pode somar forças a uma que está em andamento.",
+      "why": "The old text spoke of tools for small groups, which the site no longer offers."
+    }
+  },
+  "notice": "",
+  "for_maintainer": "O Bonde virou uma escola de política por assinatura, com campanhas próprias abertas a todos: ele continua no mapa?",
+  "challenge": null
+}

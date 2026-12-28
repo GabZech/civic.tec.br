@@ -1,0 +1,60 @@
+{
+  "slug": "ranking-dos-politicos",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://ranking.org.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://ranking.org.br/",
+        "seen": "Ranking dos Políticos, scores of deputies and senators"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the ranking of all members of Congress and the list of votes: scores by year and positions loaded. Comparing and the affinity test ask for an account, so they were not tried.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://ranking.org.br/ranking/politicos/todos/acumulado/1",
+        "seen": "533 members by score, from Adriana Ventura 9,10"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-07-27",
+    "proof": [
+      {
+        "url": "https://ranking.org.br/ranking/politicos/todos/acumulado/1",
+        "seen": "'Última atualização: 27/07/2026'; the cycle closed on 31/07/2026 and scores stay the same until the next one"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-24",
+    "what": "Publicação de artigos",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://ranking.org.br/artigos",
+        "seen": "articles dated 24 de dezembro, 2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

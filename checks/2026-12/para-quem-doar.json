@@ -1,0 +1,67 @@
+{
+  "slug": "para-quem-doar",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.paraquemdoar.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.paraquemdoar.com.br/",
+        "seen": "\"Para Quem Doar\", home page of the project"
+      },
+      {
+        "url": "https://www.paraquemdoar.com.br/sobre",
+        "seen": "\"iniciativa da Globo, em parceria com o Grupo Benfeitoria\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the search for organisations. In the first try the list came up empty because files were refused to this machine; in the second it loaded. No donation was made.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.paraquemdoar.com.br/busca",
+        "seen": "\"219 iniciativas encontradas\", with filters by theme and region"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": "2026-12-01",
+    "proof": [
+      {
+        "url": "https://www.paraquemdoar.com.br/radar",
+        "seen": "Newest articles dated 01/12/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-01",
+    "what": "Novos artigos na seção Radar",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.paraquemdoar.com.br/radar",
+        "seen": "Five articles dated 01/12/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Reúne organizações sociais por causa e região, para você escolher uma e doar.",
+      "why": "\"Doações auditadas\" soava vago. O novo texto diz o que a pessoa faz ali."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

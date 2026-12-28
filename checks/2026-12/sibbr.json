@@ -1,0 +1,75 @@
+{
+  "slug": "sibbr",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.sibbr.gov.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://api.gbif.org/v1/node/country/BR",
+        "seen": "The international network GBIF lists www.sibbr.gov.br as the site of Brazil's node"
+      },
+      {
+        "url": "https://www.metropoles.com/ciencia/plataforma-dados-sobre-biodiversidade",
+        "seen": "Story on the platform, run by the federal ministry MCTI"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "The site blocks this machine's browser (error 403), so the search was not seen. Proof came from elsewhere: GBIF reads the SiBBr data server every week, and a news story of August 2026 describes the platform in use.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://api.gbif.org/v1/dataset/fafe4938-02e1-41fb-9236-969d8ba21702/process?limit=2",
+        "seen": "GBIF reached ipt.sibbr.gov.br on 24 December 2026 and got an answer"
+      },
+      {
+        "url": "https://www.metropoles.com/ciencia/plataforma-dados-sobre-biodiversidade",
+        "seen": "2 August 2026: 187.955 species in 43.819.852 records"
+      },
+      {
+        "url": "https://www.sibbr.gov.br/",
+        "seen": "\"Request blocked\", from the site's own protection"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-11-10",
+    "proof": [
+      {
+        "url": "https://api.gbif.org/v1/installation/74d91ce4-0565-4496-b1fd-7440dc47d9d4/dataset?limit=6",
+        "seen": "Collection \"Hemoparasitos\" on the SiBBr server, changed on 2026-11-10; others changed in October 2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-11-10",
+    "what": "Atualização de uma coleção no servidor de dados do SiBBr",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://api.gbif.org/v1/installation/74d91ce4-0565-4496-b1fd-7440dc47d9d4/dataset?limit=6",
+        "seen": "Collection changed on 2026-11-10"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Reúne milhões de registros de plantas e animais do Brasil, vindos de museus, centros de pesquisa e ciência cidadã.",
+      "why": "\"Integra dados\" era vago. O novo texto diz o que há ali e de onde vem."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "mapbiomas-plataforma",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://plataforma.mapbiomas.org/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://plataforma.mapbiomas.org/",
+        "seen": "Abre direto a plataforma de mapas do MapBiomas Brasil"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abertura do mapa de cobertura da terra de 2025, com legenda, gráfico por classe e série desde 1985.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://plataforma.mapbiomas.org/",
+        "seen": "Mapa do Brasil colorido por classe e gráfico: 59,5% de floresta em 2025"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "yearly",
+    "until": "2025",
+    "proof": [
+      {
+        "url": "https://plataforma.mapbiomas.org/",
+        "seen": "Coleção 11, com mapas anuais de 1985 a 2025"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-08",
+    "what": "Lançamento da Coleção 11 na plataforma",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://plataforma.mapbiomas.org/",
+        "seen": "Nota informativa da cobertura: 'Atualizado em: 08/2026'"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

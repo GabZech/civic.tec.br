@@ -1,0 +1,112 @@
+{
+  "slug": "dados-a-prova-d-agua",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "no",
+    "url": "https://educacao.cemaden.gov.br/qr-code-do-aplicativo/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://agencia.fapesp.br/aplicativo-ajuda-comunidades-a-monitorar-enchentes-e-fornece-dados-para-prevencao-de-desastres/37640",
+        "seen": "O endereço atual é uma reportagem de janeiro de 2022"
+      },
+      {
+        "url": "https://educacao.cemaden.gov.br/qr-code-do-aplicativo/",
+        "seen": "Página do Cemaden sobre o aplicativo, com link para a loja e para a plataforma de dados"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abertura da página do aplicativo na loja e da plataforma que mostra os dados enviados, com o estado de São Paulo. O aplicativo não foi instalado nem recebeu registros, porque pede cadastro. Duas avaliações de 2026 na loja relatam falha ao cadastrar pluviômetros.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://waterproofing-data.ubdc.ac.uk/location?name=S%C3%A3o%20Paulo&id=35",
+        "seen": "Últimos 90 dias em São Paulo: 3 pessoas com registros ('Active Reporters') e chuva medida por cidadãos em dezembro de 2026"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.dadosaprovadagua.wpdmobileapp&hl=pt_BR&gl=BR",
+        "seen": "Aplicativo disponível para instalar; avaliações de julho e agosto de 2026 relatam que não conseguiram cadastrar pluviômetro ou instituição"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": "2026-12",
+    "proof": [
+      {
+        "url": "https://waterproofing-data.ubdc.ac.uk/location?name=S%C3%A3o%20Paulo&id=35",
+        "seen": "No gráfico de registros de cidadãos, a barra mais recente fica por volta de 20 de dezembro de 2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-03",
+    "what": "Atualização do aplicativo na loja do Google",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.dadosaprovadagua.wpdmobileapp&hl=pt_BR&gl=BR",
+        "seen": "Atualizado em 3 de dez. de 2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "FGV, Cemaden e universidades de Glasgow, Warwick e Heidelberg",
+      "why": "'Universidade' não dizia quem fez",
+      "proof": [
+        {
+          "url": "https://agencia.fapesp.br/aplicativo-ajuda-comunidades-a-monitorar-enchentes-e-fornece-dados-para-prevencao-de-desastres/37640",
+          "seen": "Parceria entre as universidades de Glasgow, Warwick e Heidelberg, o Cemaden e a Fundação Getulio Vargas"
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Universidades e instituto público de pesquisa",
+      "why": "O campo estava vazio",
+      "proof": [
+        {
+          "url": "https://agencia.fapesp.br/aplicativo-ajuda-comunidades-a-monitorar-enchentes-e-fornece-dados-para-prevencao-de-desastres/37640",
+          "seen": "Parceria entre universidades e o Cemaden"
+        }
+      ]
+    },
+    "format": {
+      "value": "Aplicativo e mapa",
+      "why": "Os registros também podem ser vistos em um mapa no navegador",
+      "proof": [
+        {
+          "url": "https://waterproofing-data.ubdc.ac.uk/location?name=S%C3%A3o%20Paulo&id=35",
+          "seen": "Mapas de chuva e de áreas de inundação por estado"
+        }
+      ]
+    },
+    "formats": {
+      "value": [
+        "app",
+        "map"
+      ],
+      "why": "Os registros também podem ser vistos em um mapa no navegador",
+      "proof": [
+        {
+          "url": "https://waterproofing-data.ubdc.ac.uk/location?name=S%C3%A3o%20Paulo&id=35",
+          "seen": "Mapas de chuva e de áreas de inundação por estado"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

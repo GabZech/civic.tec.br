@@ -1,0 +1,97 @@
+{
+  "slug": "onde-fui-roubado",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "no",
+    "url": "https://acontecendoaqui.com.br/tech/site-colaborativo-onde-fui-roubado-mapeia-o-crime-nas-cidades-brasileiras/",
+    "link_kind": "news",
+    "proof": [
+      {
+        "url": "https://www.ondefuiroubado.com.br/",
+        "seen": "Mesmo nome e endereço, mas é outro site: \"portal de informação e estatística\" com notícias, sem mapa nem botão para registrar"
+      },
+      {
+        "url": "https://acontecendoaqui.com.br/tech/site-colaborativo-onde-fui-roubado-mapeia-o-crime-nas-cidades-brasileiras/",
+        "seen": "Notícia de 14/04/2014: criado em junho de 2013 por Márcio Vicente e Filipe Norton, estudantes da UFBA; usuários marcavam crimes em um mapa"
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "Abri a página inicial, a de São Paulo e uma notícia, procurando o mapa, os relatos e a forma de registrar um crime.",
+    "failure": "permanent",
+    "proof": [
+      {
+        "url": "https://www.ondefuiroubado.com.br/sao-paulo/SP",
+        "seen": "Lista fixa de bairros e objetos, sem números nem mapa; promove e leva a um site de acompanhantes (Erosguia)"
+      },
+      {
+        "url": "https://www.ondefuiroubado.com.br/",
+        "seen": "O texto ainda cita um mapa e um cadastro, mas nenhum dos 20 links leva a eles"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2014-04",
+    "what": "Notícia com a marca de 17 mil denúncias. Não achei sinal mais novo dos criadores.",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://acontecendoaqui.com.br/tech/site-colaborativo-onde-fui-roubado-mapeia-o-crime-nas-cidades-brasileiras/",
+        "seen": "Notícia de 14/04/2014: criado em junho de 2013 por Márcio Vicente e Filipe Norton, estudantes da UFBA; usuários marcavam crimes em um mapa"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Márcio Vicente e Filipe Norton",
+      "why": "A autoria estava a conferir e a notícia nomeia os criadores.",
+      "proof": [
+        {
+          "url": "https://acontecendoaqui.com.br/tech/site-colaborativo-onde-fui-roubado-mapeia-o-crime-nas-cidades-brasileiras/",
+          "seen": "Notícia de 14/04/2014: criado em junho de 2013 por Márcio Vicente e Filipe Norton, estudantes da UFBA; usuários marcavam crimes em um mapa"
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Estudantes universitários",
+      "why": "Eram estudantes de computação da UFBA.",
+      "proof": [
+        {
+          "url": "https://acontecendoaqui.com.br/tech/site-colaborativo-onde-fui-roubado-mapeia-o-crime-nas-cidades-brasileiras/",
+          "seen": "Notícia de 14/04/2014: criado em junho de 2013 por Márcio Vicente e Filipe Norton, estudantes da UFBA; usuários marcavam crimes em um mapa"
+        }
+      ]
+    },
+    "maker_group": {
+      "value": "people",
+      "why": "Projeto de duas pessoas.",
+      "proof": [
+        {
+          "url": "https://acontecendoaqui.com.br/tech/site-colaborativo-onde-fui-roubado-mapeia-o-crime-nas-cidades-brasileiras/",
+          "seen": "Notícia de 14/04/2014: criado em junho de 2013 por Márcio Vicente e Filipe Norton, estudantes da UFBA; usuários marcavam crimes em um mapa"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Mapa em que moradores registravam e viam os lugares onde aconteceram crimes.",
+      "why": "O mapa não existe mais no endereço, e o texto não dizia o que a pessoa fazia ali."
+    },
+    "why_it_matters": null
+  },
+  "notice": "O mapa de crimes saiu do ar, e o endereço original hoje mostra outro site.",
+  "for_maintainer": null,
+  "challenge": null
+}

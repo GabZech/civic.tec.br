@@ -1,0 +1,80 @@
+{
+  "slug": "cataki",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.cataki.org/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.cataki.org/",
+        "seen": "\"O Cataki aproxima os profissionais da reciclagem dos geradores de resíduos\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Li o site, a Google Play e as avaliações recentes. Não instalei o aplicativo nem chamei um catador.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.ionicframework.pimp473818&hl=pt_BR&gl=BR",
+        "seen": "Disponível para instalar; em avaliação de 6/12/2026 a pessoa achou e contatou catadores pelo aplicativo, mas reclama que só um respondeu"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2026-12-19",
+    "what": "Atualização do aplicativo na Google Play.",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.ionicframework.pimp473818&hl=pt_BR&gl=BR",
+        "seen": "\"Atualizado em 19 de dez. de 2026\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Pimp My Carroça",
+      "why": "O nome da organização não aparecia.",
+      "proof": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.ionicframework.pimp473818&hl=pt_BR&gl=BR",
+          "seen": "Desenvolvedor \"Cataki - Pimp My Carroça\"; \"nasceu a partir do Pimp My Carroça\""
+        },
+        {
+          "url": "https://www.cataki.org/",
+          "seen": "Contato no domínio pimpmycarroca.com"
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Organização sem fins lucrativos",
+      "why": "Estava no campo do nome.",
+      "proof": [
+        {
+          "url": "https://www.cataki.org/",
+          "seen": "\"desenvolvido em processo aberto, colaborativo e sem fins lucrativos\""
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "pauliceia-2-0",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://pauliceia.unifesp.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://github.com/Pauliceia/pauliceia",
+        "seen": "O código da plataforma aponta para os serviços em pauliceia.unifesp.br"
+      },
+      {
+        "url": "https://pauliceia.unifesp.br/portal/explore",
+        "seen": "O endereço aparece em buscas como \"Portal Pauliceia 2.0\"; não abriu desta rede"
+      }
+    ]
+  },
+  "works": {
+    "answer": "unknown",
+    "tried": "Abri a página inicial e o mapa. As duas param em uma verificação contra robôs, que não tentei passar. O endereço antigo, no INPE, não mostra mais o projeto.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://pauliceia.unifesp.br/",
+        "seen": "\"Executando verificação de segurança\", da Cloudflare"
+      },
+      {
+        "url": "http://www.pauliceia.dpi.inpe.br/",
+        "seen": "Mostra o site de uma divisão do INPE, não o projeto"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2026-12-01",
+    "what": "Mudança no código da plataforma",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://github.com/Pauliceia/pauliceia",
+        "seen": "Alteração de 01/12/2026 na documentação do projeto, depois de várias correções em novembro"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Mapa de São Paulo entre 1870 e 1940, em que se buscam endereços antigos e se enviam novas camadas de informação.",
+      "why": "\"Mapeamento colaborativo\" não diz o que a pessoa pode fazer; as funções vêm da descrição do projeto no GitHub."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": "O mapa em pauliceia.unifesp.br/portal/explore abre no seu navegador e mostra as camadas? Ele barra a rede usada na checagem.",
+  "challenge": null
+}

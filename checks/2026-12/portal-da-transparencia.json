@@ -1,0 +1,77 @@
+{
+  "slug": "portal-da-transparencia",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://portaldatransparencia.gov.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://portaldatransparencia.gov.br/",
+        "seen": "Portal da Transparência, Controladoria-Geral da União"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the page of a city (São Paulo): the 2026 totals loaded. The charts and detailed searches answered with an error or a human check, which looks like protection against automated visits, so they were not seen.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://portaldatransparencia.gov.br/localidades/3550308-sao-paulo",
+        "seen": "2026: R$ 8,29 bilhões transferidos ao município, R$ 10,07 bilhões em benefícios"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-25",
+    "proof": [
+      {
+        "url": "https://portaldatransparencia.gov.br/origem-dos-dados",
+        "seen": "Notas fiscais até 24/12/2026, sanções até 25/12/2026, despesas até 16/12/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-23",
+    "what": "Nova versão do portal",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://portaldatransparencia.gov.br/origem-dos-dados",
+        "seen": "'Versão 6.4.31 - 2026-12-23' in the footer"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "formats": {
+      "value": [
+        "site",
+        "data"
+      ],
+      "why": "It also offers downloads in open format and an API",
+      "proof": [
+        {
+          "url": "https://portaldatransparencia.gov.br/origem-dos-dados",
+          "seen": "'conjuntos de dados disponíveis para download... em formato aberto' and 'API de dados'"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Consulta de gastos, contratos, benefícios, emendas e salários de servidores do governo federal, com dados para baixar.",
+      "why": "The old text was vague: 'outras informações públicas'."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

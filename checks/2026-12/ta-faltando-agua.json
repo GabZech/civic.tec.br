@@ -1,0 +1,64 @@
+{
+  "slug": "ta-faltando-agua",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "no",
+    "url": "https://idec.org.br/em-acao/em-foco/ta-faltando-agua-aplicativo-registra-casos-e-evidencia-crise-hidrica-em-sp",
+    "link_kind": "news",
+    "proof": [
+      {
+        "url": "https://idec.org.br/em-acao/em-foco/ta-faltando-agua-aplicativo-registra-casos-e-evidencia-crise-hidrica-em-sp",
+        "seen": "Notícia do Idec de 11/09/2015 sobre o lançamento; não achei página própria do aplicativo"
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "Segui o link da notícia para baixar o aplicativo e busquei o nome na Google Play e na App Store.",
+    "failure": "permanent",
+    "proof": [
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.artech.porqueparou.dashboard&hl=pt_BR&gl=BR",
+        "seen": "Endereço de download dado pelo Idec: \"O URL solicitado não foi encontrado\" (404)"
+      },
+      {
+        "url": "https://play.google.com/store/search?q=T%C3%A1%20faltando%20%C3%A1gua&c=apps&hl=pt_BR&gl=BR",
+        "seen": "A busca pelo nome não mostra o aplicativo"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": "2015-11",
+    "proof": [
+      {
+        "url": "https://idec.org.br/em-acao/em-foco/por-dia-170-pessoas-reclamam-de-falta-dagua-em-sp-aponta-relatorio",
+        "seen": "27/11/2015: primeiro relatório, com 7.981 denúncias só na Grande São Paulo"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2015-11",
+    "what": "Primeiro relatório com as denúncias recebidas.",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://idec.org.br/em-acao/em-foco/por-dia-170-pessoas-reclamam-de-falta-dagua-em-sp-aponta-relatorio",
+        "seen": "\"divulgou este mês o primeiro relatório\", 27/11/2015"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "O aplicativo não está mais disponível para baixar.",
+  "for_maintainer": null,
+  "challenge": null
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "museu-da-pessoa",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://museudapessoa.org/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://museudapessoa.org/historias/",
+        "seen": "O endereço aparece em buscas como a página de histórias do Museu da Pessoa; não abriu desta rede"
+      },
+      {
+        "url": "https://abcdoabc.com.br/museu-da-pessoa-colecao-futebol-varzea",
+        "seen": "Notícia sobre a plataforma do Museu da Pessoa"
+      }
+    ]
+  },
+  "works": {
+    "answer": "unknown",
+    "tried": "Abri a página inicial, o acervo e as notícias, em momentos diferentes. O site recusa visitas desta rede com erro 403, o que não indica que esteja fora do ar. Uma notícia de agosto de 2026 fala de uma coleção nova na plataforma, mas não vi o acervo funcionando.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://museudapessoa.org/",
+        "seen": "Erro 403 da CloudFront: \"Request blocked\""
+      },
+      {
+        "url": "https://acervo.museudapessoa.org/",
+        "seen": "Erro 403 da CloudFront"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": "2026-08-14",
+    "proof": [
+      {
+        "url": "https://abcdoabc.com.br/museu-da-pessoa-colecao-futebol-varzea",
+        "seen": "Coleção \"Memórias do Futebol de Várzea\", com lançamento marcado para 14 de agosto de 2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-08-14",
+    "what": "Lançamento de uma coleção sobre futebol de várzea",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://abcdoabc.com.br/museu-da-pessoa-colecao-futebol-varzea",
+        "seen": "Lançamento marcado para 14 de agosto de 2026, no Museu do Futebol"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": "O site museudapessoa.org abre no seu navegador, e dá para ler uma história do acervo? Ele bloqueia a rede usada na checagem.",
+  "challenge": null
+}

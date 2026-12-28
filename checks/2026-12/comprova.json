@@ -1,0 +1,95 @@
+{
+  "slug": "comprova",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://projetocomprova.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://projetocomprova.com.br/",
+        "seen": "'O Projeto Comprova é uma iniciativa colaborativa, apartidária e sem fins lucrativos liderada pela Abraji'"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the home page with its topic filters and read the newest check in full.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://projetocomprova.com.br/publica%C3%A7%C3%B5es/vereador-usa-imagens-descontextualizadas-para-associar-vitoria-de-lula-a-comemoracoes-de-traficantes/",
+        "seen": "Full check opens, dated 05/11/2026"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-11-05",
+    "proof": [
+      {
+        "url": "https://projetocomprova.com.br/publica%C3%A7%C3%B5es/vereador-usa-imagens-descontextualizadas-para-associar-vitoria-de-lula-a-comemoracoes-de-traficantes/",
+        "seen": "Newest check, 05/11/2026. The only newer item on the home page is a notice of 06/11/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-11-06",
+    "what": "Aviso de encerramento da nona fase anual, com 86 reportagens publicadas",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://projetocomprova.com.br/publica%C3%A7%C3%B5es/projeto-comprova-encerra-nona-fase-com-86-reportagens-publicadas/",
+        "seen": "06/11/2026: 'concluiu sua nona fase com 86 reportagens publicadas'. The phase ended, not the project"
+      },
+      {
+        "url": "https://projetocomprova.com.br/about/metodologia/",
+        "seen": "'tem reunido seus membros em fases anuais'"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Abraji e 42 veículos de comunicação",
+      "why": "The current value only repeats the project's name.",
+      "proof": [
+        {
+          "url": "https://projetocomprova.com.br/about/",
+          "seen": "'liderada pela Abraji [...] e que reúne jornalistas de 42 veículos de comunicação'"
+        }
+      ]
+    },
+    "formats": {
+      "value": [
+        "site",
+        "app"
+      ],
+      "why": "It also has an app.",
+      "proof": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.vortigo.comprova",
+          "seen": "App listed, updated 7 Apr 2025"
+        },
+        {
+          "url": "https://projetocomprova.com.br/baixe-o-aplicativo-do-comprova/",
+          "seen": "'O aplicativo é gratuito'"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Coalizão de redações que investiga conteúdos suspeitos sobre políticas públicas, eleições, saúde, clima e golpes digitais.",
+      "why": "The scope has grown: the methodology page also lists health, climate and digital scams."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

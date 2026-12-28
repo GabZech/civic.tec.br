@@ -1,0 +1,104 @@
+{
+  "slug": "orcamento-participativo-digital-do-piaui",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://opa.pi.gov.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://opa.pi.gov.br/",
+        "seen": "\"OPA: Orçamento Participativo Digital do Piauí\""
+      },
+      {
+        "url": "https://www.seplan.pi.gov.br/projetos/opa/",
+        "seen": "The address on the map answers 404"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the home page, the calls and results of each edition, the 2026-2027 results file and the page that follows each winning proposal. Voting is closed until the next edition.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://opa.pi.gov.br/observatorio-de-dados",
+        "seen": "503 winning proposals (\"Propostas Eleitas\"), with the stage of each one"
+      },
+      {
+        "url": "https://opa.pi.gov.br/opa/editais/26-27/resultado-opa-2026-2027.pdf",
+        "seen": "Results of the 2026-2027 vote"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "yearly",
+    "until": "2026-06-26",
+    "proof": [
+      {
+        "url": "https://opa.pi.gov.br/opa/editais/26-27/resultado-opa-2026-2027.pdf",
+        "seen": "\"Resultado da votação do Orçamento Participativo Digital do Piauí - OPA 2026-2027\", Diário nº 121/2026, 26 de junho de 2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-06-26",
+    "what": "Resultado da votação de 2026-2027 publicado no Diário Oficial",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://opa.pi.gov.br/opa/editais/26-27/resultado-opa-2026-2027.pdf",
+        "seen": "Diário nº 121/2026, 26 de junho de 2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "place": {
+      "value": "Teresina, Parnaíba, Picos, Piripiri e Floriano, PI",
+      "why": "It only covers five cities, not the whole state.",
+      "proof": [
+        {
+          "url": "https://opa.pi.gov.br/",
+          "seen": "\"municípios contemplados pelo OPA (Teresina, Parnaíba, Picos, Piripiri e Floriano)\""
+        }
+      ]
+    },
+    "places": {
+      "value": [
+        "city:Teresina",
+        "city:Parnaíba",
+        "city:Picos",
+        "city:Piripiri",
+        "city:Floriano",
+        "state:Piauí"
+      ],
+      "why": "It only covers five cities, not the whole state.",
+      "proof": [
+        {
+          "url": "https://opa.pi.gov.br/",
+          "seen": "\"municípios contemplados pelo OPA (Teresina, Parnaíba, Picos, Piripiri e Floriano)\""
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Moradores de cinco cidades do Piauí votam em propostas de associações locais para receber parte do orçamento do estado.",
+      "why": "The current text is vague and does not say who proposes, who votes or where."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "works.proof: 462 to 503 winning proposals; the first number was read while the counter was still moving"
+    ]
+  }
+}

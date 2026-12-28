@@ -1,0 +1,60 @@
+{
+  "slug": "voto-de-verdade",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://votodeverdade.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://votodeverdade.com.br/",
+        "seen": "'Veja como a Câmara votou, assunto por assunto'"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened a bill from the home page: summary, totals and the vote of each deputy loaded, with filters.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://votodeverdade.com.br/#/projeto/2579088?votacao=2579088-28",
+        "seen": "PLP 226/2025, 21/12/2026: Sim 385, Não 6, and 393 names"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-21",
+    "proof": [
+      {
+        "url": "https://votodeverdade.com.br/sobre/",
+        "seen": "'1.056 votações em plenário, de 7 de fevereiro de 2023 a 21 de dezembro de 2026'"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-27",
+    "what": "Atualização diária do site",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://votodeverdade.com.br/",
+        "seen": "'Atualizado em 27 de dezembro de 2026'"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

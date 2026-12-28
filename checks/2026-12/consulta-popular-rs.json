@@ -1,0 +1,67 @@
+{
+  "slug": "consulta-popular-rs",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://consultapopular.rs.gov.br/inicial",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://consultapopular.rs.gov.br/inicial",
+        "seen": "\"processo democrático anual de consulta direta à população do RS em que os cidadãos votam para definir prioridades\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the home page, the schedule, the 2026 proposals with their filters and the results by region. Voting itself is closed until the next edition.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://consultapopular.rs.gov.br/resultado-da-consulta-popular-2026-2027",
+        "seen": "Results of the 2026 vote for each of the 28 regions"
+      },
+      {
+        "url": "https://consultapopular.rs.gov.br/propostas-2026",
+        "seen": "Proposals with filters by area and region"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "yearly",
+    "until": "2026-07-26",
+    "proof": [
+      {
+        "url": "https://consultapopular.rs.gov.br/inicial",
+        "seen": "\"Votação da Consulta Popular, 5ª Etapa, 20/07 a 26/07/2026\""
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12",
+    "what": "Planilha com os valores de cada município publicada no site",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://consultapopular.rs.gov.br/inicial",
+        "seen": "Link to the spreadsheet of values by municipality, stored under upload/arquivos/202612; notice of work plans due by 28 de dezembro de 2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

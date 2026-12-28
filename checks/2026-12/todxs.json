@@ -1,0 +1,90 @@
+{
+  "slug": "todxs",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://todxs.org/",
+    "link_kind": "organization",
+    "proof": [
+      {
+        "url": "https://todxs.org/",
+        "seen": "Site da associação TODXS, com blog, biblioteca, consultoria e doações"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abriu a biblioteca, uma cartilha e o blog. Não baixou a cartilha.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://todxs.org/biblioteca/",
+        "seen": "Guias, cartilhas, calendário e pesquisas com botão “Baixar agora”"
+      },
+      {
+        "url": "https://todxs.org/biblioteca/guia-todxs/cartilha-todxs-na-luta/",
+        "seen": "Cartilha de 2026 sobre HIV, com descrição e link para baixar"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-23",
+    "proof": [
+      {
+        "url": "https://todxs.org/blog/",
+        "seen": "Texto sobre mpox de 23/12/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-23",
+    "what": "texto novo no blog",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://todxs.org/blog/",
+        "seen": "“Mpox: o que você precisa saber”, 23/12/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "doubt",
+    "reason": "A página é de uma organização, e organizações não entram sozinhas. O que dá para usar é a biblioteca de guias e o blog; o aplicativo TODXS não aparece mais no site.",
+    "repeats": null
+  },
+  "changes": {
+    "formats": {
+      "value": [
+        "site"
+      ],
+      "why": "O site não menciona nem oferece mais o aplicativo.",
+      "proof": [
+        {
+          "url": "https://todxs.org/",
+          "seen": "Menu e página sem nenhum link para aplicativo"
+        }
+      ]
+    },
+    "format": {
+      "value": "Site",
+      "why": "O site não menciona nem oferece mais o aplicativo.",
+      "proof": [
+        {
+          "url": "https://todxs.org/",
+          "seen": "Menu e página sem nenhum link para aplicativo"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Reúne guias, cartilhas e pesquisas sobre direitos, saúde e inclusão de pessoas LGBTI+.",
+      "why": "O texto atual descreve a organização, e não o que se encontra no site."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": "A TODXS é uma organização, e o aplicativo dela não aparece mais no site. Ela fica no mapa por causa da biblioteca de guias ou sai?",
+  "challenge": null
+}

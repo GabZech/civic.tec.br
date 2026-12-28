@@ -1,0 +1,124 @@
+{
+  "slug": "cidadera",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "no",
+    "url": "https://agencia.fapesp.br/aplicativo-ajuda-a-monitorar-problemas-urbanos/17905",
+    "link_kind": "news",
+    "proof": [
+      {
+        "url": "https://cidadera.com/",
+        "seen": "Another site now: an English blog, \"News and Insights from the Streets\", with posts on health, crypto, gambling and escorts"
+      },
+      {
+        "url": "https://revistapesquisa.fapesp.br/vigilante-urbano/",
+        "seen": "In 2015 it linked cidadera.com as the address of the Brazilian app"
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "Opened cidadera.com, the address the 2013 and 2015 articles give for the project, and searched for the app on Google Play and the web. The domain holds an unrelated blog; Google Play search does not show the app; no other address was found.",
+    "failure": "permanent",
+    "proof": [
+      {
+        "url": "https://cidadera.com/",
+        "seen": "Unrelated English blog with guest posts dated October to December 2026; nothing about reporting urban problems"
+      },
+      {
+        "url": "https://play.google.com/store/search?q=cidadera&c=apps&hl=pt_BR",
+        "seen": "No app called Cidadera in the results"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2015-02",
+    "what": "Reportagem da Pesquisa FAPESP sobre a ferramenta criada para prefeituras",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://revistapesquisa.fapesp.br/vigilante-urbano/",
+        "seen": "Edição 228, fev 2015: became a startup, more than 10 thousand open complaints, new free tool for city governments"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Estudantes e ex-alunos da UFSCar e da USP",
+      "why": "A autoria estava a conferir.",
+      "proof": [
+        {
+          "url": "https://agencia.fapesp.br/aplicativo-ajuda-a-monitorar-problemas-urbanos/17905",
+          "seen": "Estudantes e ex-alunos da UFSCar e da USP desenvolveram o aplicativo Cidadera"
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Grupo de estudantes que virou startup",
+      "why": "Faltava o tipo.",
+      "proof": [
+        {
+          "url": "https://agencia.fapesp.br/aplicativo-ajuda-a-monitorar-problemas-urbanos/17905",
+          "seen": "Estudantes e ex-alunos da UFSCar e da USP desenvolveram o aplicativo Cidadera"
+        },
+        {
+          "url": "https://revistapesquisa.fapesp.br/vigilante-urbano/",
+          "seen": "\"transformou-se em uma startup, sediada na incubadora Sanca Ventures, em São Carlos\""
+        }
+      ]
+    },
+    "maker_group": {
+      "value": "people",
+      "why": "Criado por estudantes e ex-alunos.",
+      "proof": [
+        {
+          "url": "https://agencia.fapesp.br/aplicativo-ajuda-a-monitorar-problemas-urbanos/17905",
+          "seen": "Estudantes e ex-alunos da UFSCar e da USP desenvolveram o aplicativo Cidadera"
+        }
+      ]
+    },
+    "format": {
+      "value": "Site e aplicativo",
+      "why": "Também tinha aplicativo.",
+      "proof": [
+        {
+          "url": "https://agencia.fapesp.br/aplicativo-ajuda-a-monitorar-problemas-urbanos/17905",
+          "seen": "smartphones com sistemas iOS e Android e ainda on-line por meio do site"
+        }
+      ]
+    },
+    "formats": {
+      "value": [
+        "site",
+        "app"
+      ],
+      "why": "Também tinha aplicativo.",
+      "proof": [
+        {
+          "url": "https://agencia.fapesp.br/aplicativo-ajuda-a-monitorar-problemas-urbanos/17905",
+          "seen": "smartphones com sistemas iOS e Android e ainda on-line por meio do site"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Mostrava em um mapa problemas urbanos relatados por moradores, como buracos, entulho e falta de iluminação.",
+      "why": "O projeto não existe mais, então o texto vai para o passado e diz o que ele fazia."
+    },
+    "why_it_matters": null
+  },
+  "notice": "O endereço do projeto hoje abriga outro site, sem relação com ele.",
+  "for_maintainer": null,
+  "challenge": null
+}

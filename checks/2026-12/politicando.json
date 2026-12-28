@@ -1,0 +1,85 @@
+{
+  "slug": "politicando",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "link_kind": "site",
+    "url": "https://politicando.infinitybit.com.br/",
+    "proof": [
+      {
+        "url": "https://politicando.infinitybit.com.br/",
+        "seen": "\"Politicando te ajuda a descobrir seu candidato ideal\""
+      },
+      {
+        "url": "https://politicando.infinitybit.com.br/termos-de-uso",
+        "seen": "Os termos dão www.politicando.site como endereço da plataforma"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "failure": null,
+    "tried": "Abri a lista de candidatos, com notas por tema, a tela de comparação e o quiz, que mostra o pedido de consentimento. Não respondi ao quiz, para não registrar opinião política.",
+    "proof": [
+      {
+        "url": "https://politicando.infinitybit.com.br/candidatos",
+        "seen": "Lista de candidatos com notas em temas como economia, saúde e educação"
+      },
+      {
+        "url": "https://politicando.infinitybit.com.br/quiz",
+        "seen": "\"Quiz de afinidade\", com o botão \"Começar o quiz\""
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "election",
+    "until": "2026",
+    "proof": [
+      {
+        "url": "https://politicando.infinitybit.com.br/",
+        "seen": "\"Match eleitoral para as Eleições 2026\""
+      }
+    ]
+  },
+  "care": {
+    "ended": false,
+    "last_sign": "2026-10-02",
+    "what": "Atualização da página de notícias e checagens",
+    "proof": [
+      {
+        "url": "https://politicando.infinitybit.com.br/noticias",
+        "seen": "\"Atualizado em 02 de outubro de 2026\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "subcategories": {
+      "value": [
+        "affinity",
+        "candidates"
+      ],
+      "why": "Também tem lista e comparação de candidatos por tema.",
+      "proof": [
+        {
+          "url": "https://politicando.infinitybit.com.br/candidatos",
+          "seen": "\"Explore e compare candidatos brasileiros\""
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

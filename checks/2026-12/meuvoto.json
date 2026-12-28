@@ -1,0 +1,111 @@
+{
+  "slug": "meuvoto",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "link_kind": "site",
+    "url": "https://www.meuvoto.org.br/",
+    "proof": [
+      {
+        "url": "https://www.meuvoto.org.br/",
+        "seen": "\"O que é público sobre cada candidatura\", eleições gerais 2026"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "failure": null,
+    "tried": "Abri a ficha de um candidato a presidente, o Radar de alterações e a tabela de fontes. A ficha traz bens, arrecadação, despesas, plano de governo e situação do registro.",
+    "proof": [
+      {
+        "url": "https://www.meuvoto.org.br/candidato/280002542548.html",
+        "seen": "Patrimônio declarado, arrecadado, despesa contratada e plano de governo"
+      },
+      {
+        "url": "https://www.meuvoto.org.br/radar.html",
+        "seen": "Lista de alterações nas candidaturas"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "election",
+    "until": "2026",
+    "proof": [
+      {
+        "url": "https://www.meuvoto.org.br/",
+        "seen": "20.989 candidaturas de 2026, extração de 22/11/2026"
+      },
+      {
+        "url": "https://www.meuvoto.org.br/metodologia.html",
+        "seen": "Candidaturas, bens e receitas carregados do TSE em 09/10/2026; votações da Câmara, em 22/11/2026"
+      },
+      {
+        "url": "https://www.meuvoto.org.br/candidato/280002542548.html",
+        "seen": "A ficha do presidente eleito ainda diz \"Concorrendo\" e não traz o resultado"
+      }
+    ]
+  },
+  "care": {
+    "ended": false,
+    "last_sign": "2026-11-22",
+    "what": "Última sincronização com as fontes oficiais",
+    "proof": [
+      {
+        "url": "https://www.meuvoto.org.br/",
+        "seen": "\"Última sincronização com as fontes oficiais: 22/11/2026 às 08:32\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "OurWorld Ltda",
+      "why": "A autoria estava a conferir; o site diz quem o mantém.",
+      "proof": [
+        {
+          "url": "https://www.meuvoto.org.br/institucional.html",
+          "seen": "\"O MeuVoto é mantido pela OurWorld Ltda\""
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Empresa",
+      "why": "A OurWorld é uma empresa limitada.",
+      "proof": [
+        {
+          "url": "https://www.meuvoto.org.br/privacidade.html",
+          "seen": "\"OurWorld Ltda\" aparece como controladora dos dados"
+        }
+      ]
+    },
+    "maker_group": {
+      "value": "company",
+      "why": "É mantido por uma empresa.",
+      "proof": [
+        {
+          "url": "https://www.meuvoto.org.br/institucional.html",
+          "seen": "\"O MeuVoto é mantido pela OurWorld Ltda\""
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Reúne bens, financiamento e votações de candidatos de 2026, com dados do TSE até 9 de outubro. Não mostra quem foi eleito.",
+      "why": "O texto atual não avisa que os dados das candidaturas pararam entre os dois turnos."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Resumo novo: os dados do TSE param em 09/10/2026, antes do 2º turno, e o site não mostra quem foi eleito"
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "openstreetmap-brasil",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.openstreetmap.org.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.openstreetmap.org.br/",
+        "seen": "Site of the Brazilian community, with links to the map, the guide and the discussion channels"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Followed the link to the map and opened Brasília, the list of recent edits there, and the Brazilian forum. All loaded. Nothing was edited. The news page of the Brazilian site stopped in 2015.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.openstreetmap.org/?locale=pt-BR#map=13/-15.79/-47.88",
+        "seen": "Full map of Brasília, with the button to edit"
+      },
+      {
+        "url": "https://www.openstreetmap.org.br/noticias/",
+        "seen": "Newest news from July 2015"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": "2026-12-28",
+    "proof": [
+      {
+        "url": "https://www.openstreetmap.org/history?bbox=-48.0,-15.9,-47.8,-15.7#map=12/-15.79/-47.88",
+        "seen": "Cycle path fixed in Brasília after a field survey, \"Fechado há cerca de 1 hora\""
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-28",
+    "what": "Conversas no fórum da comunidade brasileira",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://community.openstreetmap.org/c/communities/br/55",
+        "seen": "Topic on Campinas-SP with activity \"11 h\" before the visit"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

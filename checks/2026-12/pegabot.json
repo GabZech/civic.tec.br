@@ -1,0 +1,62 @@
+{
+  "slug": "pegabot",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://pegabot.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://pegabot.com.br/",
+        "seen": "'O PEGABOT verifica um perfil em rede social e dá uma pontuação baseada na probabilidade desse perfil ser um bot'"
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "Searched for the public profile @SenadoFederal: the results page opens with no result. The service that does the analysis refuses the request, also when repeated later.",
+    "failure": "temporary",
+    "proof": [
+      {
+        "url": "https://pegabot.com.br/resultados?socialnetwork=twitter&profile=%40SenadoFederal&search_for=profile&limit=12",
+        "seen": "'Resultados' is empty; the 28% shown is only the example picture"
+      },
+      {
+        "url": "https://backend.pegabot.com.br/botometer?socialnetwork=twitter&profile=%40SenadoFederal&search_for=profile&limit=1",
+        "seen": "403 'Forbidden', on repeated tries"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2024-02-28",
+    "what": "Última alteração no código do site",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://github.com/AppCivico/pegabot",
+        "seen": "Last push on 28/02/2024"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Estima a probabilidade de uma conta do X (antigo Twitter) ser um robô.",
+      "why": "It only analyses Twitter accounts, not any social network."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": "A busca do Pegabot não devolveu resultado daqui. Você pode testar uma conta no seu navegador e dizer se aparece uma nota?",
+  "challenge": null
+}
