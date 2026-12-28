@@ -1,0 +1,82 @@
+{
+  "slug": "fiscaliza-minas",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.fiscalizaminas.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.fiscalizaminas.com.br/",
+        "seen": "Fiscaliza Minas, Avalie prefeitos e vereadores de MG"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri a página de Itabirinha, a do prefeito com a nota e o painel de emendas. Não enviei avaliação, porque exige cadastro.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.fiscalizaminas.com.br/cidade/itabirinha",
+        "seen": "Prefeito com nota 10,0 e índice 67,4"
+      },
+      {
+        "url": "https://www.fiscalizaminas.com.br/emendas",
+        "seen": "13.619 emendas federais e 33.996 estaduais, com os valores"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-09-25",
+    "proof": [
+      {
+        "url": "https://www.fiscalizaminas.com.br/emendas/auditoria",
+        "seen": "Emendas de 2026 por deputado; última verificação em 25/09/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-09-25",
+    "what": "Última conferência automática das emendas registrada no site",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.fiscalizaminas.com.br/emendas/auditoria",
+        "seen": "\"Última verificação 25/09/2026\", embora o site fale em conferência diária"
+      },
+      {
+        "url": "https://diariodocomercio.com.br/?p=612407",
+        "seen": "Reportagem de 27/07/2026 sobre a plataforma"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "subcategories": {
+      "value": [
+        "city",
+        "money"
+      ],
+      "why": "Uma das funções principais mostra as emendas recebidas por cada município",
+      "proof": [
+        {
+          "url": "https://www.fiscalizaminas.com.br/emendas",
+          "seen": "Valores de emendas federais e estaduais por município e por área"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

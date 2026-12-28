@@ -14,7 +14,7 @@
   },
   "works": {
     "answer": "unknown",
-    "tried": "Cinco tentativas de abrir o mapa durante a sessão, todas com erro 502 ou 503, a partir de uma rede fora do Brasil. O serviço de dados do GeoSampa (WFS) respondeu com a lista de camadas, então o problema pode ser só de acesso.",
+    "tried": "Várias tentativas de abrir o mapa em dois momentos do dia, todas com erro 502 ou 503 no navegador, a partir de uma rede fora do Brasil. Uma resposta 200 era só uma verificação contra robôs, que não foi contornada. O serviço de dados (WFS) respondeu com a lista de camadas. Não foi encontrada prova de uso por terceiros nos últimos 90 dias.",
     "failure": null,
     "proof": [
       {
@@ -56,5 +56,10 @@
   },
   "notice": "",
   "for_maintainer": "Abra geosampa.prefeitura.sp.gov.br no Brasil: o mapa aparece e mostra as camadas?",
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "works: a resposta 200 vista antes era uma verificação contra robôs, não o mapa; continua sem resposta"
+    ]
+  }
 }

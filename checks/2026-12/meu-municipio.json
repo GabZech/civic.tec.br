@@ -1,0 +1,102 @@
+{
+  "slug": "meu-municipio",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://meumunicipio.org.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://meumunicipio.org.br/",
+        "seen": "Portal Meu Município, com perfil e comparação de municípios"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri os perfis de São Paulo e Belo Horizonte e a comparação do IPTU de São Paulo com o de dez cidades parecidas. A página de notícias dá erro.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://meumunicipio.org.br/perfil-municipio/3550308-Sao-Paulo-SP",
+        "seen": "Receita e despesa de São Paulo, por tipo"
+      },
+      {
+        "url": "https://meumunicipio.org.br/comparar-municipio/3550308-Sao-Paulo-SP?exercicio=2021&aba=receita-iptu",
+        "seen": "Gráfico do IPTU de São Paulo e de dez cidades"
+      },
+      {
+        "url": "https://meumunicipio.org.br/noticias",
+        "seen": "\"An Internal Error Has Occurred\""
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "yearly",
+    "until": "2021",
+    "proof": [
+      {
+        "url": "https://meumunicipio.org.br/perfil-municipio/3550308-Sao-Paulo-SP",
+        "seen": "O ano mais novo é 2021: \"IBGE Cidades/Siconfi/STN 2021, atualizado em 07/11/2022\""
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2023-01",
+    "what": "Transferência do portal para a Bright Cities",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://meumunicipio.org.br/sobre-o-portal",
+        "seen": "A titularidade foi transferida à Bright Cities a partir de janeiro de 2023"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Bright Cities",
+      "why": "A página do portal diz quem é o titular",
+      "proof": [
+        {
+          "url": "https://meumunicipio.org.br/sobre-o-portal",
+          "seen": "Incubado pela Fundação Brava entre 2013 e 2022; titularidade da Bright Cities desde janeiro de 2023"
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Empresa",
+      "why": "A página do portal descreve a Bright Cities como startup",
+      "proof": [
+        {
+          "url": "https://meumunicipio.org.br/sobre-o-portal",
+          "seen": "\"startup GovTech Bright Cities\""
+        }
+      ]
+    },
+    "maker_group": {
+      "value": "company",
+      "why": "A página do portal descreve a Bright Cities como startup",
+      "proof": [
+        {
+          "url": "https://meumunicipio.org.br/sobre-o-portal",
+          "seen": "\"startup GovTech Bright Cities\""
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Permite ver as receitas e despesas de um município, de 2013 a 2021, e compará-las com as de outros.",
+      "why": "O texto atual não diz que os dados são das contas públicas nem que param em 2021."
+    },
+    "why_it_matters": null
+  },
+  "notice": "Os dados param em 2021.",
+  "for_maintainer": null,
+  "challenge": null
+}

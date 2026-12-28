@@ -13,9 +13,9 @@
     ]
   },
   "works": {
-    "answer": "no",
-    "tried": "Searched for the public profile @SenadoFederal: the results page opens with no result. The service that does the analysis refuses the request, also when repeated later.",
-    "failure": "temporary",
+    "answer": "unknown",
+    "tried": "Searched for the public profile @SenadoFederal on several visits: the results page opens with no result, because the service that does the analysis refuses the request. The refusal does not say whether it applies to everyone or only to this machine, and no announcement or news about it was found.",
+    "failure": null,
     "proof": [
       {
         "url": "https://pegabot.com.br/resultados?socialnetwork=twitter&profile=%40SenadoFederal&search_for=profile&limit=12",
@@ -24,6 +24,10 @@
       {
         "url": "https://backend.pegabot.com.br/botometer?socialnetwork=twitter&profile=%40SenadoFederal&search_for=profile&limit=1",
         "seen": "403 'Forbidden', on repeated tries"
+      },
+      {
+        "url": "https://github.com/AppCivico/pegabot-backend",
+        "seen": "The public code depends on old Twitter addresses (users/show, statuses/user_timeline). The live version may differ"
       }
     ]
   },
@@ -33,13 +37,13 @@
     "proof": []
   },
   "care": {
-    "last_sign": "2024-02-28",
-    "what": "Última alteração no código do site",
+    "last_sign": "2025-12-02",
+    "what": "esquema da versão 2.0 publicado",
     "ended": false,
     "proof": [
       {
-        "url": "https://github.com/AppCivico/pegabot",
-        "seen": "Last push on 28/02/2024"
+        "url": "https://github.com/Pegabots/API",
+        "seen": "Commit of 02/12/2025 by Instituto de Tecnologia e Sociedade do Rio adds 'Pegabot 2.0 - Concept Map.jpg'"
       }
     ]
   },
@@ -52,11 +56,17 @@
   "texts": {
     "summary": {
       "value": "Estima a probabilidade de uma conta do X (antigo Twitter) ser um robô.",
-      "why": "It only analyses Twitter accounts, not any social network."
+      "why": "It only analyses Twitter accounts, not any social network: 'Por enquanto, a plataforma é integrada ao Twitter' (itsrio.org)."
     },
     "why_it_matters": null
   },
   "notice": "",
   "for_maintainer": "A busca do Pegabot não devolveu resultado daqui. Você pode testar uma conta no seu navegador e dizer se aparece uma nota?",
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Works: from \"no\" to \"unknown\", because a refusal does not show whether the tool stopped for everyone.",
+      "Care: newest sign moved from February 2024 to December 2025, when ITS Rio published a plan for Pegabot 2.0."
+    ]
+  }
 }

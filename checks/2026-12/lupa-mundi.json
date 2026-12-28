@@ -67,5 +67,8 @@
   },
   "notice": "As leis mostradas no mapa vão só até 2023.",
   "for_maintainer": "O mapa mostra leis do mundo todo, e o Brasil é um dos países. Ele deve continuar em um mapa de projetos sobre o Brasil?",
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
 }

@@ -43,7 +43,7 @@
   },
   "care": {
     "last_sign": "2026-12-16",
-    "what": "Atualização da página de cursos e, na véspera, de uma campanha",
+    "what": "atualização da página de cursos",
     "ended": false,
     "proof": [
       {
@@ -58,7 +58,7 @@
   },
   "belongs": {
     "answer": "doubt",
-    "reason": "Hoje o centro do site são cursos por assinatura. As campanhas são abertas a todos, mas são da própria organização, e não uma ferramenta para criar as suas.",
+    "reason": "Hoje BONDE é o nome da própria organização, e o centro do site são cursos por assinatura. As campanhas são abertas a todos, mas são dela, e não uma ferramenta para criar as suas.",
     "repeats": null
   },
   "changes": {
@@ -98,6 +98,11 @@
     }
   },
   "notice": "",
-  "for_maintainer": "O Bonde virou uma escola de política por assinatura, com campanhas próprias abertas a todos: ele continua no mapa?",
-  "challenge": null
+  "for_maintainer": "O Bonde virou o nome da organização (antigo NOSSAS), com cursos por assinatura e campanhas próprias abertas a todos: ele continua no mapa?",
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "The reason and the question now say that BONDE is the organisation itself, because the map does not list organisations on their own."
+    ]
+  }
 }

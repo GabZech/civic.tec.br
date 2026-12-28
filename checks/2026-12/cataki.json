@@ -13,13 +13,17 @@
     ]
   },
   "works": {
-    "answer": "yes",
-    "tried": "Li o site, a Google Play e as avaliações recentes. Não instalei o aplicativo nem chamei um catador.",
+    "answer": "unknown",
+    "tried": "Li o site, as páginas nas duas lojas e as avaliações. Não instalei o aplicativo nem chamei um catador. A única avaliação dos últimos 90 dias diz que ele não funciona, e não achei outra prova recente de coleta combinada.",
     "failure": null,
     "proof": [
       {
         "url": "https://play.google.com/store/apps/details?id=com.ionicframework.pimp473818&hl=pt_BR&gl=BR",
-        "seen": "Disponível para instalar; em avaliação de 6/12/2026 a pessoa achou e contatou catadores pelo aplicativo, mas reclama que só um respondeu"
+        "seen": "Disponível para instalar; avaliação de 6/12/2026: \"Simplesmente não funciona. Entrei em contato com catadores, um respondeu que não trabalha mais e o restante não responde\""
+      },
+      {
+        "url": "https://apps.apple.com/br/app/cataki/id1250990464",
+        "seen": "Versão 3.15.1, de 19 de dezembro; as avaliações mais novas, de agosto de 2024, dizem que o aplicativo trava na senha"
       }
     ]
   },
@@ -76,5 +80,10 @@
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "works: de yes para unknown; a avaliação usada como prova diz que o aplicativo \"simplesmente não funciona\", e não há prova dos últimos 90 dias de uma coleta combinada"
+    ]
+  }
 }

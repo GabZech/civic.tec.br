@@ -17,8 +17,8 @@
     ]
   },
   "works": {
-    "answer": "yes",
-    "tried": "The site blocks this machine's browser (error 403), so the search was not seen. Proof came from elsewhere: GBIF reads the SiBBr data server every week, and a news story of August 2026 describes the platform in use.",
+    "answer": "unknown",
+    "tried": "The site blocks this machine (error 403), so the search was not seen. GBIF reads the SiBBr data server every week, but that does not show the public search working. The newest description of its use found is from August 2026.",
     "failure": null,
     "proof": [
       {
@@ -37,22 +37,22 @@
   },
   "freshness": {
     "rhythm": "regular",
-    "until": "2026-11-10",
+    "until": "2026-12-23",
     "proof": [
       {
-        "url": "https://api.gbif.org/v1/installation/74d91ce4-0565-4496-b1fd-7440dc47d9d4/dataset?limit=6",
-        "seen": "Collection \"Hemoparasitos\" on the SiBBr server, changed on 2026-11-10; others changed in October 2026"
+        "url": "https://api.gbif.org/v1/installation/74d91ce4-0565-4496-b1fd-7440dc47d9d4/dataset?limit=100",
+        "seen": "\"Coleção de Amphipoda da Universidade do Amapá\", on the SiBBr server, changed on 2026-12-23; others changed between 16 and 18 December"
       }
     ]
   },
   "care": {
-    "last_sign": "2026-11-10",
-    "what": "Atualização de uma coleção no servidor de dados do SiBBr",
+    "last_sign": "2026-12-23",
+    "what": "atualização de uma coleção de dados",
     "ended": false,
     "proof": [
       {
-        "url": "https://api.gbif.org/v1/installation/74d91ce4-0565-4496-b1fd-7440dc47d9d4/dataset?limit=6",
-        "seen": "Collection changed on 2026-11-10"
+        "url": "https://api.gbif.org/v1/installation/74d91ce4-0565-4496-b1fd-7440dc47d9d4/dataset?limit=100",
+        "seen": "\"Coleção de Amphipoda da Universidade do Amapá\", on the SiBBr server, changed on 2026-12-23; others changed between 16 and 18 December"
       }
     ]
   },
@@ -70,6 +70,12 @@
     "why_it_matters": null
   },
   "notice": "",
-  "for_maintainer": null,
-  "challenge": null
+  "for_maintainer": "O site www.sibbr.gov.br abre no seu navegador, e a busca por uma espécie mostra registros? Ele bloqueia a rede usada na checagem.",
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Works: from \"yes\" to \"unknown\". The weekly reading by GBIF proves the data server answers, not the search a visitor uses, and the news story is older than 90 days.",
+      "Freshness and care: from 10/11/2026 to 23/12/2026, the newest change to a collection."
+    ]
+  }
 }

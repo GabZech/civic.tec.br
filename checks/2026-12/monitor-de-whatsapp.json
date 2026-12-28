@@ -17,9 +17,9 @@
     ]
   },
   "works": {
-    "answer": "no",
+    "answer": "unknown",
     "tried": "Opened the old address several times: no answer. Opened version 2.0: a panel shows for a moment with zero messages and groups in the day and month, then it goes to a login page with no way to create an account.",
-    "failure": "temporary",
+    "failure": null,
     "proof": [
       {
         "url": "https://www.monitor-de-whatsapp.dcc.ufmg.br/",
@@ -71,5 +71,10 @@
   },
   "notice": "",
   "for_maintainer": "A versão nova do Monitor pede login e não oferece cadastro. Um projeto só para jornalistas e pesquisadores deve ficar no mapa?",
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Works: from \"no\" to \"unknown\", because version 2.0 only opens with a login."
+    ]
+  }
 }

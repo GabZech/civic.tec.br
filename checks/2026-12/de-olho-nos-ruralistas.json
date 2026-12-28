@@ -1,0 +1,64 @@
+{
+  "slug": "de-olho-nos-ruralistas",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://deolhonosruralistas.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://deolhonosruralistas.com.br/",
+        "seen": "De Olho nos Ruralistas - Observatório do Agronegócio no Brasil"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri a página inicial, a reportagem mais recente e a página Quem Somos.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://deolhonosruralistas.com.br/2026/12/01/chico-buarque-terra/",
+        "seen": "Texto sobre o documentário abre completo"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-01",
+    "proof": [
+      {
+        "url": "https://deolhonosruralistas.com.br/2026/12/01/chico-buarque-terra/",
+        "seen": "Publicado em 01/12/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-01",
+    "what": "Publicação de texto sobre o documentário do observatório",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://deolhonosruralistas.com.br/2026/12/01/chico-buarque-terra/",
+        "seen": "Publicado em 01/12/2026"
+      },
+      {
+        "url": "https://deolhonosruralistas.com.br/2026/11/17/festa-dez-anos/",
+        "seen": "Festa de dez anos do observatório, em novembro de 2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

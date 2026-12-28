@@ -24,6 +24,10 @@
       {
         "url": "https://falabr.cgu.gov.br/web/orgao",
         "seen": "List of 349 public bodies"
+      },
+      {
+        "url": "https://falabr.cgu.gov.br/web/cidadao/novo-informa-br",
+        "seen": "'Acesso à informação agora é no Informa.BR!'. The Fala.BR home page still shows the old button, which leads here"
       }
     ]
   },
@@ -34,7 +38,7 @@
   },
   "care": {
     "last_sign": "2026-06-30",
-    "what": "Pedidos de informação passaram para o Informa.BR, e o Fala.BR ficou com a ouvidoria",
+    "what": "pedidos de informação passam para o Informa.BR",
     "ended": false,
     "proof": [
       {
@@ -55,11 +59,17 @@
       "why": "Information requests moved to Informa.BR in 2026: 'Os pedidos de acesso à informação passam a ser registrados no Informa.BR'."
     },
     "why_it_matters": {
-      "value": "Quem usa um serviço público pode apontar o que não funciona. Um canal único evita ter de descobrir com qual órgão falar.",
+      "value": "Quem usa um serviço público pode apontar o que não funciona. Um canal único atende vários órgãos e permite acompanhar a resposta.",
       "why": "The current text says a person can ask for information there, which is no longer the case."
     }
   },
   "notice": "Os pedidos de acesso à informação passaram para outra plataforma, o Informa.BR.",
   "for_maintainer": "Os pedidos de informação agora são feitos no Informa.BR (informabr.cgu.gov.br). Quer incluir o Informa.BR como um projeto novo no mapa?",
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Why it matters: the proposed text said people need not find out which body to contact, but the form asks them to name it. Rewritten.",
+      "Works: added the page that confirms the move to Informa.BR."
+    ]
+  }
 }

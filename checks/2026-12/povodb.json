@@ -14,12 +14,16 @@
   },
   "works": {
     "answer": "yes",
-    "tried": "Opened the page of a deputy: votes, amendments, expenses and attendance loaded.",
+    "tried": "Opened the pages of a deputy and of a senator: votes, amendments, expenses and attendance loaded.",
     "failure": null,
     "proof": [
       {
         "url": "https://povodb.org/deputados/204534",
         "seen": "votes up to 21/12/2026, R$ 2.054.327 in expenses, 98 de 98 sessões"
+      },
+      {
+        "url": "https://povodb.org/senadores/5894",
+        "seen": "vote on PL 4675/2025, 16/12/2026, R$ 590.130 in expenses, 58 of 88 amendments paid"
       }
     ]
   },
@@ -35,7 +39,7 @@
   },
   "care": {
     "last_sign": "2026-12-21",
-    "what": "Notícia sobre a votação do PL da Inteligência Artificial",
+    "what": "notícia sobre uma votação",
     "ended": false,
     "proof": [
       {
@@ -67,5 +71,10 @@
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Added a senator page: the summary promises both houses and only a deputy had been opened."
+    ]
+  }
 }

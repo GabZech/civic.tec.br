@@ -11,8 +11,8 @@
         "seen": "TSE press text of 22/08/2026 presents the 'Fato ou Boato' page of the Justiça Eleitoral"
       },
       {
-        "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Dezembro/tse-supera-139-milhoes-de-acessos-nas-redes-e-reforca-combate-a-desinformacao-em-2026",
-        "seen": "Web search summary gives this address for the page; the article itself refuses this machine (403)"
+        "url": "https://fastcompanybrasil.com/news/eleicoes-2026-verdade-mentira-sobre-2-turno/",
+        "seen": "15/10/2026: 'consultar a página Fato ou Boato' links to www.justicaeleitoral.jus.br/fato-ou-boato"
       }
     ]
   },
@@ -38,10 +38,14 @@
     ]
   },
   "care": {
-    "last_sign": "2026-08-22",
-    "what": "Página reformulada para as eleições de 2026",
+    "last_sign": "2026-10",
+    "what": "Checagens publicadas sobre as eleições de 2026",
     "ended": false,
     "proof": [
+      {
+        "url": "https://fastcompanybrasil.com/news/eleicoes-2026-verdade-mentira-sobre-2-turno/",
+        "seen": "15/10/2026: links to two checks in the page, under /checagens/2026/"
+      },
       {
         "url": "https://www.tnh1.com.br/noticia/nid/fato-ou-boato-nova-pagina-amplia-ferramentas-de-combate-a-desinformacao/",
         "seen": "22/08/2026: 'A página Fato ou Boato foi reformulada e atualizada para as Eleições 2026'"
@@ -73,6 +77,13 @@
     "why_it_matters": null
   },
   "notice": "",
-  "for_maintainer": "O site bloqueia acessos de fora do Brasil ou automáticos. Você consegue abrir a página no seu navegador e ver a data da checagem mais recente?",
-  "challenge": null
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Identity: replaced a proof taken from a search summary with a news story that links to the page.",
+      "Care: newest sign moved from August to October 2026.",
+      "Removed the question to the maintainer: dated proof from the last 90 days already settles it."
+    ]
+  }
 }

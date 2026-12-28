@@ -28,6 +28,10 @@
       {
         "url": "https://play.google.com/store/search?q=cidadera&c=apps&hl=pt_BR",
         "seen": "No app called Cidadera in the results"
+      },
+      {
+        "url": "https://itunes.apple.com/search?term=cidadera&country=br&entity=software",
+        "seen": "No result for Cidadera in the Brazilian App Store"
       }
     ]
   },
@@ -38,7 +42,7 @@
   },
   "care": {
     "last_sign": "2015-02",
-    "what": "Reportagem da Pesquisa FAPESP sobre a ferramenta criada para prefeituras",
+    "what": "reportagem sobre a ferramenta",
     "ended": false,
     "proof": [
       {
@@ -120,5 +124,10 @@
   },
   "notice": "O endereço do projeto hoje abriga outro site, sem relação com ele.",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Works: added that the app is not on the App Store either. The page links to the FAPESP story, not to the old address."
+    ]
+  }
 }

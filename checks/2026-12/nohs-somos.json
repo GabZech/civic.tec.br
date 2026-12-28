@@ -18,7 +18,7 @@
   },
   "works": {
     "answer": "no",
-    "tried": "Opened the map from the link on the company site, twice in the session, and looked up its address in the public DNS. The page about the map opens, the map does not. No app was found on Google Play.",
+    "tried": "Opened the map from the link on the company site, twice in the session, and looked up its address in the public DNS. The page about the map opens, the map does not. No app was found on Google Play or the App Store.",
     "failure": "permanent",
     "proof": [
       {
@@ -32,6 +32,10 @@
       {
         "url": "https://play.google.com/store/search?q=nohs%20somos%20mapa%20lgbti&c=apps&hl=pt_BR",
         "seen": "No Nohs Somos app in the results"
+      },
+      {
+        "url": "https://itunes.apple.com/search?term=nohs+somos&country=br&entity=software",
+        "seen": "No result for Nohs Somos in the Brazilian App Store"
       }
     ]
   },
@@ -66,5 +70,10 @@
   },
   "notice": "O mapa saiu do ar. O site da empresa continua aberto.",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Works: confirmed that the map address has no server and that neither store has the app."
+    ]
+  }
 }

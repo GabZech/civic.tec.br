@@ -35,7 +35,7 @@
   },
   "care": {
     "last_sign": "2026-11-06",
-    "what": "Aviso de encerramento da nona fase anual, com 86 reportagens publicadas",
+    "what": "fim da nona fase anual",
     "ended": false,
     "proof": [
       {
@@ -55,8 +55,8 @@
   },
   "changes": {
     "maker": {
-      "value": "Abraji e 42 veículos de comunicação",
-      "why": "The current value only repeats the project's name.",
+      "value": "Abraji e veículos parceiros",
+      "why": "The current value only repeats the project's name. The number of outlets is left out because it changes.",
       "proof": [
         {
           "url": "https://projetocomprova.com.br/about/",
@@ -84,12 +84,18 @@
   },
   "texts": {
     "summary": {
-      "value": "Coalizão de redações que investiga conteúdos suspeitos sobre políticas públicas, eleições, saúde, clima e golpes digitais.",
-      "why": "The scope has grown: the methodology page also lists health, climate and digital scams."
+      "value": "Coalizão de redações que investiga conteúdos suspeitos sobre políticas públicas, eleições, saúde, clima e golpes virtuais.",
+      "why": "The scope has grown: the methodology page lists health and climate, and the home page has a filter for \"Golpes virtuais\"."
     },
     "why_it_matters": null
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Maker: removed the number of outlets, which changes (the app store says 43, the site 42).",
+      "Summary: \"golpes virtuais\", as the site says, and the source of that topic corrected (home page filter, not the methodology page)."
+    ]
+  }
 }

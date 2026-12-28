@@ -18,7 +18,7 @@
   },
   "works": {
     "answer": "no",
-    "tried": "Abri o endereço e procurei o mapa e a forma de enviar um relato.",
+    "tried": "Abri o endereço e a página do mapa no site da Think Olga, e procurei o mapa e a forma de enviar um relato.",
     "failure": "permanent",
     "proof": [
       {
@@ -26,29 +26,29 @@
         "seen": "Outro site no mesmo endereço, sem mapa"
       },
       {
-        "url": "https://periodicos.ufpb.br/index.php/actas/article/download/57776/33315/161804",
-        "seen": "Trecho visto só no resultado da busca, porque o arquivo não abriu: mapa \"operante de 2014 a 2019\""
+        "url": "https://thinkolga.com/ferramentas/mapa-chega-de-fiu-fiu/",
+        "seen": "A página do mapa no site da Think Olga não existe mais (erro 404)"
       }
     ]
   },
   "freshness": {
     "rhythm": "community",
-    "until": "2019",
+    "until": "2018-09",
     "proof": [
       {
-        "url": "https://periodicos.ufpb.br/index.php/actas/article/download/57776/33315/161804",
-        "seen": "Trecho visto só no resultado da busca: \"operante de 2014 a 2019\""
+        "url": "https://npjpuc.wordpress.com/2018/09/13/plataformas-online-ajudam-mulheres-na-luta-contra-o-assedio/",
+        "seen": "13/09/2018: \"plataforma colaborativa que permite mapear os pontos de risco para mulheres de todo o Brasil\", com link para chegadefiufiu.com.br"
       }
     ]
   },
   "care": {
-    "last_sign": "2019",
-    "what": "Último ano em que o mapa funcionou, segundo um artigo acadêmico.",
+    "last_sign": "2018-09",
+    "what": "reportagem mostra o mapa em uso",
     "ended": false,
     "proof": [
       {
-        "url": "https://periodicos.ufpb.br/index.php/actas/article/download/57776/33315/161804",
-        "seen": "Trecho visto só no resultado da busca: a Think Olga \"de 2014 a 2019 manteve a plataforma\""
+        "url": "https://npjpuc.wordpress.com/2018/09/13/plataformas-online-ajudam-mulheres-na-luta-contra-o-assedio/",
+        "seen": "13/09/2018: \"plataforma colaborativa que permite mapear os pontos de risco para mulheres de todo o Brasil\", com link para chegadefiufiu.com.br"
       }
     ]
   },
@@ -85,5 +85,11 @@
   },
   "notice": "O mapa saiu do ar, e o endereço original hoje mostra outro site.",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "freshness e care: de 2019 para 2018-09, porque o artigo que citava 2019 não abre (erro 502) e só foi visto em um trecho de busca",
+      "works: prova trocada pela página do mapa no site da Think Olga, que não existe mais"
+    ]
+  }
 }

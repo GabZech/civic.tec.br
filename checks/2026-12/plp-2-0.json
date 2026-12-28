@@ -14,7 +14,7 @@
   },
   "works": {
     "answer": "no",
-    "tried": "Seguiu os links do site oficial para as duas lojas. O Google Play e a App Store (Brasil, EUA, Alemanha e Zâmbia) respondem que o aplicativo não existe.",
+    "tried": "Seguiu os links do site oficial para as duas lojas. O Google Play e a App Store respondem que o aplicativo não existe.",
     "failure": "permanent",
     "proof": [
       {
@@ -28,6 +28,10 @@
       {
         "url": "https://itunes.apple.com/lookup?id=1168692787&country=br",
         "seen": "A consulta oficial da Apple devolve 0 resultados; a mesma consulta encontra o PenhaS"
+      },
+      {
+        "url": "https://juntas.geledes.org.br/documentacao/",
+        "seen": "“Você pode cadastrar até 3 protetores”, avisados quando a mulher aciona o aplicativo"
       }
     ]
   },
@@ -55,6 +59,10 @@
         {
           "url": "https://juntas.geledes.org.br/juntas-app/",
           "seen": "“Juntas é um aplicativo que possibilita criar uma rede de proteção”"
+        },
+        {
+          "url": "https://www.idealsoftwares.com.br/idealnewsjd/noticia.php?id=5556",
+          "seen": "Notícia de 28/09/2017: “O aplicativo Juntas (PLP 2.0)”, “idealizado pelo Geledés […] e Thêmis”"
         }
       ]
     },
@@ -65,6 +73,10 @@
         {
           "url": "https://brazilfoundation.org/?p=12345",
           "seen": "A Themis lança o PLP 2.0 “in partnership with Geledés”"
+        },
+        {
+          "url": "https://www.idealsoftwares.com.br/idealnewsjd/noticia.php?id=5556",
+          "seen": "Notícia de 28/09/2017: “O aplicativo Juntas (PLP 2.0)”, “idealizado pelo Geledés […] e Thêmis”"
         }
       ]
     }
@@ -78,5 +90,10 @@
   },
   "notice": "O aplicativo não está mais disponível no Google Play nem na App Store.",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Acrescentada prova de que Juntas e PLP 2.0 são o mesmo aplicativo, das duas criadoras, e do limite de três pessoas."
+    ]
+  }
 }

@@ -1,0 +1,88 @@
+{
+  "slug": "holofote",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "no",
+    "url": "https://imneli.github.io/holofote/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://github.com/imneli/holofote",
+        "seen": "Repositório do projeto: \"Radar open source de indícios em contratações públicas brasileiras\""
+      },
+      {
+        "url": "https://imneli.github.io/holofote/",
+        "seen": "Site do projeto, com as cidades vigiadas toda semana"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri o site do projeto e a página de São Paulo, com os indícios por tipo. Não instalei o programa que analisa outras cidades. O endereço atual, no TabNews, bloqueou a visita com uma verificação de segurança.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://imneli.github.io/holofote/sao-paulo/",
+        "seen": "1.242 contratos analisados e 163 pontos para conferir"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-26",
+    "proof": [
+      {
+        "url": "https://imneli.github.io/holofote/sao-paulo/",
+        "seen": "Contratos publicados no PNCP até 26/12/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-25",
+    "what": "Publicação da versão 0.8.2",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://github.com/imneli/holofote/commits",
+        "seen": "Versão 0.8.2 em 25/12/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "format": {
+      "value": "Site e código aberto",
+      "why": "O projeto tem um site com resultados, além do código",
+      "proof": [
+        {
+          "url": "https://imneli.github.io/holofote/",
+          "seen": "Cinco cidades vigiadas toda semana, com números de cada uma"
+        }
+      ]
+    },
+    "formats": {
+      "value": [
+        "site",
+        "data"
+      ],
+      "why": "O projeto tem um site com resultados, além do código",
+      "proof": [
+        {
+          "url": "https://imneli.github.io/holofote/",
+          "seen": "Cinco cidades vigiadas toda semana, com números de cada uma"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

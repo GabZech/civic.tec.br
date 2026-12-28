@@ -23,7 +23,7 @@
     "proof": [
       {
         "url": "https://play.google.com/store/apps/details?id=br.org.curitiba.ici.curitiba156",
-        "seen": "Disponível para instalar; avaliação de 9/12/2026 conta como foi abrir um chamado"
+        "seen": "Disponível para instalar; avaliação de 9/12/2026 conta como foi abrir um chamado de manutenção de via e pede um campo de observação"
       }
     ]
   },
@@ -34,7 +34,7 @@
   },
   "care": {
     "last_sign": "2026-10-20",
-    "what": "Atualização do aplicativo na Google Play.",
+    "what": "atualização do aplicativo",
     "ended": false,
     "proof": [
       {
@@ -48,12 +48,29 @@
     "reason": "",
     "repeats": null
   },
-  "changes": {},
+  "changes": {
+    "name": {
+      "value": "Curitiba 156",
+      "why": "É o nome que a prefeitura usa no aplicativo.",
+      "proof": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=br.org.curitiba.ici.curitiba156",
+          "seen": "\"Curitiba 156\", da Prefeitura Municipal de Curitiba"
+        }
+      ]
+    }
+  },
   "texts": {
     "summary": null,
     "why_it_matters": null
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "changes.name: nome oficial do aplicativo",
+      "care: registrado que existe o Curitiba App, sem anúncio de que ele encerrou o Curitiba 156"
+    ]
+  }
 }

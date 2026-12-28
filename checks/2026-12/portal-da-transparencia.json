@@ -14,12 +14,16 @@
   },
   "works": {
     "answer": "yes",
-    "tried": "Opened the page of a city (São Paulo): the 2026 totals loaded. The charts and detailed searches answered with an error or a human check, which looks like protection against automated visits, so they were not seen.",
+    "tried": "Opened the page of a city (São Paulo): the 2026 totals loaded. The charts and detailed searches answered with an error or a human check, which looks like protection against automated visits, so they were not seen. News reports quote searches made on it this month.",
     "failure": null,
     "proof": [
       {
         "url": "https://portaldatransparencia.gov.br/localidades/3550308-sao-paulo",
         "seen": "2026: R$ 8,29 bilhões transferidos ao município, R$ 10,07 bilhões em benefícios"
+      },
+      {
+        "url": "https://acritica.net/politica/governo-lula-gastos-viagens-oficiais/",
+        "seen": "21/12/2026: travel spending by ministry, 'conforme consulta realizada nesta segunda-feira (21) ao Portal da Transparência'"
       }
     ]
   },
@@ -73,5 +77,10 @@
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Added dated proof of a detailed search by others (21/12/2026), because the searches ask us for a human check."
+    ]
+  }
 }

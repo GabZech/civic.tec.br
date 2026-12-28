@@ -45,7 +45,7 @@ export interface CheckRecord {
     proof: Proof[];
   };
   care: {
-    /** Newest sign of work by its makers, and what it was, in Portuguese. */
+    /** Newest sign of work by its makers, and what it was: a short phrase in Portuguese, for the project's page. */
     last_sign: string | null;
     what: string;
     /** The makers said it ended, or suspended it. */

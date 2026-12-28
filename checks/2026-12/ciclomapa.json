@@ -94,5 +94,10 @@
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Na segunda verificação o site respondeu com um bloqueio automático a este navegador. Vale a visita do primeiro agente no mesmo dia, conferida pela imagem da tela."
+    ]
+  }
 }

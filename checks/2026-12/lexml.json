@@ -30,6 +30,10 @@
       {
         "url": "https://www.lexml.gov.br/busca/search?keyword=prote%C3%A7%C3%A3o+de+dados;sort=reverse-year",
         "seen": "Acórdão do TRT da 3ª Região com data de 22/10/2026"
+      },
+      {
+        "url": "https://www.lexml.gov.br/busca/search?keyword=lei;f1-tipoDocumento=Legisla%C3%A7%C3%A3o;sort=reverse-year",
+        "seen": "Entre as leis, há normas municipais de agosto de 2026"
       }
     ]
   },
@@ -59,5 +63,10 @@
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Acrescentada prova de que as leis, e não só as decisões, estão atualizadas."
+    ]
+  }
 }

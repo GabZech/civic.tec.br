@@ -14,7 +14,7 @@
   },
   "works": {
     "answer": "yes",
-    "tried": "Abriu a biblioteca, uma cartilha e o blog. Não baixou a cartilha.",
+    "tried": "Abriu a biblioteca, uma cartilha, o blog e o site interativo TODXS na Luta, que funciona sem cadastro. Baixar a cartilha pela biblioteca pede nome e e-mail, e isso não foi feito.",
     "failure": null,
     "proof": [
       {
@@ -24,6 +24,10 @@
       {
         "url": "https://todxs.org/biblioteca/guia-todxs/cartilha-todxs-na-luta/",
         "seen": "Cartilha de 2026 sobre HIV, com descrição e link para baixar"
+      },
+      {
+        "url": "https://www.todxs.org/todxsnaluta/",
+        "seen": "Site interativo sobre HIV, com prevenção, testagem, direitos e como acessar o SUS"
       }
     ]
   },
@@ -50,7 +54,7 @@
   },
   "belongs": {
     "answer": "doubt",
-    "reason": "A página é de uma organização, e organizações não entram sozinhas. O que dá para usar é a biblioteca de guias e o blog; o aplicativo TODXS não aparece mais no site.",
+    "reason": "O endereço é de uma organização, e organizações não entram sozinhas. O aplicativo dela não aparece mais no site nem no Google Play. O projeto concreto mais claro hoje é o site TODXS na Luta, sobre HIV e direitos.",
     "repeats": null
   },
   "changes": {
@@ -63,6 +67,10 @@
         {
           "url": "https://todxs.org/",
           "seen": "Menu e página sem nenhum link para aplicativo"
+        },
+        {
+          "url": "https://play.google.com/store/search?q=todxs&c=apps&hl=pt_BR",
+          "seen": "A busca por “todxs” não mostra nenhum aplicativo da organização"
         }
       ]
     },
@@ -85,6 +93,12 @@
     "why_it_matters": null
   },
   "notice": "",
-  "for_maintainer": "A TODXS é uma organização, e o aplicativo dela não aparece mais no site. Ela fica no mapa por causa da biblioteca de guias ou sai?",
-  "challenge": null
+  "for_maintainer": "A TODXS é uma organização, e o aplicativo dela sumiu. A página passa a ser do site TODXS na Luta, sobre HIV e direitos, fica como está ou sai do mapa?",
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Achado um projeto concreto da organização, o site TODXS na Luta, e a pergunta ao mantenedor agora o oferece como opção.",
+      "Registrado que baixar os materiais pede nome e e-mail."
+    ]
+  }
 }

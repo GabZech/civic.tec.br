@@ -40,11 +40,11 @@
   "care": {
     "last_sign": "2026-03-16",
     "what": "Aviso de que o fórum passou a ser só para leitura",
-    "ended": false,
+    "ended": true,
     "proof": [
       {
         "url": "https://dadosabertos.social/t/este-forum-esta-em-modo-somente-para-leitura/2096",
-        "seen": "'pretendo manter o site no ar, ainda que congelado', by the person who runs it"
+        "seen": "'novas mensagens, curtidas ou qualquer ação por parte dos usuários do fórum estão suspensas', by the person who runs it"
       }
     ]
   },
@@ -64,7 +64,14 @@
       "why": "The old text spoke of an active community, and nobody can post now."
     }
   },
-  "notice": "O fórum está só para leitura desde março de 2026, sem novas mensagens nem cadastros.",
-  "for_maintainer": "O fórum dadosabertos.social foi congelado pelo responsável e só pode ser lido: ele deve aparecer como ativo, não verificado ou inativo?",
-  "challenge": null
+  "notice": "O responsável suspendeu novas mensagens e logins em março de 2026, por causa da lei que exige verificar a idade dos usuários.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "A forum suspended by its maker counts as ended (rule now in collect.md), so care.ended is true.",
+      "The notice now says who closed it and why.",
+      "Removed the question to the maintainer, which the rule answers."
+    ]
+  }
 }

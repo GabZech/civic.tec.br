@@ -53,12 +53,40 @@
     "reason": "",
     "repeats": null
   },
-  "changes": {},
+  "changes": {
+    "place": {
+      "value": "Todo o Brasil",
+      "why": "O aplicativo recebia relatos de todo o país, e não só da cidade de São Paulo.",
+      "proof": [
+        {
+          "url": "https://idec.org.br/em-acao/em-foco/por-dia-170-pessoas-reclamam-de-falta-dagua-em-sp-aponta-relatorio",
+          "seen": "10.593 notificações, com São Paulo à frente, \"seguido pelo Rio de Janeiro, Minas Gerais e Pernambuco\"; podia ser usado \"em qualquer parte do Brasil\""
+        }
+      ]
+    },
+    "places": {
+      "value": [
+        "br"
+      ],
+      "why": "O aplicativo recebia relatos de todo o país, e não só da cidade de São Paulo.",
+      "proof": [
+        {
+          "url": "https://idec.org.br/em-acao/em-foco/por-dia-170-pessoas-reclamam-de-falta-dagua-em-sp-aponta-relatorio",
+          "seen": "10.593 notificações, com São Paulo à frente, \"seguido pelo Rio de Janeiro, Minas Gerais e Pernambuco\"; podia ser usado \"em qualquer parte do Brasil\""
+        }
+      ]
+    }
+  },
   "texts": {
     "summary": null,
     "why_it_matters": null
   },
   "notice": "O aplicativo não está mais disponível para baixar.",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "changes.place e changes.places: de São Paulo para todo o Brasil, porque o aplicativo recebia relatos de vários estados"
+    ]
+  }
 }

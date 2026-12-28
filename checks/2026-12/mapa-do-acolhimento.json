@@ -27,7 +27,7 @@
       },
       {
         "url": "https://atendimento.mapadoacolhimento.org/",
-        "seen": "“Cadastro temporariamente fechado”: há fila e faltam voluntárias"
+        "seen": "“Neste momento, não estamos aceitando novos pedidos de atendimento”; sem prazo para reabrir; indica o Ligue 180 e o mapa"
       }
     ]
   },
@@ -71,12 +71,22 @@
   },
   "texts": {
     "summary": {
-      "value": "Mostra onde mulheres que sofreram violência encontram ajuda e, quando há vagas, as liga a psicólogas e advogadas voluntárias.",
-      "why": "O pedido de atendimento com voluntárias está fechado por enquanto, e o texto atual o prometia sem ressalva e omitia o mapa."
+      "value": "Mapa de serviços públicos para mulheres que sofreram violência. O atendimento com voluntárias não aceita novos pedidos por enquanto.",
+      "why": "O texto atual promete um atendimento que está fechado a novos pedidos e omite o mapa, que funciona."
     },
-    "why_it_matters": null
+    "why_it_matters": {
+      "value": "Quem sofre violência nem sempre sabe a que serviço recorrer. Reunir endereços e tipos de ajuda em um só lugar encurta esse caminho.",
+      "why": "O texto atual fala só da ligação com voluntárias, que está fechada a novos pedidos."
+    }
   },
-  "notice": "O cadastro para atendimento com voluntárias está fechado por enquanto; o mapa de serviços públicos continua funcionando.",
-  "for_maintainer": "O pedido de atendimento com voluntárias está fechado por enquanto, mas o mapa de serviços públicos funciona. O projeto continua como ativo?",
-  "challenge": null
+  "notice": "O atendimento com voluntárias não aceita novos pedidos por enquanto. O mapa de serviços públicos continua funcionando.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Resumo e aviso dizem que os novos pedidos estão fechados: “quando há vagas” dava a entender que ainda dava para pedir.",
+      "“Por que importa” passa a tratar do mapa, que é o que funciona.",
+      "Retirada a pergunta ao mantenedor: a regra já decide, porque só uma parte foi suspensa."
+    ]
+  }
 }

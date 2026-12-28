@@ -14,7 +14,7 @@
   },
   "works": {
     "answer": "unknown",
-    "tried": "Abri o mapa e a lista de cidades mais de 20 vezes em 28/12/2026. O servidor falhava (erro 521) na maioria, e o mapa e a lista nunca carregaram. O aplicativo não foi testado.",
+    "tried": "Abri o mapa e a lista de cidades mais de 30 vezes em 28/12/2026, em dois momentos. O servidor falhava (erro 521) por inteiro ou em parte dos arquivos, e o mapa e a lista nunca carregaram. O aplicativo não foi testado.",
     "failure": null,
     "proof": [
       {
@@ -22,8 +22,8 @@
         "seen": "Erro \"521: Web server is down\" ou página sem o mapa"
       },
       {
-        "url": "https://apps.apple.com/br/app/selvaapp/id6473133697",
-        "seen": "Avaliação de 9 de dezembro elogia o aplicativo, o que sugere uma falha recente"
+        "url": "https://play.google.com/store/apps/details?id=com.gugarauj07.selvaapp&hl=pt_BR&gl=BR",
+        "seen": "Avaliações de 6 e 10/12/2026 contam o uso diário e a consulta aos sensores, o que sugere uma falha recente"
       }
     ]
   },
@@ -74,5 +74,10 @@
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "works: a resposta continua unknown depois de novas tentativas; prova trocada por avaliações que descrevem o uso do mapa em dezembro"
+    ]
+  }
 }

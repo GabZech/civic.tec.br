@@ -20,6 +20,10 @@
       {
         "url": "https://www.taxeus.com.br/",
         "seen": "\"A plataforma Táxeus foi descontinuada\""
+      },
+      {
+        "url": "https://www.taxeus.com.br/lista/9939",
+        "seen": "An old list now gives \"404 Page not found\""
       }
     ]
   },
@@ -44,38 +48,7 @@
     "reason": "",
     "repeats": null
   },
-  "changes": {
-    "maker": {
-      "value": "Integrantes da ONG Ecoavis",
-      "why": "A autoria estava a conferir. A fonte atribui a ideia a integrantes da ONG.",
-      "proof": [
-        {
-          "url": "https://www2.ufjf.br/biologia/2011/12/16/informativo-473-taxeus-game-e-veta-dilma/",
-          "seen": "\"A ideia surgiu em Belo Horizonte, quando integrantes da ONG Ecoavis se viam com dificuldades em organizar\" species lists"
-        }
-      ]
-    },
-    "maker_type": {
-      "value": "Observadores de aves",
-      "why": "Faltava o tipo.",
-      "proof": [
-        {
-          "url": "https://www2.ufjf.br/biologia/2011/12/16/informativo-473-taxeus-game-e-veta-dilma/",
-          "seen": "\"A ideia surgiu em Belo Horizonte, quando integrantes da ONG Ecoavis se viam com dificuldades em organizar\" species lists"
-        }
-      ]
-    },
-    "maker_group": {
-      "value": "people",
-      "why": "A ideia partiu de integrantes da ONG, e não há prova de que a ONG era a responsável.",
-      "proof": [
-        {
-          "url": "https://www2.ufjf.br/biologia/2011/12/16/informativo-473-taxeus-game-e-veta-dilma/",
-          "seen": "\"A ideia surgiu em Belo Horizonte, quando integrantes da ONG Ecoavis se viam com dificuldades em organizar\" species lists"
-        }
-      ]
-    }
-  },
+  "changes": {},
   "texts": {
     "summary": {
       "value": "Permitia criar, manter e consultar listas de espécies de cada lugar. Encerrada após 14 anos no ar.",
@@ -85,5 +58,11 @@
   },
   "notice": "Os responsáveis encerraram a plataforma após 14 anos no ar.",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Maker: proposal withdrawn. The source only says the idea came up among members of Ecoavis, not who made the platform, and the Ecoavis site does not list it.",
+      "Works: confirmed that the old lists are gone too."
+    ]
+  }
 }

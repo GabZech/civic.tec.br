@@ -14,12 +14,16 @@
   },
   "works": {
     "answer": "yes",
-    "tried": "Chose a senator in the attendance ranking: the chart and the total loaded.",
+    "tried": "Chose a senator in the attendance ranking: the chart and the total loaded. Opened the page of a senator: speeches and votes loaded.",
     "failure": null,
     "proof": [
       {
         "url": "https://radarparlamentar.org/estatistica.html",
         "seen": "Alan Rick: 74.0% (313 de 423 votos)"
+      },
+      {
+        "url": "https://radarparlamentar.org/senador-detalhe.html?id=5672",
+        "seen": "Alan Rick: 162 speeches, the newest of 02/09/2026, and 423 votes"
       }
     ]
   },
@@ -56,5 +60,10 @@
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Added the speeches, which the summary promises and had not been opened."
+    ]
+  }
 }

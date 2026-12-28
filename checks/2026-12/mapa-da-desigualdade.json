@@ -29,13 +29,17 @@
     "proof": [
       {
         "url": "https://institutocidadessustentaveis.shinyapps.io/mapadesigualdadesaopaulo2025/",
-        "seen": "Indicador com 'ANO-BASE: 2024', na edição 2025. A imprensa noticiou uma edição 2026, que não foi encontrada aberta ao público"
+        "seen": "Indicador com 'ANO-BASE: 2024', na edição 2025"
+      },
+      {
+        "url": "https://institutocidadessustentaveis.shinyapps.io/mapadesigualdadesaopaulo2026/",
+        "seen": "A edição 2026 existe, mas pede usuário e senha: 'ACESSO RESTRITO'"
       }
     ]
   },
   "care": {
     "last_sign": "2026-06-23",
-    "what": "Divulgação da edição 2026, segundo a imprensa",
+    "what": "divulgação da edição 2026",
     "ended": false,
     "proof": [
       {
@@ -86,12 +90,18 @@
   },
   "texts": {
     "summary": {
-      "value": "Compara os 96 distritos de São Paulo em indicadores como saúde, em mapas, tabelas e um ranking geral.",
-      "why": "O texto não dizia que tipo de indicador nem o que se vê"
+      "value": "Compara os 96 distritos de São Paulo em temas como saúde, educação e moradia, com mapas, tabelas e um ranking geral.",
+      "why": "O texto não dizia que temas são comparados nem o que se vê"
     },
     "why_it_matters": null
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "freshness: a edição 2026 foi encontrada, mas com acesso restrito; a aberta ao público é a de 2025",
+      "texts.summary: citava só a saúde; o índice do mapa traz também educação e habitação"
+    ]
+  }
 }

@@ -14,12 +14,16 @@
   },
   "works": {
     "answer": "unknown",
-    "tried": "Opened the chat: it loads, starts a guest session and suggests questions. No question was sent, because the checking rules forbid sending messages, so an answer was not seen.",
+    "tried": "Opened the chat on two visits: it loads and suggests questions. On the second check, opening the chat's own address was refused by the site's security service, so no question was sent and no answer was seen. No proof of use by others was found in the last 90 days.",
     "failure": null,
     "proof": [
       {
         "url": "https://www.aosfatos.org/fatima/",
         "seen": "Text box 'Pergunte para a Fátima' and suggestions 'Trump fugiu do jantar do G20?' and 'Lula tem um clone?'"
+      },
+      {
+        "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/ajudante-digital/ad-47-ia-nas-eleicoes-o-que-o-tse-proibe-na-reta-final-da-campanha",
+        "seen": "31/08/2026: recommends Fátima as available 24 hours a day on WhatsApp and Telegram. Older than 90 days"
       }
     ]
   },
@@ -39,7 +43,7 @@
   },
   "care": {
     "last_sign": "2026-12-22",
-    "what": "Sugestão de pergunta baseada em uma checagem publicada nesse dia",
+    "what": "nova sugestão de pergunta no chat",
     "ended": false,
     "proof": [
       {
@@ -66,6 +70,11 @@
     "why_it_matters": null
   },
   "notice": "",
-  "for_maintainer": "A conversa abre, mas não enviamos mensagens. Você pode fazer uma pergunta à Fátima e confirmar que ela responde?",
-  "challenge": null
+  "for_maintainer": "A conversa abre, mas o site bloqueou nosso acesso antes de enviarmos uma pergunta. Você pode perguntar algo à Fátima e confirmar que ela responde?",
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Works: still unknown. The question now allowed could not be sent, because the site refused this machine. Added the newest outside proof found, from August 2026."
+    ]
+  }
 }

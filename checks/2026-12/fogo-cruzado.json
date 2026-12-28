@@ -18,12 +18,16 @@
   },
   "works": {
     "answer": "yes",
-    "tried": "Busca pública de ocorrências, sem cadastro: Rio de Janeiro, 20 a 28/12/2026, com vítimas. O site principal mostrou uma verificação contra robôs, que não foi contornada, então o mapa não foi visto. O aplicativo não foi instalado.",
+    "tried": "Busca pública de ocorrências, sem cadastro: Rio de Janeiro, 20 a 28/12/2026, com vítimas. Na segunda checagem, a busca não pôde ser repetida: parte da página foi recusada. O site principal mostrou uma verificação contra robôs, que não foi contornada, então o mapa não foi visto. O aplicativo não foi instalado; avaliações de 2024 e 2025 na loja relatam falha no cadastro.",
     "failure": null,
     "proof": [
       {
         "url": "https://api.fogocruzado.org.br/search",
         "seen": "17 ocorrências encontradas, com endereço, data e motivo"
+      },
+      {
+        "url": "https://www.bahianoticias.com.br/noticia/324861-acoes-policiais-deixam-467-mortos-e-concentram-92-das-chacinas-em-salvador-e-rms-em-2026",
+        "seen": "Notícia de 18/12/2026 usa os tiroteios registrados pelo Fogo Cruzado em Salvador e região até 17 de dezembro"
       },
       {
         "url": "https://play.google.com/store/apps/details?id=br.org.fogocruzado.app&hl=pt_BR",
@@ -88,5 +92,10 @@
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "works: acrescentada prova independente, de 18/12/2026, e dito que a busca não pôde ser repetida"
+    ]
+  }
 }

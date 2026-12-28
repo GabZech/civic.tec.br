@@ -17,8 +17,8 @@
     ]
   },
   "works": {
-    "answer": "yes",
-    "tried": "The app itself was not opened: this machine has no phone and a report would be real. Both stores offer it, the makers fixed bugs in June 2026, and people wrote in 2025 and 2026 that they sent reports. Some complain that the reports had no result.",
+    "answer": "unknown",
+    "tried": "The app was not opened: this machine has no phone and a report would be real. Both stores offer it. The newest sign of use by others is a review of April 2026, and no dated use was found since 29/09/2026.",
     "failure": null,
     "proof": [
       {
@@ -32,7 +32,7 @@
     ]
   },
   "freshness": {
-    "rhythm": "timeless",
+    "rhythm": "community",
     "until": null,
     "proof": []
   },
@@ -103,5 +103,11 @@
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Works: from \"yes\" to \"unknown\". The newest proof of use is from April 2026, and the rule asks for the last 90 days.",
+      "Freshness: from \"timeless\" to \"community\", because the app also shows the reports people send."
+    ]
+  }
 }

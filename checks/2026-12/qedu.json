@@ -64,5 +64,10 @@
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Searched for dated use by others since 29/09/2026 and found none, so works stays unknown."
+    ]
+  }
 }

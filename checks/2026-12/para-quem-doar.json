@@ -13,6 +13,10 @@
       {
         "url": "https://www.paraquemdoar.com.br/sobre",
         "seen": "\"iniciativa da Globo, em parceria com o Grupo Benfeitoria\""
+      },
+      {
+        "url": "https://www.paraquemdoar.com.br/faq",
+        "seen": "\"As doações para as organizações sociais são operadas pelo Grupo Benfeitoria e auditadas pela BDO\""
       }
     ]
   },
@@ -56,12 +60,17 @@
   "changes": {},
   "texts": {
     "summary": {
-      "value": "Reúne organizações sociais por causa e região, para você escolher uma e doar.",
-      "why": "\"Doações auditadas\" soava vago. O novo texto diz o que a pessoa faz ali."
+      "value": "Reúne organizações sociais por causa e região para você escolher e doar. As doações são auditadas.",
+      "why": "O texto antigo não dizia o que a pessoa faz ali. A auditoria continua, porque o site a confirma."
     },
     "why_it_matters": null
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Summary: put back that donations are audited, because the site says by whom."
+    ]
+  }
 }

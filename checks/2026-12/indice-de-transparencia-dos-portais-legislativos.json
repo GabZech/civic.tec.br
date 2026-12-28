@@ -14,16 +14,16 @@
   },
   "works": {
     "answer": "yes",
-    "tried": "The page failed once (502) and opened later. The spreadsheet, manual and report downloaded; their contents were not opened.",
+    "tried": "The page failed once (502) and opened later. The spreadsheet and the manual downloaded and opened: the manual lists what to check and how to score it.",
     "failure": null,
     "proof": [
       {
         "url": "https://www12.senado.leg.br/transparencia/indice-de-transparencia-dos-portais-legislativos/itpl.zip",
-        "seen": "zip file, 80 KB"
+        "seen": "'Planilha ITPL_MODELO_SITE', in xlsx and ods"
       },
       {
         "url": "https://www12.senado.leg.br/transparencia/indice-de-transparencia-dos-portais-legislativos/manual_itpl",
-        "seen": "PDF, 803 KB"
+        "seen": "'instrumento para que casas legislativas de todo o País possam avaliar... a transparência de seus portais', 'elaborado de forma conjunta pelo Senado Federal e pela Câmara dos Deputados'"
       }
     ]
   },
@@ -38,19 +38,19 @@
     ]
   },
   "care": {
-    "last_sign": "2022-10-27",
-    "what": "Revisão da planilha de aplicação",
+    "last_sign": "2025-05-27",
+    "what": "Nova versão da planilha para baixar",
     "ended": false,
     "proof": [
       {
-        "url": "https://www12.senado.leg.br/transparencia/indice-de-transparencia-dos-portais-legislativos",
-        "seen": "file 'indice de transparencia portal - REVISAO EM 27-10-22.ods'"
+        "url": "https://www12.senado.leg.br/transparencia/indice-de-transparencia-dos-portais-legislativos/itpl.zip",
+        "seen": "both spreadsheets inside the zip are dated 27/05/2025"
       }
     ]
   },
   "belongs": {
     "answer": "doubt",
-    "reason": "É um método para avaliar portais, com manual e planilha. Qualquer pessoa pode aplicar, mas a monitoria é só para servidores, e não há notas de outras casas para consultar.",
+    "reason": "O manual diz que serve para casas legislativas avaliarem os próprios portais, e a monitoria pede cargo e e-mail institucional. A página, porém, diz que qualquer pessoa pode aplicar. Não há notas de várias casas para consultar.",
     "repeats": null
   },
   "changes": {
@@ -75,6 +75,16 @@
           "seen": "'A equipe que deseja aplicar o Índice escolhe uma Casa Legislativa'; buttons for planilha, manual and relatório"
         }
       ]
+    },
+    "maker": {
+      "value": "Senado Federal e Câmara dos Deputados",
+      "why": "The manual names both as authors",
+      "proof": [
+        {
+          "url": "https://www12.senado.leg.br/transparencia/indice-de-transparencia-dos-portais-legislativos/manual_itpl",
+          "seen": "'instrumento para que casas legislativas de todo o País possam avaliar... a transparência de seus portais', 'elaborado de forma conjunta pelo Senado Federal e pela Câmara dos Deputados'"
+        }
+      ]
     }
   },
   "texts": {
@@ -88,6 +98,14 @@
     }
   },
   "notice": "",
-  "for_maintainer": "O índice do Senado é um manual com planilha para avaliar sites de câmaras, com monitoria só para servidores: ele fica no mapa?",
-  "challenge": null
+  "for_maintainer": "O índice do Senado é um manual com planilha feito para câmaras e assembleias avaliarem os próprios sites, embora qualquer pessoa possa usar: ele fica no mapa?",
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "The last sign of work is 27/05/2025, not 2022: the spreadsheets offered today carry that date.",
+      "Opened the manual: it is written for legislative houses to assess themselves, so the doubt about belonging is stronger, and the reason and question say so.",
+      "Added the Câmara dos Deputados as co-author.",
+      "Kept timeless: it is a guide and a blank spreadsheet, which do not depend on the 2022 result."
+    ]
+  }
 }

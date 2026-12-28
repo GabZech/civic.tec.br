@@ -14,7 +14,7 @@
   },
   "works": {
     "answer": "unknown",
-    "tried": "Abriu o site e as duas ferramentas. O MEPA Contratos pede e-mail institucional e senha. A plataforma de monitoramento respondeu erro 502 em três tentativas no mesmo dia.",
+    "tried": "Abriu o site e as duas ferramentas. O MEPA Contratos pede e-mail institucional e senha. A plataforma de monitoramento respondeu erro 502 em três tentativas no mesmo dia. O cadastro é um formulário de adesão para instituições.",
     "failure": null,
     "proof": [
       {
@@ -24,6 +24,10 @@
       {
         "url": "https://monitoramento.mepaenergia.org/painel",
         "seen": "Erro 502: upstream request failed"
+      },
+      {
+        "url": "https://mepaenergia.org/mepa/adesao",
+        "seen": "“Formulário de Adesão”: pede o nome da organização e a pessoa responsável pelos contratos de energia"
       }
     ]
   },
@@ -45,7 +49,7 @@
   },
   "belongs": {
     "answer": "no",
-    "reason": "É feito para gestores de instituições públicas cuidarem dos próprios contratos de energia, e a entrada pede e-mail institucional. Não é uma ferramenta para cidadãos nem aberta a qualquer pessoa.",
+    "reason": "É feito para gestores de instituições cuidarem dos próprios contratos de energia. O cadastro é um pedido de adesão da instituição, então um cidadão não consegue usar.",
     "repeats": null
   },
   "changes": {
@@ -66,5 +70,10 @@
   },
   "notice": "",
   "for_maintainer": "O MEPA é usado por gestores de instituições públicas, com e-mail institucional, e não por cidadãos. Ele deve sair do mapa?",
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Acrescentada a prova do formulário de adesão, que só atende instituições; motivo reescrito com ela."
+    ]
+  }
 }

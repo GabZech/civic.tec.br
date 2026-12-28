@@ -1,0 +1,68 @@
+{
+  "slug": "dataviva",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://dataviva.info/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://dataviva.info/",
+        "seen": "DataViva, Plataforma de Dados Socioeconômicos do Brasil"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Busquei Belo Horizonte em Localidades e abri o relatório, com gráficos, mapa e tabela de atividades. Abri também os rankings. Endereços internos abertos direto respondem com código 404, mas a página carrega normalmente.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://dataviva.info/pesquisa/localidades/3106200",
+        "seen": "Relatório de Belo Horizonte com PIB, empregos e atividades"
+      },
+      {
+        "url": "https://dataviva.info/rankings",
+        "seen": "Ranking de complexidade dos estados, com gráfico"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "yearly",
+    "until": "2025",
+    "proof": [
+      {
+        "url": "https://dataviva.info/pesquisa/localidades/3106200",
+        "seen": "3,29 milhões de vínculos ativos (2025); PIB de 2023"
+      },
+      {
+        "url": "https://dataviva.info/rankings",
+        "seen": "Série de 2006 a 2025"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-24",
+    "what": "Publicação de uma nova versão dos arquivos do site",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://dataviva.info/",
+        "seen": "O servidor informa que a página inicial foi alterada em 24/12/2026 (cabeçalho last-modified)"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

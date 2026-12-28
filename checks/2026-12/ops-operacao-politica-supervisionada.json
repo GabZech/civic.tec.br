@@ -1,0 +1,106 @@
+{
+  "slug": "ops-operacao-politica-supervisionada",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://ops.org.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://ops.org.br/#/sobre",
+        "seen": "\"Conheça a Operação Política Supervisionada\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri as listas de gastos de deputados federais, senadores e deputados estaduais, a ficha de um deputado e a busca por recibo.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://ops.org.br/#/deputado-federal/ceap",
+        "seen": "664 parlamentares com valores, e 735.649 recibos ao agrupar por recibo"
+      },
+      {
+        "url": "https://ops.org.br/#/deputado-federal/73486",
+        "seen": "Ficha com custos por ano, fornecedores e maiores notas"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-06-26",
+    "proof": [
+      {
+        "url": "https://ops.org.br/#/deputado-federal/ceap",
+        "seen": "Ao agrupar por recibo, o mais novo é de 26/06/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-16",
+    "what": "Publicação no site do Instituto OPS",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://institutoops.org.br/feed/",
+        "seen": "Texto publicado em 16/12/2026"
+      },
+      {
+        "url": "https://github.com/ops-org/operacao-politica-supervisionada/commits",
+        "seen": "Última mudança no código em 10/06/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Instituto OPS",
+      "why": "O instituto diz que a OPS é um de seus projetos",
+      "proof": [
+        {
+          "url": "https://institutoops.org.br/quem-somos/",
+          "seen": "\"Tem sob seu guarda-chuvas dois projetos\", um deles a Operação Política Supervisionada"
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Organização sem fins lucrativos",
+      "why": "O trabalho é feito por um instituto mantido por doações",
+      "proof": [
+        {
+          "url": "https://ops.org.br/#/sobre",
+          "seen": "Suporte financeiro \"feito por doações voluntárias\""
+        },
+        {
+          "url": "https://institutoops.org.br/quem-somos/",
+          "seen": "Instituto criado em 2018 para ajudar a sociedade civil a fiscalizar gastos públicos"
+        }
+      ]
+    },
+    "maker_group": {
+      "value": "organization",
+      "why": "O trabalho é feito por um instituto mantido por doações",
+      "proof": [
+        {
+          "url": "https://institutoops.org.br/quem-somos/",
+          "seen": "Instituto criado em 2018 para ajudar a sociedade civil a fiscalizar gastos públicos"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Permite pesquisar os gastos da cota parlamentar de deputados e senadores por político, partido, fornecedor ou recibo.",
+      "why": "\"Indexa os dados\" é vago e técnico: não diz o que a pessoa pode fazer."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

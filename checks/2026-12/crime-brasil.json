@@ -14,7 +14,7 @@
   },
   "works": {
     "answer": "yes",
-    "tried": "Busca por Porto Alegre e Pinheiros, e abertura das páginas de Feira de Santana (BA) e do bairro de Pinheiros (SP). Não foi encontrado um mapa interativo nas páginas abertas.",
+    "tried": "Busca por Porto Alegre, que abriu a página da cidade, e abertura das páginas de Pinheiros (SP) e dos rankings. Não foi encontrado um mapa interativo nas páginas abertas, e /mapa não existe.",
     "failure": null,
     "proof": [
       {
@@ -29,8 +29,12 @@
   },
   "freshness": {
     "rhythm": "regular",
-    "until": "2026-10",
+    "until": "2026-11",
     "proof": [
+      {
+        "url": "https://crimebrasil.com.br/cidade/rs/porto-alegre",
+        "seen": "'Fonte: SSP/RS · Dez 2025 — Nov 2026'"
+      },
       {
         "url": "https://crimebrasil.com.br/bairro/sp/sao-paulo/pinheiros",
         "seen": "'Dados atualizados em Out/2026'"
@@ -42,13 +46,13 @@
     ]
   },
   "care": {
-    "last_sign": "2026-12-22",
-    "what": "Análise publicada na página de rankings",
+    "last_sign": "2026-12-24",
+    "what": "Análise publicada na página de Porto Alegre",
     "ended": false,
     "proof": [
       {
-        "url": "https://crimebrasil.com.br/rankings",
-        "seen": "'Análise do Crime Brasil, 22/12/2026'"
+        "url": "https://crimebrasil.com.br/cidade/rs/porto-alegre",
+        "seen": "'Análise do Crime Brasil, 24/12/2026'"
       }
     ]
   },
@@ -99,5 +103,11 @@
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "freshness: há dados até novembro de 2026, não só outubro",
+      "care: sinal mais novo, de 24/12/2026"
+    ]
+  }
 }

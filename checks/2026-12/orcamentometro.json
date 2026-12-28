@@ -14,7 +14,7 @@
   },
   "works": {
     "answer": "unknown",
-    "tried": "Opened the tool's own address three times: Cloudflare asked to confirm a human each time, so the tool itself was not seen. Independent signs that it worked: an article of 09/09/2026 quotes its figures up to 25/08/2026.",
+    "tried": "Opened the tool's own address three times: Cloudflare asked to confirm a human each time, so the tool itself was not seen. The newest dated use by others is an article of 09/09/2026 with figures up to 25/08/2026, older than 90 days. A search engine's copy of the tool shows higher 2026 figures than that article, but has no date.",
     "failure": null,
     "proof": [
       {
@@ -83,12 +83,15 @@
       "value": "Mostra quanto do orçamento de São Paulo foi gasto em cada subprefeitura e secretaria. Dá para buscar por CEP e ver no mapa.",
       "why": "The old text described code; the project is a site that residents search by CEP."
     },
-    "why_it_matters": {
-      "value": "Entre o valor prometido e o gasto pode haver distância. Ver isso na sua subprefeitura ajuda a cobrar a prefeitura.",
-      "why": "The old text spoke of areas; the tool's point is the visitor's own region."
-    }
+    "why_it_matters": null
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Kept the current why_it_matters: it is right and clear, and the new one was not better.",
+      "Searched for dated use since 29/09/2026 and found none, so works stays unknown."
+    ]
+  }
 }

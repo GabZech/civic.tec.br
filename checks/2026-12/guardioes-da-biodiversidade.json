@@ -8,11 +8,15 @@
     "proof": [
       {
         "url": "https://revistapesquisa.fapesp.br/o-publico-a-servico-da-ciencia/",
-        "seen": "A news story on citizen science that mentions the project among others"
+        "seen": "A story on citizen science that presents Guardiões da Chapada, a project of the same INCT IN-TREE, not this site"
       },
       {
         "url": "https://guardioes.cria.org.br/",
         "seen": "\"o sistema foi transferido com o nome de Guardiões dos Polinizadores, está hoje sob a responsabilidade da Universidade Federal de Sergipe (UFS)\""
+      },
+      {
+        "url": "https://guardioesdospolinizadores.com.br/search",
+        "seen": "Guardiões da Chapada is among the projects in the search form"
       }
     ]
   },
@@ -43,7 +47,7 @@
   },
   "care": {
     "last_sign": "2025-05",
-    "what": "Aviso de que o sistema passou para a Universidade Federal de Sergipe, com novo nome e endereço",
+    "what": "mudança para a Universidade Federal de Sergipe",
     "ended": false,
     "proof": [
       {
@@ -129,12 +133,18 @@
   },
   "texts": {
     "summary": {
-      "value": "Site para enviar fotos de animais em flores e outras plantas, que especialistas identificam, e consultar os registros.",
+      "value": "Site para enviar fotos de abelhas e outros animais em plantas e consultar os registros, conferidos por especialistas.",
       "why": "O texto antigo não dizia que dá para consultar os registros nem que especialistas identificam as espécies."
     },
     "why_it_matters": null
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Identity: confirmed as the same project, renamed and moved, by the notice of its former host. The FAPESP story is about Guardiões da Chapada.",
+      "Summary: reworded, because it was not clear what the specialists identify."
+    ]
+  }
 }

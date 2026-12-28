@@ -14,7 +14,7 @@
   },
   "works": {
     "answer": "yes",
-    "tried": "Searched for 'creche' since 01/10/2026: results from several cities, with text and download.",
+    "tried": "Searched for 'creche' since 01/10/2026: results from several cities, with text and download. Later the same day the search failed in six tries over about an hour (503 or no answer), which looks like a temporary fault of its server.",
     "failure": null,
     "proof": [
       {
@@ -56,5 +56,10 @@
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Recorded that the search stopped answering later the same day. It had worked hours before with gazettes of 24/12/2026, so works stays yes."
+    ]
+  }
 }

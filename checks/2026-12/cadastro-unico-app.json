@@ -19,7 +19,7 @@
     "proof": [
       {
         "url": "https://play.google.com/store/apps/details?id=br.gov.dataprev.meucadunico",
-        "seen": "Available, with user reviews of 19/12/2026 about the new version"
+        "seen": "Available, with user reviews from 19 to 22/12/2026 about the new version"
       },
       {
         "url": "https://apps.apple.com/br/app/cadastro-%C3%BAnico/id1605659516",
@@ -38,13 +38,13 @@
     ]
   },
   "care": {
-    "last_sign": "2026-12-16",
+    "last_sign": "2026-12-15",
     "what": "Versão 2.0.0 do aplicativo",
     "ended": false,
     "proof": [
       {
         "url": "https://apps.apple.com/br/app/cadastro-%C3%BAnico/id1605659516",
-        "seen": "Version 2.0.0, released 16/12/2026"
+        "seen": "Version 2.0.0, dated '15 de dez.'"
       }
     ]
   },
@@ -60,5 +60,10 @@
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Care: the App Store dates version 2.0.0 to 15 December, not 16."
+    ]
+  }
 }

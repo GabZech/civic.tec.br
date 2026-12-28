@@ -1,0 +1,94 @@
+{
+  "slug": "operacao-serenata-de-amor",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://serenata.ai/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://serenata.ai/",
+        "seen": "Página da Operação Serenata de Amor, que apresenta a Rosie e o Jarbas"
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "O site do projeto abre, mas o Jarbas, onde se consultam os gastos e as suspeitas, não respondeu em cinco tentativas no mesmo dia. A lista de artigos também não carrega, e o perfil da Rosie no X bloqueou a visita.",
+    "failure": "temporary",
+    "proof": [
+      {
+        "url": "https://jarbas.serenata.ai/",
+        "seen": "Erro 522: o servidor não respondeu"
+      },
+      {
+        "url": "https://serenata.ai/stories/",
+        "seen": "A lista de artigos fica em \"Carregando...\""
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2024-01-31",
+    "what": "Atualização do texto de apresentação no repositório",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://github.com/okfn-brasil/serenata-de-amor/commits",
+        "seen": "\"Update README.md\", em 31/01/2024"
+      },
+      {
+        "url": "https://apoia.se/serenata/contents/view/Por-onde-anda-a-Operacao-Serenata-de-Amor-w9FjFX-az",
+        "seen": "Texto de 23/01/2024: \"a Serenata não acabou\", mas segue \"sem atualizações constantes\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Open Knowledge Brasil e voluntários",
+      "why": "O site diz que o projeto integra um programa da organização",
+      "proof": [
+        {
+          "url": "https://serenata.ai/about/",
+          "seen": "\"O projeto integra o Programa Ciência de Dados para Inovação Cívica da Open Knowledge Brasil\""
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Organização sem fins lucrativos",
+      "why": "O projeto integra um programa da Open Knowledge Brasil",
+      "proof": [
+        {
+          "url": "https://serenata.ai/about/",
+          "seen": "\"O projeto integra o Programa Ciência de Dados para Inovação Cívica da Open Knowledge Brasil\""
+        }
+      ]
+    },
+    "maker_group": {
+      "value": "organization",
+      "why": "O projeto integra um programa da Open Knowledge Brasil",
+      "proof": [
+        {
+          "url": "https://serenata.ai/about/",
+          "seen": "\"O projeto integra o Programa Ciência de Dados para Inovação Cívica da Open Knowledge Brasil\""
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

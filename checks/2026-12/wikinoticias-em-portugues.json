@@ -43,8 +43,8 @@
         "seen": "\"This wiki has been closed\" e \"a partir de amanhã, 4 de maio, seu conteúdo não poderá mais ser editado, apenas consultado\""
       },
       {
-        "url": "https://meta.wikimedia.org/wiki/Special:PermaLink/30328679",
-        "seen": "\"Board of Trustees Approves Closure of Wikinews\", 30/03/2026"
+        "url": "https://pt.wikinews.org/wiki/Wikinot%C3%ADcias_continua_funcional_ap%C3%B3s_an%C3%BAncio_de_seu_fim",
+        "seen": "Notícia de 4/05/2026: \"o anúncio do fim do projeto foi feito em 30 de março passado\", pela Fundação Wikimedia"
       }
     ]
   },
@@ -56,7 +56,7 @@
   "changes": {},
   "texts": {
     "summary": {
-      "value": "Site em que voluntários escreviam e revisavam notícias livres. Hoje dá só para consultar o acervo.",
+      "value": "Site em que voluntários escreviam e revisavam notícias livres. Hoje só dá para consultar o acervo.",
       "why": "O projeto foi encerrado e não aceita mais edições."
     },
     "why_it_matters": {
@@ -66,5 +66,11 @@
   },
   "notice": "A Fundação Wikimedia encerrou o projeto em maio de 2026, e o acervo ficou só para consulta.",
   "for_maintainer": "O Wikinotícias trazia notícias do mundo todo em português, sem foco no Brasil. Ele deve continuar no mapa?",
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "care: a página do Meta-Wiki não abriu para conferência (erro 429); prova trocada por uma notícia do próprio site",
+      "texts.summary: ordem das palavras corrigida"
+    ]
+  }
 }

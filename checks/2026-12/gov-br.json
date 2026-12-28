@@ -56,12 +56,17 @@
   "changes": {},
   "texts": {
     "summary": {
-      "value": "Reúne serviços públicos federais e estaduais, como pedir documentos, com busca por tema, órgão ou público.",
+      "value": "Reúne serviços públicos federais e estaduais, como tirar documentos, com busca por tema e por perfil.",
       "why": "O texto atual não diz o que se faz ali e fala só de serviços federais; a busca também mostra serviços estaduais."
     },
     "why_it_matters": null
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Resumo: “perfil” no lugar de “público”, que confundia, e “tirar documentos”, mais comum que “pedir”."
+    ]
+  }
 }

@@ -18,7 +18,7 @@
   },
   "works": {
     "answer": "yes",
-    "tried": "Opened the site and both store pages. The site loaded in some tries and failed with error 502 in others, and its map of records did not open from this machine. The app was not installed and no record was sent.",
+    "tried": "Opened the site and both store pages. The site loaded in some tries and failed with error 502 in others, and its map of records did not open from this machine. The app was not installed and no record was sent. Proof of use is the training of December 2026, where people recorded animals by phone.",
     "failure": null,
     "proof": [
       {
@@ -32,6 +32,10 @@
       {
         "url": "https://play.google.com/store/apps/details?id=siss.ui&hl=pt_BR",
         "seen": "App available"
+      },
+      {
+        "url": "https://apps.apple.com/br/app/siss-geo/id1291912325",
+        "seen": "A review of 1 December says sign-up came up blank on iPhone; version 5.1.0, later in the month, brought sign-up into the app"
       }
     ]
   },
@@ -92,12 +96,18 @@
   },
   "texts": {
     "summary": {
-      "value": "Aplicativo para registrar animais silvestres com foto e localização, usados na vigilância de doenças.",
+      "value": "Aplicativo para registrar animais silvestres com foto e localização. Os registros ajudam na vigilância de doenças.",
       "why": "\"Observações georreferenciadas\" é difícil de entender."
     },
     "why_it_matters": null
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Works: still \"yes\", because the training of 7 and 8 December 2026 is dated use of the main function. Added the sign-up failure on iPhone reported on 1 December.",
+      "Summary: \"usados\" seemed to refer to the animals. Reworded."
+    ]
+  }
 }

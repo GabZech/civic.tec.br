@@ -28,6 +28,7 @@ export function problems(record: CheckRecord): string[] {
     need(record.care.last_sign === null || DATE.test(record.care.last_sign), 'care.last_sign: YYYY, YYYY-MM, YYYY-MM-DD or null');
     need(record.care.last_sign === null || record.care.last_sign <= record.checked, 'care.last_sign: in the future');
     need(record.care.last_sign === null || record.care.what, 'care.what: say what the sign was');
+    need(record.care.what.length <= 75 || record.care.last_sign === null, `care.what: ${record.care.what.length} characters (limit 75), because visitors read it`);
     oneOf(record.belongs.answer, ['yes', 'no', 'doubt'], 'belongs.answer');
     need(record.belongs.answer === 'yes' || record.belongs.reason, 'belongs.reason: missing');
     const proofs = {
