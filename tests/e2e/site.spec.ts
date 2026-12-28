@@ -45,7 +45,7 @@ test.describe('open to the public', () => {
     await expect(page).toHaveTitle('Escolher em quem votar: civic.tec.br');
     await expect(page.getByRole('heading', { level: 1 })).toContainText('Encontre projetos');
     await expect(page.locator('.subcategory:visible strong')).toHaveText([
-      'Que candidato pensa como eu', 'Quem são os candidatos', 'Quem financia cada candidato',
+      'Quem são os candidatos', 'Que candidato pensa como eu', 'Quem financia cada candidato',
       'O que já fez quem tenta se reeleger', 'Como funciona a eleição',
     ]);
     await expect(page.locator('#total')).toHaveText('13');

@@ -44,8 +44,8 @@ export const categories: Category[] = [
   {
     id: 'voting', name: 'Escolher em quem votar', verb: 'votar', question: KNOW,
     subcategories: [
-      { id: 'affinity', name: 'Que candidato pensa como eu', hint: 'Questionários de afinidade' },
       { id: 'candidates', name: 'Quem são os candidatos', hint: 'Histórico, bens e propostas' },
+      { id: 'affinity', name: 'Que candidato pensa como eu', hint: 'Questionários de afinidade' },
       { id: 'funding', name: 'Quem financia cada candidato', hint: 'Doações e gastos de campanha' },
       { id: 'track-record', name: 'O que já fez quem tenta se reeleger', hint: 'Votos, gastos e atuação' },
       { id: 'how-elections-work', name: 'Como funciona a eleição', hint: 'Cargos e regras' },
