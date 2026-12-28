@@ -1,0 +1,19 @@
+# Checagem dos projetos
+
+Tipos de mudança: comportamento, dados, sistema externo.
+
+## Combinado
+
+- Agentes abrem os 133 projetos em um navegador, usam a função principal e registram provas. Um segundo agente tenta derrubar cada conclusão. Regras no código decidem a situação.
+- Situação nova, "Desatualizado": funciona, mas os dados pararam. Muda a regra da proposta.
+- Na mesma passada, revisar o resumo e o "Por que importa?". Quem mantém o mapa gosta dos textos atuais: só muda o que estiver errado, vago ou fora das regras.
+- Quem mantém o mapa só vê discordâncias, retiradas e uma amostra.
+- Não se burla captcha.
+- Fica igual: categorias, assuntos e visual, fora a etiqueta nova. Volta atrás: uma migração nova com os valores anteriores.
+
+## Partes
+
+1. Ferramenta, regras e instruções: em andamento
+2. Checagem dos 133 e contestação: não começou
+3. "Desatualizado" no site e migração com o resultado: não começou
+4. Documentos: não começou
