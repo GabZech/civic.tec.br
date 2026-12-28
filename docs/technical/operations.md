@@ -1,6 +1,6 @@
 # Operação
 
-Como o site é publicado, protegido, copiado e recuperado. O site está no ar desde 27/12/2026, fechado ao público. **⚠️ Ainda faltam** os [segredos do backup](#primeira-configuração), a proteção da `main` e o [aviso de queda](#avisos-de-queda).
+Como o site é publicado, protegido, copiado e recuperado. O site está no ar desde 27/12/2026, fechado ao público.
 
 ## Endereços
 
@@ -19,6 +19,7 @@ Só precisa ser feita uma vez.
 4. **Configurações do site:** na Vercel, em Settings → Environment Variables, cadastre as da primeira tabela.
 5. **Segredos do backup:** no GitHub, em Settings → Secrets and variables → Actions, cadastre os da segunda.
 6. **Proteção da `main`:** no GitHub, em Settings → Rules, exija pull request e a verificação `test`. **Sem isso, a Vercel publica até uma versão que falhou nos testes.**
+7. **Aviso de queda:** crie o monitor descrito em [Avisos de queda](#avisos-de-queda).
 
 | Configuração na Vercel | Onde vale | O que é |
 | --- | --- | --- |
@@ -50,7 +51,7 @@ No lançamento, `SITE_OPEN` passa a `true` em Production, e o teste precisa muda
 
 ## Avisos de queda
 
-Um serviço externo deve visitar `/entrar` a cada poucos minutos e avisar por e-mail. **⚠️ Falta escolher e configurar esse serviço.** Não use `/saude` para isso: esse endereço acorda o banco, e visitas constantes esgotariam o plano grátis do Neon. O backup diário já avisa se o banco parar.
+O [UptimeRobot](https://uptimerobot.com), no plano grátis, visita `https://civic-tec-br.vercel.app/entrar` a cada 5 minutos e avisa se o site não responder. Não use `/saude` para isso: esse endereço acorda o banco, e visitas constantes esgotariam o plano grátis do Neon. O backup diário já avisa se o banco parar.
 
 ## Backup
 
