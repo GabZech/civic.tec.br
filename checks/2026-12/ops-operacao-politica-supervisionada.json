@@ -29,26 +29,22 @@
   },
   "freshness": {
     "rhythm": "regular",
-    "until": "2026-06-26",
+    "until": "2026-11-13",
     "proof": [
       {
-        "url": "https://ops.org.br/#/deputado-federal/ceap",
-        "seen": "Ao agrupar por recibo, o mais novo é de 26/06/2026"
+        "url": "https://ops.org.br/#/sobre",
+        "seen": "Tabela de fontes: última despesa do Pará em 13/11/2026, do Senado em 24/07/2026 e da Câmara em 26/06/2026"
       }
     ]
   },
   "care": {
-    "last_sign": "2026-12-16",
-    "what": "Publicação no site do Instituto OPS",
+    "last_sign": "2026-11-18",
+    "what": "nova importação dos gastos de parlamentares",
     "ended": false,
     "proof": [
       {
-        "url": "https://institutoops.org.br/feed/",
-        "seen": "Texto publicado em 16/12/2026"
-      },
-      {
-        "url": "https://github.com/ops-org/operacao-politica-supervisionada/commits",
-        "seen": "Última mudança no código em 10/06/2026"
+        "url": "https://ops.org.br/#/sobre",
+        "seen": "Tabela de fontes: última importação em 17/11/2026 para quase todas e em 18/11/2026 para o Maranhão"
       }
     ]
   },
@@ -95,12 +91,20 @@
   },
   "texts": {
     "summary": {
-      "value": "Permite pesquisar os gastos da cota parlamentar de deputados e senadores por político, partido, fornecedor ou recibo.",
-      "why": "\"Indexa os dados\" é vago e técnico: não diz o que a pessoa pode fazer."
+      "value": "Permite pesquisar os gastos da cota de deputados federais, estaduais e senadores, por político, partido ou fornecedor.",
+      "why": "\"Indexa os dados\" é vago e técnico, e o texto não diz que há também deputados estaduais."
     },
     "why_it_matters": null
   },
-  "notice": "",
+  "notice": "Os gastos da Câmara vão até junho de 2026 e os do Senado, até julho.",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "freshness: há gastos de assembleias até 13/11/2026",
+      "care: importação de dados do próprio projeto no lugar de um texto do instituto",
+      "texts.summary: inclui os deputados estaduais",
+      "notice: avisa até quando vão os gastos da Câmara e do Senado"
+    ]
+  }
 }

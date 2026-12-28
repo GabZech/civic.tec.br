@@ -38,12 +38,24 @@
       {
         "url": "https://meumunicipio.org.br/perfil-municipio/3550308-Sao-Paulo-SP",
         "seen": "O ano mais novo é 2021: \"IBGE Cidades/Siconfi/STN 2021, atualizado em 07/11/2022\""
+      },
+      {
+        "url": "https://meumunicipio.org.br/perfil-municipio/2927408-Salvador-BA",
+        "seen": "O ano mais novo também é 2021"
+      },
+      {
+        "url": "https://meumunicipio.org.br/perfil-municipio/4314902-Porto-Alegre-RS",
+        "seen": "O ano mais novo também é 2021"
+      },
+      {
+        "url": "https://meumunicipio.org.br/perfil-municipio/3170206-Uberlandia-MG",
+        "seen": "O ano mais novo também é 2021"
       }
     ]
   },
   "care": {
     "last_sign": "2023-01",
-    "what": "Transferência do portal para a Bright Cities",
+    "what": "mudança de responsável pelo portal",
     "ended": false,
     "proof": [
       {
@@ -98,5 +110,8 @@
   },
   "notice": "Os dados param em 2021.",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
 }

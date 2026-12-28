@@ -14,7 +14,7 @@
   },
   "works": {
     "answer": "yes",
-    "tried": "Fiz uma pergunta na busca de leis com inteligência artificial, que respondeu com referências, e abri a lista de fontes e os planos. Não testei os alertas, a função principal, porque exigem cadastro.",
+    "tried": "Fiz uma pergunta na busca de leis com inteligência artificial, que respondeu com referências, e abri a lista de fontes e os planos. Não testei os alertas, porque exigem cadastro, mas o contador público mostra que o monitoramento está funcionando.",
     "failure": null,
     "proof": [
       {
@@ -24,27 +24,31 @@
       {
         "url": "https://legisla.tech/orgaos-monitorados/",
         "seen": "50 fontes monitoradas, com a frequência de cada uma e avisos sobre as que estão indisponíveis"
+      },
+      {
+        "url": "https://legisla.tech/",
+        "seen": "O contador de documentos encontrados passou de 34.798.856 para 34.798.858 em nove minutos, em 28/12/2026"
       }
     ]
   },
   "freshness": {
     "rhythm": "regular",
-    "until": "2026-12-08",
+    "until": "2026-12-28",
     "proof": [
       {
-        "url": "https://legisla.tech/orgaos-monitorados/",
-        "seen": "Lista de fontes alterada em 08/12/2026, segundo os metadados da página. A data dos documentos encontrados só aparece para quem tem conta"
+        "url": "https://legisla.tech/",
+        "seen": "O contador de documentos encontrados passou de 34.798.856 para 34.798.858 em nove minutos, em 28/12/2026"
       }
     ]
   },
   "care": {
-    "last_sign": "2026-12-28",
-    "what": "Alteração na página inicial",
+    "last_sign": "2026-12-08",
+    "what": "atualização da lista de fontes monitoradas",
     "ended": false,
     "proof": [
       {
         "url": "https://legisla.tech/sitemap-pages.xml",
-        "seen": "Página inicial alterada em 28/12/2026 e lista de fontes em 08/12/2026"
+        "seen": "Lista de fontes alterada em 08/12/2026"
       }
     ]
   },
@@ -74,5 +78,10 @@
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "works e freshness: o contador público de documentos subiu durante a verificação, o que mostra o monitoramento funcionando; antes a prova era só a data de edição de uma lista"
+    ]
+  }
 }

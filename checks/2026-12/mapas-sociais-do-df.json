@@ -29,21 +29,25 @@
   },
   "freshness": {
     "rhythm": "regular",
-    "until": "2026-11-23",
+    "until": "2026-12-10",
     "proof": [
-      {
-        "url": "https://www.mpdft.mp.br/acompanhamento-sus-df/",
-        "seen": "Dados até 23/11/2026; aviso de atualização temporariamente suspensa"
-      },
       {
         "url": "https://paineis-ext.mpdft.mp.br/extensions/mapaacolhimento/mapaacolhimento.html",
         "seen": "Atualizado em 10/12/2026"
+      },
+      {
+        "url": "https://paineis-ext.mpdft.mp.br/extensions/Mapa_Creches/Mapa_Creches.html",
+        "seen": "Atualizado em 03/12/2026"
+      },
+      {
+        "url": "https://www.mpdft.mp.br/acompanhamento-sus-df/",
+        "seen": "Fila do SUS só até 23/11/2026, com aviso de atualização suspensa"
       }
     ]
   },
   "care": {
     "last_sign": "2026-12-10",
-    "what": "Atualização do painel de acolhimento",
+    "what": "atualização do painel de acolhimento",
     "ended": false,
     "proof": [
       {
@@ -76,11 +80,17 @@
   "texts": {
     "summary": {
       "value": "Mostra em mapas e painéis dados de creches, fila do SUS, UPAs, acolhimento e assistência social no Distrito Federal.",
-      "why": "O texto atual cita transporte, mas a página do projeto não lista um painel sobre isso."
+      "why": "O texto atual cita transporte. Notícias de dezembro de 2026 falam de um Mapa da Mobilidade, mas a página do projeto ainda não leva a ele."
     },
     "why_it_matters": null
   },
-  "notice": "",
+  "notice": "A atualização da fila do SUS está suspensa: os dados vão até 23/11/2026.",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "freshness: há painéis de dezembro de 2026, mais novos que o da fila do SUS",
+      "notice: avisa que a atualização da fila do SUS está suspensa"
+    ]
+  }
 }

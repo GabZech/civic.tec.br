@@ -43,7 +43,7 @@
   },
   "care": {
     "last_sign": "2022-10-13",
-    "what": "Publicação do boletim nº 70",
+    "what": "publicação do último boletim",
     "ended": false,
     "proof": [
       {
@@ -70,5 +70,8 @@
   },
   "notice": "Os boletins param em outubro de 2022, e o banco de propostas aparece vazio.",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
 }

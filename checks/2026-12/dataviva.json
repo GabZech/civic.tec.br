@@ -38,17 +38,25 @@
       {
         "url": "https://dataviva.info/rankings",
         "seen": "Série de 2006 a 2025"
+      },
+      {
+        "url": "https://dataviva.info/pesquisa/localidades/2927408",
+        "seen": "Salvador: 1,8 milhão de vínculos ativos (2025)"
       }
     ]
   },
   "care": {
-    "last_sign": "2026-12-24",
-    "what": "Publicação de uma nova versão dos arquivos do site",
+    "last_sign": "2026-12-28",
+    "what": "atualização do site",
     "ended": false,
     "proof": [
       {
         "url": "https://dataviva.info/",
-        "seen": "O servidor informa que a página inicial foi alterada em 24/12/2026 (cabeçalho last-modified)"
+        "seen": "O servidor informa que a página inicial foi publicada de novo em 28/12/2026; na visita anterior, a data era 24/12/2026"
+      },
+      {
+        "url": "https://dataviva.info/rankings",
+        "seen": "Já inclui os dados de emprego de 2025"
       }
     ]
   },
@@ -64,5 +72,11 @@
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "care: o site foi publicado de novo em 28/12/2026, o que confirma que há trabalho nele",
+      "freshness: dados de 2025 confirmados também em Salvador"
+    ]
+  }
 }

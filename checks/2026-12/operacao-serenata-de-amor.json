@@ -14,7 +14,7 @@
   },
   "works": {
     "answer": "no",
-    "tried": "O site do projeto abre, mas o Jarbas, onde se consultam os gastos e as suspeitas, não respondeu em cinco tentativas no mesmo dia. A lista de artigos também não carrega, e o perfil da Rosie no X bloqueou a visita.",
+    "tried": "O site do projeto abre, mas o Jarbas, onde se consultam os gastos e as suspeitas, não respondeu em nenhuma das tentativas feitas ao longo do dia por duas verificações. A lista de artigos também não carrega, e o perfil da Rosie no X bloqueou a visita.",
     "failure": "temporary",
     "proof": [
       {
@@ -34,7 +34,7 @@
   },
   "care": {
     "last_sign": "2024-01-31",
-    "what": "Atualização do texto de apresentação no repositório",
+    "what": "atualização da apresentação do projeto",
     "ended": false,
     "proof": [
       {
@@ -88,7 +88,12 @@
     "summary": null,
     "why_it_matters": null
   },
-  "notice": "",
+  "notice": "O Jarbas, onde se consultam os gastos, não respondeu em 28/12/2026.",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "notice: avisa que a consulta aos gastos não respondeu"
+    ]
+  }
 }

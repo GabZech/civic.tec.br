@@ -39,12 +39,16 @@
   },
   "care": {
     "last_sign": "2026-12-25",
-    "what": "Publicação da versão 0.8.2",
+    "what": "nova versão do programa",
     "ended": false,
     "proof": [
       {
         "url": "https://github.com/imneli/holofote/commits",
         "seen": "Versão 0.8.2 em 25/12/2026"
+      },
+      {
+        "url": "https://pypi.org/project/holofote/",
+        "seen": "Versão 0.8.2 publicada em 25/12/2026"
       }
     ]
   },
@@ -79,10 +83,18 @@
     }
   },
   "texts": {
-    "summary": null,
+    "summary": {
+      "value": "Mostra quantos contratos de cinco prefeituras merecem conferência, e por quê. Com o programa, dá para vigiar outras cidades.",
+      "why": "O texto atual sugere uma lista de contratos do país todo, mas o site mostra só os números de cinco cidades, sem os nomes das empresas."
+    },
     "why_it_matters": null
   },
   "notice": "",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "texts.summary: o site mostra só números de cinco cidades, e não os contratos; o resto depende de instalar o programa"
+    ]
+  }
 }

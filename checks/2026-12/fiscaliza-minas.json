@@ -39,7 +39,7 @@
   },
   "care": {
     "last_sign": "2026-09-25",
-    "what": "Última conferência automática das emendas registrada no site",
+    "what": "conferência das emendas com os dados oficiais",
     "ended": false,
     "proof": [
       {
@@ -76,7 +76,12 @@
     "summary": null,
     "why_it_matters": null
   },
-  "notice": "",
+  "notice": "A última conferência das emendas é de 25/09/2026, embora o site diga que ela é diária.",
   "for_maintainer": null,
-  "challenge": null
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "notice: avisa que a conferência das emendas, anunciada como diária, tem data de setembro"
+    ]
+  }
 }
