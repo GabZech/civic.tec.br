@@ -12,7 +12,7 @@ Primeira parte do épico 1: subcategorias em todas as categorias e os 133 primei
 - Os seis exemplos são substituídos, e a lista de exemplos sai da página inicial.
 - Categorias, resultados e projetos abrem na própria página inicial, como no protótipo. Cada categoria, assunto e projeto tem endereço próprio, que também funciona aberto direto.
 - Filtros do protótipo: lugar, formato, quem fez e "Só projetos ativos". "Remover filtros" limpa também o assunto.
-- A pergunta e o assunto escolhido usam a cor da categoria. A contagem é só o número, à direita.
+- A pergunta e o assunto escolhido usam a cor da categoria. O texto da caixa escolhida é sempre branco. A contagem é só o número, à direita.
 - Fora desta mudança: busca, formulário, fila de aprovação e agentes.
 
 ## Partes
@@ -25,6 +25,8 @@ Primeira parte do épico 1: subcategorias em todas as categorias e os 133 primei
 ## Próximo passo
 
 Quem mantém o mapa confere, na cópia de teste, os projetos de cada subcategoria.
+
+Para decidir: reduzir "Participar de decisões" de seis para quatro assuntos, juntando leis e consultas e tirando "Falar com quem governa".
 
 Para decidir: os projetos de doação e vaquinha estão em "Entender direitos e acessar serviços" e talvez devam ir para "Contribuir para o lugar onde vive".
 

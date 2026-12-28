@@ -74,6 +74,15 @@ test.describe('open to the public', () => {
     await page.goto('/categorias/participar-de-decisoes/falar-com-quem-governa');
     await expect(page.locator('.subcategory[aria-current]')).toHaveCSS('background-color', 'rgb(232, 101, 10)');
     await expect(page.locator('.question:visible')).toHaveCSS('color', 'rgb(232, 101, 10)');
+    // The words turn white in every category, by the maintainer's choice.
+    await page.goto('/');
+    for (const category of await page.locator('.category').all()) {
+      await category.click();
+      const first = page.locator('.subcategory:visible').first();
+      await first.click();
+      await expect(first).toHaveCSS('color', 'rgb(255, 255, 255)');
+      await page.getByRole('link', { name: 'Ver todas as categorias' }).click();
+    }
   });
 
   test('filters narrow the list, stay in the address and never lead to nothing', async ({ page }) => {

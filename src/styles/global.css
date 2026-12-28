@@ -243,9 +243,8 @@ h1 {
 
 .subcategory > span:first-child { display: grid; gap: 4px; min-width: 0; }
 .subcategory strong { font-size: 16px; font-weight: 800; }
-.subcategory:hover { background: #eef3ff; }
-.subcategory[aria-current] { background: var(--category); color: var(--on-category, #ffffff); }
-.subcategory[aria-current]:hover { filter: brightness(0.93); }
+.subcategory:not([aria-current]):hover { background: #eef3ff; }
+.subcategory[aria-current] { background: var(--category); color: #ffffff; }
 .count { font-size: 16px; font-weight: 800; font-variant-numeric: tabular-nums; }
 .unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
@@ -436,8 +435,6 @@ html:has(dialog[open]) { overflow: hidden; background: #466d92; } /* the dimmed 
 [data-category="care"] { --category: #0b5d2a; }
 [data-category="culture"] { --category: #ffc400; }
 [data-category="culture"] { --category-words: #a07000; }
-/* White is hard to read on the lighter ones. */
-:is([data-category="decisions"], [data-category="region"], [data-category="culture"]) { --on-category: #000000; }
 .icon { background: var(--category); }
 .verbs span { color: var(--category-words, var(--category)); }
 
