@@ -2,18 +2,28 @@
 
 ## Mudança
 
-Retirar os temas do site, por enquanto (visual e comportamento).
+Primeira parte do épico 1: subcategorias em todas as categorias e os 133 primeiros projetos no banco. Tipos: dados, comportamento e visual.
 
-Combinado:
-- Sai a etiqueta de tema dos cartões (e, com ela, o ponto na cor da categoria), o campo "Tema" da página do projeto e o `tema` de `/projetos.json`.
-- Fica igual: a coluna `theme` no banco, o texto da busca e o resto do site.
+## Combinado
 
-Depois do aceite, atualizar `docs/vision/screens.md`, `docs/technical/ui-guidelines.md` e `docs/roadmap.md`.
+- Sai o tema dos cartões, da página do projeto e de `/projetos.json`. A coluna `theme` fica no banco.
+- Tocar em uma categoria mostra as subcategorias e os projetos, como nas telas aprovadas. "Acompanhar política e governo" mantém os seis assuntos que já tinha.
+- Os 133 projetos entram como estão, por decisão de quem mantém o mapa em 28/12/2026, e serão revisados depois. As notas internas da pesquisa ficam de fora.
+- Os seis exemplos são substituídos, e a lista de exemplos sai da página inicial.
+- Fora desta mudança: filtros, busca, painel sobre a lista, fila de aprovação e agentes.
 
-## Em seguida
+## Partes
 
-Épico 1, começando por categorias e subcategorias. A lista de temas fica de lado.
+- Retirada dos temas: feita
+- Subcategorias e projetos no banco (`003` e `004`): feita
+- Telas de categoria e avisos na página do projeto: feita
 
 ## Próximo passo
 
-A mudança está pronta e os testes passam. Falta quem mantém o mapa testar em um pull request em rascunho (só abrir se pedirem) e aceitar.
+Quem mantém o mapa confere, na cópia de teste, os projetos de cada subcategoria.
+
+Para decidir: os projetos de doação e vaquinha estão em "Entender direitos e acessar serviços" e talvez devam ir para "Contribuir para o lugar onde vive".
+
+Se a conferência mudar projetos, crie uma migração nova: a cópia de teste não roda de novo `003` e `004`.
+
+Depois do aceite: atualizar `taxonomy.md`, `screens.md`, `ui-guidelines.md`, `architecture.md`, `development.md` e `roadmap.md`, e rodar o `Backup` logo antes do merge.
