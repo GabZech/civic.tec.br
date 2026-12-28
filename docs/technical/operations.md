@@ -5,7 +5,7 @@ Como o site é publicado, protegido, copiado e recuperado. O site está no ar de
 ## Endereços
 
 - **Site:** `https://civic-tec-br.vercel.app`, fechado ao público. O domínio civic.tec.br será ligado depois.
-- **Cópias de teste:** cada pull request ganha a sua, com o link em um comentário da Vercel. Só abre para quem entra com a conta da Vercel. O login do GitHub não funciona nelas, então a área de revisão só pode ser vista no site.
+- **Cópias de teste:** cada pull request ganha a sua, com o link em um comentário da Vercel. Só abre para quem entra com a conta da Vercel. O login do GitHub não funciona nelas, então a área de revisão só pode ser vista no site. Quando o pull request é fechado, o GitHub apaga o banco dela, e a cópia para de funcionar. Se essa limpeza falhar, a Vercel apaga os dois alguns dias depois.
 
 ## Primeira configuração
 
@@ -13,12 +13,12 @@ Só precisa ser feita uma vez.
 
 1. **Vercel:** crie uma conta grátis com o GitHub e importe este repositório com o nome `civic-tec-br`. O repositório precisa ser público, porque o plano grátis recusa commits de outros autores em repositórios privados.
 2. **Neon:** no projeto da Vercel, em Storage, crie um banco Neon no plano grátis, em São Paulo, com Postgres 18. Ao ligá-lo ao projeto, marque a criação de um banco separado para Preview, para que as cópias de teste nunca usem o banco real.
-	Depois, na Vercel, em Settings → Build and Deployment → Deployment Retention Policy, escolha o menor prazo para Pre-Production. O Neon grátis aceita só 10 bancos, contando o real, e cada um de teste só é apagado junto com a sua cópia do site. **Sem espaço, novas cópias de teste podem falhar.**
+	Depois, na Vercel, em Settings → Build and Deployment → Deployment Retention Policy, escolha o menor prazo para Pre-Production. O Neon grátis aceita só 10 bancos, contando o real, e cada branch com cópia de teste ocupa um. **Sem espaço, novas cópias de teste podem falhar.**
 3. **GitHub App:** crie um aplicativo sem nenhuma permissão, usado só para o login, com estes endereços de retorno:
 	- `https://civic-tec-br.vercel.app/entrar/retorno`
 	- `https://civic.tec.br/entrar/retorno`
 4. **Configurações do site:** na Vercel, em Settings → Environment Variables, cadastre as da primeira tabela.
-5. **Segredos do backup:** no GitHub, em Settings → Secrets and variables → Actions, cadastre os da segunda.
+5. **Segredos do backup e da limpeza:** no GitHub, em Settings → Secrets and variables → Actions, cadastre os da segunda.
 6. **Proteção da `main`:** no GitHub, em Settings → Rules, exija pull request e a verificação `test`. **Sem isso, a Vercel publica até uma versão que falhou nos testes.**
 7. **Aviso de queda:** crie o monitor descrito em [Avisos de queda](#avisos-de-queda).
 
@@ -34,6 +34,8 @@ Só precisa ser feita uma vez.
 | --- | --- |
 | `BACKUP_DATABASE_URL` | Endereço direto do banco, igual ao `DATABASE_URL_UNPOOLED` da Vercel |
 | `BACKUP_PASSPHRASE` | Senha longa que protege os backups. **Guarde-a também fora do GitHub:** sem ela, nenhum backup abre, e o GitHub não a mostra de novo |
+| `NEON_API_KEY` | Chave do Neon do tipo Project-scoped, que só alcança este projeto. Ela apaga os bancos das cópias de teste |
+| `NEON_PROJECT_ID` | Identificador do projeto no Neon, em Settings |
 
 ## Publicar e desfazer
 
