@@ -1,6 +1,7 @@
 import { expect, test } from 'vitest';
 import { decide, needsMaintainer } from '../../scripts/check-projects/decide.ts';
 import type { CheckRecord } from '../../scripts/check-projects/record.ts';
+import { updateFor } from '../../scripts/check-projects/to-sql.ts';
 import { problems } from '../../scripts/check-projects/validate.ts';
 
 const proof = [{ url: 'https://example.org', seen: 'visto' }];
@@ -64,4 +65,18 @@ test('a record without proof, with a long text or an unknown value is refused', 
   expect(problems(record({ changes: { formats: { value: ['hologram'], why: 'x', proof } } }))).toHaveLength(1);
   expect(problems(record({ freshness: { rhythm: 'yearly', until: '2021' } }))).toEqual([expect.stringContaining('notice')]);
   expect(problems({ slug: 'vazio' } as CheckRecord)).not.toEqual([]);
+});
+
+test('a record becomes an update of its own project only, with quotes kept safe', () => {
+  const sql = updateFor(record({
+    freshness: { rhythm: 'yearly', until: '2021' }, notice: "Os dados param em 2021, na caixa d'água.",
+    care: { last_sign: '2023-01', what: 'Transferência do portal' }, changes: { second_category: { value: null, why: 'x', proof }, formats: { value: ['map'], why: 'x', proof } },
+  }));
+  expect(sql).toContain("status = 'outdated'");
+  expect(sql).toContain("caixa d''água");
+  expect(sql).toContain("last_activity = '01/2023 (transferência do portal)'");
+  expect(sql).toContain('second_category = null');
+  expect(sql).toContain("formats = array['map']::text[]");
+  expect(sql).toMatch(/where slug = 'exemplo';$/);
+  expect(sql).not.toContain('summary');
 });
