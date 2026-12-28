@@ -1,5 +1,5 @@
 import { afterAll, beforeAll, expect, test } from 'vitest';
-import { connect, type Database } from '../../src/db/index.ts';
+import { connect, withVerifiedServer, type Database } from '../../src/db/index.ts';
 import { migrate } from '../../src/db/migrations.ts';
 
 let database: Database;
@@ -24,4 +24,9 @@ test('a script that fails halfway changes nothing', async () => {
 
 test('a missing address is an error, not a temporary database', async () => {
   await expect(connect(undefined)).rejects.toThrow('DATABASE_URL');
+});
+
+test('an address that asks for encryption also checks who the server is', () => {
+  expect(withVerifiedServer('postgres://u:p@h/db?sslmode=require&channel_binding=require')).toBe('postgres://u:p@h/db?sslmode=verify-full&channel_binding=require');
+  expect(withVerifiedServer('postgres://localhost/db')).toBe('postgres://localhost/db');
 });

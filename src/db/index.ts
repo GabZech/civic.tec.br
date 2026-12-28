@@ -26,10 +26,13 @@ async function connectToMemory(): Promise<Database> {
   return database;
 }
 
+/** Neon's address asks for "require", which a future version of pg will stop checking against the server's certificate. */
+export const withVerifiedServer = (url: string) => url.replace(/([?&]sslmode=)(prefer|require|verify-ca)(?=&|$)/, '$1verify-full');
+
 async function connectToPostgres(url: string): Promise<Database> {
   const { default: pg } = await import('pg');
   const pool: Pool = new pg.Pool({
-    connectionString: url,
+    connectionString: withVerifiedServer(url),
     max: 5,
     idleTimeoutMillis: 5_000,
     // Long enough for the hosted database to wake up.
