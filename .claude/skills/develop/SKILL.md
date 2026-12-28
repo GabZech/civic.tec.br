@@ -55,11 +55,17 @@ After sign-off, on the same branch:
 
 1. Update the docs this change made wrong, tick its line in `docs/roadmap.md`, and add a file to `docs/decisions/` if a choice is expensive to undo. If nothing needs updating, say so.
 2. Delete `PROGRESS.md` and the contents of `preview/`.
-3. Finish the PR title and description, and mark it ready. Merge only when the user explicitly says to.
+3. Finish the PR title and description, and mark it ready. Merge only when the user explicitly says to, except to [bring the live app back](#if-the-live-app-breaks).
 4. Confirm that the smoke test, which runs by itself after each deploy, passed.
 
-If the live app breaks, ask the user to roll back on Vercel first: it is the fastest way back, and only they have access.
-Then propose a revert PR, and investigate afterwards. A rollback does not undo a migration.
+### If the live app breaks
+
+Bring it back yourself, whether the smoke test failed after your merge or the user reported it. The user should never have to do it on Vercel.
+
+- **Broken by a change:** open a PR that only reverts it and merge it once `test` passes, without asking. This is the one merge that needs no approval, because every minute of waiting keeps the site down. Leave applied migrations in place: a revert does not undo them.
+- **Any other cause:** a revert will not help. Find the cause, fix it through the loop, and say plainly what only the user can reach, such as the Vercel and Neon dashboards.
+
+Confirm that the smoke test passes, tell the user what happened, and only then work on the real fix.
 
 ## PROGRESS.md
 
