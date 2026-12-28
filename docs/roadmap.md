@@ -2,7 +2,7 @@
 
 ## Onde estamos
 
-A versão mínima do site foi construída e testada, mas ainda não está no ar, e nenhuma funcionalidade foi feita.
+A versão mínima do site está no ar, fechada ao público e com seis projetos de exemplo. Nenhuma funcionalidade foi feita ainda.
 
 ### 🔭 Visão
 
@@ -88,7 +88,7 @@ O que o primeiro épico ainda precisa preparar ou provar:
 
 - Ligar o domínio civic.tec.br ao site.
 - Escolher a licença dos dados, que a [licença do código](decisions/2026-12-27-licenca-agpl.md) não cobre.
-- Escolher o serviço que avisa quando o site cai.
+- Ligar o backup, a proteção da `main` e o serviço que avisa quando o site cai.
 - Testar uma restauração de backup no Neon.
 - Ligar o bloqueio de robôs e o limite de visitas por pessoa na Vercel.
 - Conferir quanto dos limites grátis o site gasta, inclusive com robôs que abrem endereços que não existem.

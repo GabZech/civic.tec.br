@@ -1,6 +1,6 @@
 # Operação
 
-Como o site é publicado, protegido, copiado e recuperado. **⚠️ Nada disto está no ar ainda:** o site, o backup e a conferência foram testados fora da Vercel e do Neon. Falta a [primeira configuração](#primeira-configuração).
+Como o site é publicado, protegido, copiado e recuperado. O site está no ar desde 27/12/2026, fechado ao público. **⚠️ Ainda faltam** os [segredos do backup](#primeira-configuração), a proteção da `main` e o [aviso de queda](#avisos-de-queda).
 
 ## Endereços
 
