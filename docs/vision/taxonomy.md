@@ -8,9 +8,9 @@ Como os projetos são organizados no mapa. As categorias partem do que a pessoa 
 2. **Participar de decisões:** opinar em consultas, propor leis ou votar no orçamento participativo. Ex.: Brasil Participativo, Mudamos.
 3. **Escolher em quem votar:** conhecer e comparar candidatos e partidos. Ex.: MeRepresenta.
 4. **Verificar informações:** saber se o que alguém disse ou publicou é verdade. Ex.: Pegabot, Comprova.
-5. **Conhecer direitos e acessar serviços:** entender os próprios direitos, pedir ajuda ou usar serviços públicos. Ex.: Laudelina, PLP 2.0.
-6. **Explorar sua região:** saber o que acontece por perto, como enchentes, queimadas, segurança, transporte e eventos. Ex.: Fogo Cruzado.
-7. **Cuidar do lugar onde vive:** agir ou contribuir, como relatar um buraco na rua ou registrar animais e plantas. Ex.: Colab.
+5. **Entender direitos e acessar serviços:** entender os próprios direitos, pedir ajuda ou usar serviços públicos. Ex.: Laudelina, PLP 2.0.
+6. **Monitorar sua região:** saber o que acontece por perto, como enchentes, queimadas, segurança, transporte e eventos. Ex.: Fogo Cruzado.
+7. **Contribuir para o lugar onde vive:** agir ou contribuir, como relatar um buraco na rua ou registrar animais e plantas. Ex.: Colab.
 8. **Preservar cultura e história:** conhecer e guardar a memória de um lugar ou do país. Ex.: acervo de cartas da população à Constituinte.
 
 Os exemplos ilustram a categoria e não garantem que o projeto entre no mapa.
@@ -23,8 +23,8 @@ As dúvidas mais prováveis:
 
 - **Acompanhar política e governo ou verificar informações:** a primeira mostra o que políticos e governos fazem; a segunda confere o que alguém diz ou publica. Checar o discurso de um político é verificar informações.
 - **Escolher em quem votar ou acompanhar política e governo:** a primeira ajuda antes do voto, comparando candidatos; a segunda mostra o que os eleitos fazem depois. O Fato Carimbado, por exemplo, mostra votações e promessas de quem foi eleito, então fica na segunda.
-- **Acompanhar política e governo ou conhecer direitos e acessar serviços:** saber o que muda no SUS é a primeira; encontrar um posto de saúde é a segunda.
-- **Explorar sua região ou cuidar do lugar onde vive:** na primeira, a pessoa recebe informação; na segunda, ela age ou contribui.
+- **Acompanhar política e governo ou entender direitos e acessar serviços:** saber o que muda no SUS é a primeira; encontrar um posto de saúde é a segunda.
+- **Monitorar sua região ou contribuir para o lugar onde vive:** na primeira, a pessoa recebe informação; na segunda, ela age ou contribui.
 - **Bases de dados:** ter dados não é um objetivo, por isso não há uma categoria para eles. A Base dos Dados, por exemplo, fica em acompanhar política e governo.
 
 ## Filtros

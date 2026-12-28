@@ -11,9 +11,9 @@ export const categories: Category[] = [
   { id: 'decisions', name: 'Participar de decisões', verb: 'participar' },
   { id: 'voting', name: 'Escolher em quem votar', verb: 'votar' },
   { id: 'fact-check', name: 'Verificar informações', verb: 'verificar' },
-  { id: 'rights', name: 'Conhecer direitos e acessar serviços', verb: 'conhecer' },
-  { id: 'region', name: 'Explorar sua região', verb: 'explorar' },
-  { id: 'care', name: 'Cuidar do lugar onde vive', verb: 'cuidar' },
+  { id: 'rights', name: 'Entender direitos e acessar serviços', verb: 'acessar' },
+  { id: 'region', name: 'Monitorar sua região', verb: 'monitorar' },
+  { id: 'care', name: 'Contribuir para o lugar onde vive', verb: 'contribuir' },
   { id: 'culture', name: 'Preservar cultura e história', verb: 'preservar' },
 ];
 

@@ -43,6 +43,7 @@ Skip this only when building the change costs less than mocking it up.
 ### 5. Try
 
 Have the user try the change on its preview deployment, or on the local app if the session runs on their computer, never on the live app.
+Every time you ask them to test, put in that message a link that opens the version to test directly, so they never have to look for it.
 The preview link appears on the PR, so open it as a draft first.
 In one message, give a short walkthrough: how to open it, what to try and which failure case to check. Then ask whether it is good or what is missing. Test output does not replace the walkthrough.
 
