@@ -13,6 +13,7 @@ Epics group work in the roadmap; they do not limit what can be changed.
 
 ## Before starting
 
+Read `docs/technical/development.md` and `docs/technical/architecture.md`: they hold the commands, the database rules and how pages reach visitors.
 If tests or CI already fail on `main`, report it. Do not fix or work around it silently.
 
 ## The loop
@@ -41,7 +42,8 @@ Skip this only when building the change costs less than mocking it up.
 
 ### 5. Try
 
-Have the user try the change on the local app or a preview deployment, never on the live app.
+Have the user try the change on its preview deployment, or on the local app if the session runs on their computer, never on the live app.
+The preview link appears on the PR, so open it as a draft first.
 In one message, give a short walkthrough: how to open it, what to try and which failure case to check. Then ask whether it is good or what is missing. Test output does not replace the walkthrough.
 
 If two rounds of fixes do not land, the approach is wrong: go back to Shape.
@@ -53,10 +55,11 @@ After sign-off, on the same branch:
 
 1. Update the docs this change made wrong, tick its line in `docs/roadmap.md`, and add a file to `docs/decisions/` if a choice is expensive to undo. If nothing needs updating, say so.
 2. Delete `PROGRESS.md` and the contents of `preview/`.
-3. Open the PR. Merge only when the user explicitly says to.
-4. Once it is deployed, run the smoke test in `docs/technical/operations.md` on the live app.
+3. Finish the PR title and description, and mark it ready. Merge only when the user explicitly says to.
+4. Confirm that the smoke test, which runs by itself after each deploy, passed.
 
-If the live app breaks, propose a revert PR first and investigate afterwards.
+If the live app breaks, ask the user to roll back on Vercel first: it is the fastest way back, and only they have access.
+Then propose a revert PR, and investigate afterwards. A rollback does not undo a migration.
 
 ## PROGRESS.md
 
@@ -67,6 +70,7 @@ Keep it current enough for a new session to continue without this conversation:
 - For a big change, each slice as not started, in progress or done
 - Feedback so far and the next step
 
+The repository is public: keep out personal data and projects that are not approved yet.
 Commit it whenever the state changes, and before pausing. Push it when sessions run on different machines.
 
 ## Kinds of change

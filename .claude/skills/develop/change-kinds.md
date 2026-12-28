@@ -17,9 +17,9 @@ Follow the section for each kind the change carries.
 Real data is the most expensive thing to lose, so a data change is always big.
 
 1. Agree in Shape how to get back to the current state.
-2. Back up the live data before anything runs on it. No backup, no migration.
+2. Merging migrates the live database, so run the `Backup` workflow right before the merge and confirm it passed. No backup, no merge.
 3. Make the migration safe to run twice, since a deploy can retry.
-4. Rehearse on a copy of real data, comparing record counts before and after. Keep the copy out of the repo.
+4. Rehearse on the preview deployment, whose database is a copy of the live one, comparing record counts before and after. That copy is kept per branch name and never reruns a migration it already applied, so an edited migration needs a new branch to prove itself.
 
 ## External system
 
