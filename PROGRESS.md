@@ -15,6 +15,8 @@ Primeira parte do épico 1: subcategorias em todas as categorias e os 133 primei
 - A pergunta e o assunto escolhido usam a cor da categoria. O texto da caixa escolhida é sempre branco. A contagem é só o número, à direita.
 - "Participar de decisões" passa de seis para quatro assuntos (`006`): leis e consultas viram um só, e "Falar com quem governa" sai.
 - "Verificar informações" passa de cinco para três assuntos, e Vakinha e Voaa vão para "Ajudar pessoas e animais" (`007`).
+- "Monitorar sua região" vira "Conhecer e monitorar sua região" e fica com o que é para receber informação; "Contribuir para o lugar onde vive", só com o que pede uma ação (`008`). A regra está em `taxonomy.md`.
+- A conferência dos projetos, inclusive dos erros já encontrados, fica para uma fase própria.
 - Fora desta mudança: busca, formulário, fila de aprovação e agentes.
 
 ## Partes
@@ -26,8 +28,8 @@ Primeira parte do épico 1: subcategorias em todas as categorias e os 133 primei
 
 ## Próximo passo
 
-Quem mantém o mapa confere, na cópia de teste, os projetos de cada subcategoria.
+Quem mantém o mapa aprova as telas e as subcategorias na cópia de teste.
 
-Se a conferência mudar projetos, crie uma migração nova: a cópia de teste não roda de novo as migrações já aplicadas.
+Para mudar projetos, crie uma migração nova: a cópia de teste não roda de novo as migrações já aplicadas.
 
 Depois do aceite: atualizar `taxonomy.md`, `screens.md`, `ui-guidelines.md`, `architecture.md`, `development.md` e `roadmap.md`, e rodar o `Backup` logo antes do merge.

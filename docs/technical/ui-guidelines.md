@@ -34,7 +34,7 @@ Cada categoria tem uma cor e um ícone. A cor nunca é a única pista.
 | Escolher em quem votar | `#8b2fc9` |
 | Verificar informações | `#00858a` |
 | Entender direitos e acessar serviços | `#d3122e` |
-| Monitorar sua região | `#e0338c` |
+| Conhecer e monitorar sua região | `#e0338c` |
 | Contribuir para o lugar onde vive | `#0b5d2a` |
 | Preservar cultura e história | `#ffc400`, ou `#a07000` em palavras sobre branco |
 
