@@ -97,7 +97,6 @@ const filters = [
 <script>
   const button = document.querySelector<HTMLButtonElement>('#verbs')!;
   const verbs = [...button.children];
-  const calm = matchMedia('(prefers-reduced-motion: reduce)');
   let current = 0;
   let paused = false;
 
@@ -106,15 +105,10 @@ const filters = [
     current = next;
     verbs[current]!.classList.add('shown');
   }
-  function followPreference() {
-    button.disabled = calm.matches;
-    if (calm.matches) show(0);
-  }
   setInterval(() => {
-    if (!paused && !calm.matches && !document.hidden && !document.querySelector('dialog[open]')) show((current + 1) % verbs.length);
+    if (!paused && !document.hidden && !document.querySelector('dialog[open]')) show((current + 1) % verbs.length);
   }, 3000);
-  calm.addEventListener('change', followPreference);
-  followPreference();
+  button.disabled = false;
   button.addEventListener('click', () => {
     paused = !paused;
     button.title = paused ? 'Continuar a troca de palavras' : 'Pausar a troca de palavras';

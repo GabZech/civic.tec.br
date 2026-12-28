@@ -1,6 +1,7 @@
 // Opens categories, filters and projects on the home page. The address always says what is open:
 // /categorias/<category>/<subcategory>?lugar=…&formato=…&quem=…&ativos=1&mostrar=24, or /projetos/<slug> over the list.
 import { pageTitle, WHOLE_CATEGORY } from '../lib/titles.ts';
+import { playScene, reveal, stopMotion } from './motion.ts';
 
 const PAGE_SIZE = 12;
 const find = <T extends HTMLElement>(selector: string) => document.querySelector<T>(selector)!;
@@ -108,19 +109,31 @@ function saveToAddress() {
   setTitle();
 }
 
+const visibleCards = () => cards.filter(card => !card.hidden);
+
 function update() {
+  stopMotion();
   limit = PAGE_SIZE;
   draw();
   saveToAddress();
+  reveal(visibleCards());
 }
 
 /** Draws what the address asks for. */
 function openFromAddress() {
   const { pathname, search } = location;
+  stopMotion();
   if (isProject(pathname)) { void showProject(pathname); return; }
   closePanel();
   if (pathname + search === listAddress) { setTitle(); return; } // the list behind the panel stays as it is
   const isFirst = listAddress === undefined;
+  const previous = category;
+  drawFromAddress();
+  if (category && category !== previous && !(isFirst && scrollY)) find('#categories').scrollIntoView();
+}
+
+function drawFromAddress() {
+  const { pathname, search } = location;
   listAddress = pathname + search;
   const previous = category;
   category = categories.find(link => `${pathname}/`.startsWith(`${link.pathname}/`));
@@ -148,7 +161,6 @@ function openFromAddress() {
     limit = Math.max(PAGE_SIZE, Number(state.get('mostrar')) || 0);
     draw();
     find('.filters').hidden = false;
-    if (category !== previous && !(isFirst && scrollY)) find('#categories').scrollIntoView();
   } else {
     previous?.focus({ preventScroll: true });
   }
@@ -157,6 +169,36 @@ function openFromAddress() {
 function goTo(address: string) {
   history.pushState({ fromList: true }, '', address);
   openFromAddress();
+}
+
+/** The other categories leave, the chosen one grows into a title while the page scrolls to it, and what it holds appears. */
+function openCategory(link: HTMLAnchorElement) {
+  if (link === category || link.pathname === location.pathname) return;
+  history.pushState({ fromList: true }, '', link.pathname);
+  void playScene({
+    leaving: [...categories.filter(other => other !== link), find('.search')],
+    moving: [...link.children],
+    change: drawFromAddress,
+    arriving: () => [
+      find('.back'), ...findAll(`.subcategories[data-category="${link.dataset.category}"] :is(.question, li)`),
+      find('.filters'), find('.results-header'), ...visibleCards().slice(0, 4),
+    ],
+    scrollTo: find('#categories'),
+    leave: 300, move: 700, step: 45,
+  });
+}
+
+function closeCategory() {
+  const link = category!;
+  history.pushState({ fromList: true }, '', '/');
+  void playScene({
+    leaving: [find('.back'), ...findAll('.subcategories:not([hidden])'), find('#results')],
+    moving: [...link.children],
+    frame: link,
+    change: drawFromAddress,
+    arriving: () => [...categories.filter(other => other !== link), find('.search')],
+    leave: 200, move: 450, step: 25,
+  });
 }
 
 /** The panel shows the project's own page, which also works alone. */
@@ -188,8 +230,8 @@ function onPlainClick(link: HTMLAnchorElement, action: () => void) {
   });
 }
 
-for (const link of categories) onPlainClick(link, () => { if (link !== category) goTo(link.pathname); });
-onPlainClick(find<HTMLAnchorElement>('.back'), () => goTo('/'));
+for (const link of categories) onPlainClick(link, () => openCategory(link));
+onPlainClick(find<HTMLAnchorElement>('.back'), closeCategory);
 for (const link of subcategories) {
   onPlainClick(link, () => {
     const wanted = selects.map(select => select.value);
@@ -210,11 +252,13 @@ clearButton.addEventListener('click', () => {
 });
 
 moreButton.addEventListener('click', () => {
+  const shown = visibleCards();
   const next = cards.filter(card => matches(card))[limit]!;
   limit += PAGE_SIZE;
   draw();
   saveToAddress();
   next.querySelector('a')!.focus({ preventScroll: true });
+  reveal(visibleCards().filter(card => !shown.includes(card)));
 });
 
 panel.querySelector('.close')!.addEventListener('click', () => panel.close());

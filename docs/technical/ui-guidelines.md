@@ -41,11 +41,19 @@ Cada categoria tem uma cor e um ícone. A cor nunca é a única pista.
 ## Peças
 
 - **Mapa:** pixels grandes, cores do relevo, contorno de areia e bandeirinhas com o ícone da categoria. No celular, ele é pequeno, para que as categorias apareçam logo.
-- **Título da página inicial:** a última palavra troca a cada 3 segundos, um verbo por categoria. Um toque pausa a troca, e ela fica parada para quem desativou animações.
+- **Título da página inicial:** a última palavra troca a cada 3 segundos, um verbo por categoria. Um toque pausa a troca.
 - **Cartão de projeto:** ícone oficial ou primeira letra, nome, quem fez, resumo e etiquetas de lugar e situação. O cartão inteiro é clicável.
 - **Projeto:** situação, resumo, "Por que importa?" em uma caixa azul-clara, lista de informações e, no fim, "Sugerir mudança" à esquerda e "Abrir o site" à direita.
 - **Assunto de uma categoria:** nome, descrição curta e número de projetos à direita. O escolhido fica com o fundo na cor da categoria e o texto sempre branco. A pergunta acima deles usa a mesma cor.
 - **Botões:** pelo menos 44 pixels de altura, com contorno escuro.
+
+## Movimento
+
+- **Abrir uma categoria:** leva cerca de 1,8 segundo. As outras somem, a escolhida cresce enquanto a página desce até ela, e então aparecem a pergunta, os assuntos e os projetos. Voltar é mais rápido.
+- **Abrir um projeto:** o painel surge em meio segundo.
+- **Trocar assunto ou filtro:** a lista nova aparece aos poucos, sem atrasar o uso.
+- **Quem pediu menos animação no aparelho:** nada se desloca nem rola. As partes e as palavras do título só surgem e somem.
+- **Interrupções:** rolar a página ou voltar no meio de uma transição sempre tem prioridade.
 
 ## Regras para o código
 

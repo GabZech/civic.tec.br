@@ -183,7 +183,7 @@ test.describe('open to the public', () => {
     await expect(page.getByRole('dialog')).toBeVisible();
   });
 
-  test('the title changes words, and stays still when asked', async ({ page }) => {
+  test('the title changes words, also with less motion, and stops when asked', async ({ page }) => {
     await page.clock.install();
     await page.goto('/');
     const word = page.locator('.verbs .shown');
@@ -195,8 +195,39 @@ test.describe('open to the public', () => {
     await expect(word).toHaveText('acompanhar');
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.reload();
-    await page.clock.runFor(9000);
-    await expect(word).toHaveText('participar');
+    await page.clock.runFor(3100);
+    await expect(word).toHaveText('acompanhar');
+  });
+
+  test('a category opens step by step, and the way there can be interrupted', async ({ page }) => {
+    await page.goto('/');
+    const top = () => page.locator('#categories').evaluate(section => Math.round(section.getBoundingClientRect().top));
+    const start = await top();
+    const question = page.locator('.question:visible');
+    await page.getByRole('link', { name: 'Escolher em quem votar' }).click();
+    await expect(question).toHaveCSS('opacity', '0');
+    await expect.poll(top, { intervals: [20] }).toBeLessThan(start - 5);
+    expect(await top()).toBeGreaterThan(20); // still on its way
+    await expect.poll(top).toBe(12);
+    await expect(question).toHaveCSS('opacity', '1');
+
+    await page.getByRole('link', { name: 'Ver todas as categorias' }).click();
+    await expect(page.locator('.category:visible')).toHaveCount(8);
+    await page.getByRole('link', { name: 'Participar de decisões' }).click();
+    await page.goBack(); // before the others have left
+    await page.waitForTimeout(600);
+    await expect(page.locator('.category:visible')).toHaveCount(8);
+    await expect(page.locator('.category').first()).toHaveCSS('opacity', '1');
+    await expect(page).toHaveURL('/');
+  });
+
+  test('with less motion, a category opens at once at its place', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto('/');
+    await page.getByRole('link', { name: 'Escolher em quem votar' }).click();
+    await page.locator('.question:visible').waitFor();
+    expect(await page.locator('#categories').evaluate(section => Math.round(section.getBoundingClientRect().top))).toBe(12);
+    expect(await page.evaluate(() => document.getAnimations().some(({ effect }) => (effect as KeyframeEffect).getKeyframes().some(frame => 'transform' in frame)))).toBe(false);
   });
 
   test('agents read the same projects', async ({ request }) => {

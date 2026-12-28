@@ -11,6 +11,11 @@ Tipos de mudança: comportamento, dados, sistema externo.
 - Não se burla captcha.
 - Fica igual: categorias, assuntos e visual, fora a etiqueta nova. Volta atrás: uma migração nova com os valores anteriores.
 
+## Pedido durante a checagem
+
+- Transições suaves ao abrir categoria (1,5 a 2 segundos) e projeto (mais rápido): feitas, falta quem mantém o mapa ver.
+- Palavras do título paradas: acontecia com "reduzir animações" ligado no aparelho. Agora trocam também nesse caso, sem movimento.
+
 ## Partes
 
 1. Ferramenta, regras e instruções: em andamento
