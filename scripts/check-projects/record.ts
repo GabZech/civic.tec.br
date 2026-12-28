@@ -48,7 +48,7 @@ export interface CheckRecord {
     /** Newest sign of work by its makers, and what it was, in Portuguese. */
     last_sign: string | null;
     what: string;
-    /** The makers said it ended. */
+    /** The makers said it ended, or suspended it. */
     ended: boolean;
     proof: Proof[];
   };

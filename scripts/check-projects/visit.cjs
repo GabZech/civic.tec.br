@@ -1,7 +1,7 @@
 // Opens an address in a real browser, as a visitor would, and prints what is there.
 const HELP = `Usage: node scripts/check-projects/visit.cjs <address> [steps] [options]
 Steps run in the order given:
-  --click <text or css=selector>   --type <css selector>=<text>   --press <key>   --scroll
+  --click <text or css=selector>   --type <css selector>=<text>   --select <css selector>=<option>   --press <key>   --scroll
 Options:
   --shot <file.png>  where to save the screenshot (default: a new file in the system's temporary folder)
   --full             screenshot of the whole page
@@ -20,7 +20,7 @@ while (args.length) {
   const name = args.shift().replace(/^--/, '');
   if (name === 'scroll') steps.push([name]);
   else if (name === 'full') options.full = true;
-  else if (['click', 'type', 'press'].includes(name)) steps.push([name, args.shift()]);
+  else if (['click', 'type', 'select', 'press'].includes(name)) steps.push([name, args.shift()]);
   else if (name in options) options[name] = name === 'shot' ? args.shift() : Number(args.shift());
   else { console.error(`Unknown option --${name}\n${HELP}`); process.exit(1); }
 }
@@ -50,9 +50,11 @@ while (args.length) {
         if (name === 'click') await (value.startsWith('css=') ? page.locator(value) : page.getByText(value)).first().click({ timeout: 8000 });
         if (name === 'press') await page.keyboard.press(value);
         if (name === 'scroll') await page.mouse.wheel(0, 2500);
-        if (name === 'type') {
+        if (name === 'type' || name === 'select') {
           const cut = value.lastIndexOf('=');
-          await page.locator(value.slice(0, cut)).first().fill(value.slice(cut + 1), { timeout: 8000 });
+          const field = page.locator(value.slice(0, cut)).first();
+          if (name === 'type') await field.fill(value.slice(cut + 1), { timeout: 8000 });
+          else await field.selectOption(value.slice(cut + 1), { timeout: 8000 });
         }
       } catch (error) {
         console.log(`STEP FAILED --${name} ${value ?? ''}: ${error.message.split('\n')[0]}`);
@@ -60,7 +62,8 @@ while (args.length) {
       await settle();
     }
     await page.screenshot({ path: options.shot, fullPage: options.full });
-    const text = (await page.innerText('body').catch(() => '')).replace(/\n\s*\n+/g, '\n');
+    const texts = await Promise.all(page.frames().map(frame => frame.innerText('body', { timeout: 5000 }).catch(() => '')));
+    const text = texts.filter(Boolean).join('\n--- embedded page ---\n').replace(/\n\s*\n+/g, '\n');
     const years = {};
     for (const [year] of text.matchAll(/\b20[0-3]\d\b/g)) years[year] = (years[year] ?? 0) + 1;
     const links = await page.$$eval('a[href]', found => [...new Set(found.map(a => `${a.innerText.trim().replace(/\s+/g, ' ').slice(0, 60)} -> ${a.href}`))]);

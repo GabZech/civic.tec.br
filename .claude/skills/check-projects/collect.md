@@ -12,9 +12,9 @@ A failure may be temporary or caused by this network. Repeat it later in the ses
 ## Questions
 
 - **Is it the project?** The address must lead to the project itself. Prefer its own page over its organisation's site or a news story, and find the best address when the current one is wrong.
-- **Does it work?** Use the main function as a visitor would, as far as the limits allow: open the map, search for a city, read the newest check. Reaching the home page is not enough.
+- **Does it work?** Use the main function as a visitor would, as far as the limits allow: open the map, search for a city, read the newest check. Reaching the home page is not enough. When only part of a project works, answer for its main function, as the summary should describe it now, and say in the notice what stopped. The same goes for a project suspended only in part. A tool that only opens with a login is `unknown`, unless public pages show it running. When a site blocks us, dated proof by others from the last 90 days that its main function was in use counts as `yes`; anything weaker is `unknown`.
 - **How recent is the content?** Take the newest date in the content a visitor comes for. A footer year, or the date the page was generated, proves nothing. `rhythm` says how fast that kind of content ages.
-- **Is anyone looking after it?** The newest sign of work by its makers, and any announcement that it ended.
+- **Is anyone looking after it?** The newest sign of work by its makers, and any announcement that it ended. One they suspended counts as ended: a visitor cannot use it, and the mark goes away if it returns.
 - **Does it belong?** Compare with "O que entra no mapa" in `docs/vision/proposition.md`, and with the other projects on the list for repeats.
 - **Is our page right?** Compare every field with what the project says about itself. Propose a change only with proof. Categories and subcategories follow `docs/vision/taxonomy.md`.
 
