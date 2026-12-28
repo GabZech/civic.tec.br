@@ -164,6 +164,20 @@ test.describe('open to the public', () => {
     await expect(page.getByRole('link', { name: 'Ler sobre o projeto' })).toBeVisible();
   });
 
+  test('the brand and both buttons share one line, also on narrow phones', async ({ page }) => {
+    await page.goto('/');
+    for (const width of [320, 360, 375, 1280]) {
+      await page.setViewportSize({ width, height: 700 });
+      const boxes = await Promise.all(['.brand', '.header .nav-link', '.header .button', '.header'].map(part => page.locator(part).boundingBox()));
+      const [brand, about, add, header] = boxes.map(box => ({ ...box!, middle: box!.y + box!.height / 2, end: box!.x + box!.width }));
+      expect(Math.abs(brand!.middle - add!.middle), `at ${width}`).toBeLessThan(2);
+      expect(Math.abs(about!.middle - add!.middle), `at ${width}`).toBeLessThan(2);
+      expect(brand!.end).toBeLessThanOrEqual(about!.x);
+      expect(about!.end).toBeLessThanOrEqual(add!.x);
+      expect(header!.end - add!.end).toBeLessThan(26); // only its padding
+    }
+  });
+
   test('nothing is wider than the screen', async ({ page }) => {
     for (const width of [320, 390, 768, 1280]) {
       await page.setViewportSize({ width, height: 800 });

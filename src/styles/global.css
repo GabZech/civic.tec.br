@@ -46,7 +46,6 @@ main:focus { outline: none; } /* target of the skip link, not a control */
 
 .header {
   display: flex;
-  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   gap: 8px 16px;
@@ -511,8 +510,9 @@ html:has(dialog[open]) { overflow: hidden; background: #466d92; } /* the dimmed 
   .header { padding: 8px 12px; }
   .brand { gap: 6px; font-size: 27px; }
   .brand img { height: 25px; }
-  .header nav { gap: 12px; font-size: 14px; }
-  .header .button { padding: 0 10px; font-size: 14px; }
+  .header { gap: 8px; }
+  .header nav { gap: 6px; font-size: 14px; }
+  .header .button { padding: 0 9px; font-size: 14px; }
   .home { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 16px; }
   h1 { font-size: 30px; }
   .categories { gap: 8px; }
@@ -543,6 +543,14 @@ html:has(dialog[open]) { overflow: hidden; background: #466d92; } /* the dimmed 
   .panel .project { padding: 0 16px; }
   .panel .project-title { padding-top: 16px; }
   .message { padding: 32px 16px 48px; }
+}
+
+/* The narrowest phones: the brand and both buttons still share one line */
+@media (max-width: 374px) {
+  .brand { gap: 4px; font-size: 22px; -webkit-text-stroke-width: 2.5px; }
+  .brand img { height: 21px; }
+  .header nav { gap: 2px; font-size: 13px; }
+  .header .button { padding: 0 7px; font-size: 13px; }
 }
 
 .button.plain { min-height: 44px; background: #fff; }
