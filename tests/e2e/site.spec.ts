@@ -244,6 +244,37 @@ test.describe('open to the public', () => {
     expect(await page.evaluate(() => document.getAnimations().some(({ effect }) => (effect as KeyframeEffect).getKeyframes().some(frame => 'transform' in frame)))).toBe(false);
   });
 
+  test('projects near the visitor come first, after the ones that work', async ({ browser }) => {
+    const open = async (headers: Record<string, string>) => {
+      const page = await (await browser.newContext({ extraHTTPHeaders: headers })).newPage();
+      await page.goto('http://localhost:4401/categorias/contribuir-para-o-lugar-onde-vive');
+      return page;
+    };
+    const order = (page: Page) => page.locator('.card').evaluateAll(all => all.map(card => ({ status: (card as HTMLElement).dataset.status!, places: (card as HTMLElement).dataset.places! })));
+    const far = await open({});
+    await expect(far.locator('#near')).toBeHidden();
+
+    const near = await open({ 'x-vercel-ip-country': 'BR', 'x-vercel-ip-country-region': 'PA', 'x-vercel-ip-city': 'Bel%C3%A9m' });
+    await expect(near.locator('#near')).toContainText('Pará');
+    await expect(near.locator('.card:visible').first()).toHaveAttribute('data-places', /state:Pará/);
+    const cards = await order(near);
+    const statuses = ['active', 'outdated', 'unverified', 'inactive'];
+    expect(cards.map(card => statuses.indexOf(card.status))).toEqual(cards.map(card => statuses.indexOf(card.status)).sort());
+    expect(cards).toHaveLength((await order(far)).length);
+
+    // Nothing to announce when no project of the list is from there.
+    await near.getByLabel('Lugar').selectOption('br');
+    await expect(near.locator('#near')).toBeHidden();
+  });
+
+  test('a location is never kept for another visitor', async ({ request }) => {
+    const answer = await request.get('/perto.json', { headers: { 'x-vercel-ip-country': 'BR', 'x-vercel-ip-country-region': 'BA', 'x-vercel-ip-city': 'Salvador' } });
+    expect(await answer.json()).toEqual({ city: 'Salvador', state: 'Bahia' });
+    expect(answer.headers()['cache-control']).toBe('private, no-store');
+    expect(answer.headers()['vercel-cdn-cache-control']).toBeUndefined();
+    expect(await (await request.get('/perto.json')).json()).toBeNull();
+  });
+
   test('agents read the same projects', async ({ request }) => {
     const { projetos } = await (await request.get('/projetos.json')).json();
     expect(projetos).toHaveLength(133);

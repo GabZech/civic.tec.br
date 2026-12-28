@@ -1,5 +1,7 @@
 // Opens categories, filters and projects on the home page. The address always says what is open:
 // /categorias/<category>/<subcategory>?lugar=…&formato=…&quem=…&ativos=1&mostrar=24, or /projetos/<slug> over the list.
+import { statusName } from '../data/categories.ts';
+import { nearness, type Location } from '../lib/nearby.ts';
 import { pageTitle, WHOLE_CATEGORY } from '../lib/titles.ts';
 import { playScene, reveal, stopMotion } from './motion.ts';
 
@@ -93,6 +95,29 @@ function draw() {
   find('#total').textContent = String(found.length);
   clearButton.hidden = !subcategory && !activeOnly.checked && selects.every(select => !select.value);
   moreButton.hidden = found.length <= limit;
+  showNearby(found[0]);
+}
+
+let here: Location | null = null;
+const placesOf = (card: HTMLElement) => list(card, 'places');
+
+/** Says why a project from the visitor's city or state opens the list. */
+function showNearby(first?: HTMLElement) {
+  const distance = here && first && !placeSelect!.value ? nearness(placesOf(first), here) : 3;
+  const line = find('#near');
+  line.hidden = distance > 1;
+  if (!line.hidden) line.textContent = `Primeiro, os projetos perto de você: ${distance === 0 ? here!.city : here!.state}, segundo a sua conexão.`;
+}
+
+/** Brings the nearest projects to the front of each status. Without a location, the order stays as it came. */
+async function sortByNearness() {
+  here = await fetch('/perto.json').then(answer => answer.ok ? answer.json() as Promise<Location | null> : null).catch(() => null);
+  if (!here) return;
+  const statuses = Object.keys(statusName);
+  const rank = new Map(cards.map(card => [card, statuses.indexOf(card.dataset.status!) * 10 + nearness(placesOf(card), here!)]));
+  cards.sort((a, b) => rank.get(a)! - rank.get(b)!);
+  find('.cards').append(...cards);
+  if (category) draw();
 }
 
 const nameOf = (link?: HTMLAnchorElement) => link?.querySelector('.name, strong')!.textContent;
@@ -271,3 +296,4 @@ panel.addEventListener('close', () => { if (isProject(location.pathname)) histor
 
 addEventListener('popstate', openFromAddress);
 openFromAddress();
+void sortByNearness();

@@ -1,5 +1,5 @@
 ---
-import { categories, formatName, makerName, type Category, type Subcategory } from '../data/categories.ts';
+import { categories, formatName, makerName, statusName, type Category, type Subcategory } from '../data/categories.ts';
 import { listProjects } from '../db/projects.ts';
 import Page from '../layouts/Page.astro';
 import { categoryPath, slugOf } from '../lib/addresses.ts';
@@ -14,12 +14,14 @@ interface Props {
 }
 const { category: open, subcategory: chosen } = Astro.props;
 
-const description = 'Um mapa aberto da tecnologia cívica no Brasil: ferramentas feitas para cidadãos, reunidas em um só lugar.';
+const [before, strong, after] = ['Um ', 'mapa aberto da tecnologia cívica', ' no Brasil: ferramentas feitas para cidadãos, reunidas em um só lugar.'] as const;
+const description = before + strong + after;
 // "participar" comes first because it also reads well where scripts do not run.
 const verbs = [...categories].sort((a, b) => Number(b.verb === 'participar') - Number(a.verb === 'participar'));
 
-const order = { active: 0, outdated: 1, unverified: 2, inactive: 3 };
-const projects = (await listProjects()).sort((a, b) => order[a.status] - order[b.status] || a.name.localeCompare(b.name, 'pt-BR'));
+const order = Object.keys(statusName);
+// scripts/explore.ts then brings those near the visitor to the front of each status.
+const projects = (await listProjects()).sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status) || a.name.localeCompare(b.name, 'pt-BR'));
 const count = (subcategory: Subcategory) => projects.filter(project => project.subcategories.includes(subcategory.id)).length;
 const shown = new Set(projects.filter(project => open
   && [project.category, project.second_category].includes(open.id)
@@ -35,7 +37,7 @@ const filters = [
   <main class:list={['home', { open }]} id="content" tabindex="-1">
     <div class="intro">
       <h1>Encontre projetos que te ajudam a <span class="unseen">participar</span><span class="verbs" id="verbs" aria-hidden="true">{verbs.map(({ id, verb }, index) => <span data-category={id} class:list={{ shown: index === 0 }}>{verb}</span>)}</span></h1>
-      <p>{description}</p>
+      <p>{before}<strong>{strong}</strong>{after}</p>
     </div>
     <img class="map" src="/img/map.svg" width="360" height="352" fetchpriority="high" alt="Mapa do Brasil em pixels com projetos marcados">
     <section id="categories" aria-label="Categorias">
@@ -82,6 +84,7 @@ const filters = [
         <button type="button" class="link" id="clear" hidden>Remover filtros</button>
         <span class="count" role="status"><span id="total">{shown.size}</span><span class="unseen"> projetos</span></span>
       </div>
+      <p class="near" id="near" hidden></p>
       <ul class="cards">{projects.map(project => <ProjectCard project={project} hidden={!shown.has(project)} />)}</ul>
       <button type="button" class="button" id="more" hidden>Mostrar mais</button>
     </section>

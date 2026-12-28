@@ -19,6 +19,8 @@ Os assuntos de cada categoria estão na [taxonomia](taxonomy.md#subcategorias). 
 
 **Cada projeto** mostra o ícone oficial ou a primeira letra do nome, quem fez, a descrição e duas etiquetas: o lugar e a situação. Sem o nome de quem fez, aparece o tipo de responsável ou "Autoria a conferir".
 
+**A ordem da lista** segue primeiro a situação: ativos, desatualizados, não verificados e inativos. Dentro de cada uma, vêm antes os projetos da cidade de quem visita, depois os do estado, os de todo o Brasil e os de outros lugares. O site nunca pede a localização: usa uma estimativa feita a partir da conexão, que muda só a ordem e pode errar, e uma linha acima da lista explica isso.
+
 ## Ver um projeto
 
 Tocar em um projeto abre um painel sobre a lista, para ninguém perder o lugar em que estava. Ele fecha no X, com Esc, tocando fora ou com o botão voltar do navegador. Fica sempre no centro da tela, no celular e no computador.

@@ -17,6 +17,9 @@ Tipos de mudança: comportamento, dados, sistema externo.
 - Palavras do título: trocam sempre, começam em uma palavra aleatória e não se pausam mais com um toque, a pedido.
 - Movimento travando no iPhone: tudo passou a andar junto, sem rolagem passo a passo. Falta confirmar no iPhone.
 
+- Cabeçalho em uma linha: feito.
+- Projetos perto de quem visita primeiro, pela conexão, dentro de cada situação: feito, falta quem mantém o mapa ver. Sem perguntar e sem guardar nada.
+
 ## Partes
 
 1. Ferramenta, regras e instruções: em andamento

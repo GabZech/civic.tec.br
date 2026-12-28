@@ -10,6 +10,7 @@ O civic.tec.br é um único programa ligado a um banco de dados, os dois em São
 | **Exploração** | Abre categorias, filtros e projetos sem sair da página inicial. O endereço sempre diz o que está aberto | `src/scripts/explore.ts` |
 | **Categorias** | Nomes, perguntas e assuntos. O banco guarda só os identificadores | `src/data/categories.ts` |
 | **Dados para agentes** | Os mesmos projetos das páginas, em `/projetos.json` | `src/pages/projetos.json.ts` |
+| **Localização** | Estima a cidade e o estado de quem visita, em `/perto.json`, para mostrar antes os projetos próximos. Usa só o que a Vercel informa em cada acesso e não guarda nada, nem a cópia pronta | `src/pages/perto.json.ts`, `src/lib/nearby.ts` |
 | **Entrada** | Login com o GitHub. Só uma conta é aceita, a de quem mantém o mapa | `src/pages/entrar/`, `src/lib/` |
 | **Proteção** | Decide quem vê o quê, fecha o site antes do lançamento e define as regras de segurança do navegador e das cópias prontas | `src/middleware.ts` |
 | **Área de revisão** | Página que só quem mantém o mapa abre. Ainda não tem fila de aprovação | `src/pages/revisao.astro` |
