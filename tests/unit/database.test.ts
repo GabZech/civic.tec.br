@@ -28,16 +28,33 @@ test('a project is only in subcategories of its own categories', async () => {
   expect([...known.keys()].filter(id => !used.has(id))).toEqual([]);
 });
 
+const slugsIn = async (category: string) => {
+  const { subcategories } = categories.find(({ id }) => id === category)!;
+  const projects = await database.query<{ slug: string; subcategories: string[] }>('select slug, subcategories from projects order by slug');
+  return Object.fromEntries(subcategories.map(({ id }) => [id, projects.filter(project => project.subcategories.includes(id)).map(({ slug }) => slug)]));
+};
+
 test('the decisions category has four subcategories, each with its own projects', async () => {
-  const slugs = async (id: string) => (await database.query<{ slug: string }>('select slug from projects where $1 = any(subcategories) order by slug', [id])).map(row => row.slug);
-  const ids = categories.find(({ id }) => id === 'decisions')!.subcategories.map(({ id }) => id);
-  expect(Object.fromEntries(await Promise.all(ids.map(async id => [id, await slugs(id)])))).toEqual({
+  expect(await slugsIn('decisions')).toEqual({
     consultations: ['banlegis-curitiba-capiban', 'brasil-participativo', 'colab', 'participe', 'portal-e-cidadania', 'votenaweb'],
     budget: ['consulta-popular-rs', 'orcamento-participativo-digital-do-piaui', 'participe'],
     campaigns: ['bonde', 'change-org-brasil', 'meu-rio', 'mudamos'],
     community: ['empurrando-juntas', 'instituto-cidade-democratica'],
   });
   expect(await database.query("select slug from projects where 'decisions' in (category, second_category)")).toHaveLength(14);
+});
+
+test('the fact-check category has three subcategories, each with its own projects', async () => {
+  expect(await slugsIn('fact-check')).toEqual({
+    news: ['agencia-lupa', 'boatos-org', 'comprova', 'e-farsas', 'fatima', 'fato-ou-boato', 'fato-ou-fake'],
+    circulating: ['monitor-de-whatsapp', 'pegabot', 'radar-aos-fatos'],
+    protection: ['agencia-lupa', 'ctrl-x', 'lupa-mundi'],
+  });
+});
+
+test('crowdfunding is a way of helping people', async () => {
+  expect((await slugsIn('care')).help).toEqual(expect.arrayContaining(['vakinha', 'voaa']));
+  expect(await database.query("select slug from projects where slug in ('vakinha', 'voaa') and 'rights' in (category, second_category)")).toEqual([]);
 });
 
 test('every project has a place for the filter', async () => {

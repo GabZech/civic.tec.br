@@ -14,6 +14,7 @@ Primeira parte do épico 1: subcategorias em todas as categorias e os 133 primei
 - Filtros do protótipo: lugar, formato, quem fez e "Só projetos ativos". "Remover filtros" limpa também o assunto.
 - A pergunta e o assunto escolhido usam a cor da categoria. O texto da caixa escolhida é sempre branco. A contagem é só o número, à direita.
 - "Participar de decisões" passa de seis para quatro assuntos (`006`): leis e consultas viram um só, e "Falar com quem governa" sai.
+- "Verificar informações" passa de cinco para três assuntos, e Vakinha e Voaa vão para "Ajudar pessoas e animais" (`007`).
 - Fora desta mudança: busca, formulário, fila de aprovação e agentes.
 
 ## Partes
@@ -26,8 +27,6 @@ Primeira parte do épico 1: subcategorias em todas as categorias e os 133 primei
 ## Próximo passo
 
 Quem mantém o mapa confere, na cópia de teste, os projetos de cada subcategoria.
-
-Para decidir: os projetos de doação e vaquinha estão em "Entender direitos e acessar serviços" e talvez devam ir para "Contribuir para o lugar onde vive".
 
 Se a conferência mudar projetos, crie uma migração nova: a cópia de teste não roda de novo as migrações já aplicadas.
 

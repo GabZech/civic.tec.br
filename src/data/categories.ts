@@ -54,10 +54,8 @@ export const categories: Category[] = [
   {
     id: 'fact-check', name: 'Verificar informações', verb: 'verificar', question: KNOW,
     subcategories: [
-      { id: 'news', name: 'Se uma notícia é verdade', hint: 'Checagens e robôs que respondem' },
-      { id: 'election-claims', name: 'Se o que dizem da eleição é verdade', hint: 'Urnas, candidatos e votação' },
-      { id: 'authenticity', name: 'Se uma conta, foto ou vídeo é real', hint: 'Robôs, montagens e IA' },
-      { id: 'circulating', name: 'O que está circulando nas redes', hint: 'Conteúdos mais compartilhados' },
+      { id: 'news', name: 'Se uma informação ou notícia é verdade', hint: 'Checagens, inclusive sobre eleições' },
+      { id: 'circulating', name: 'O que está circulando nas redes', hint: 'Conteúdos mais compartilhados e robôs' },
       { id: 'protection', name: 'Como se proteger da desinformação', hint: 'Educação e leis' },
     ],
   },
