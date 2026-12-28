@@ -27,7 +27,7 @@ while (args.length) {
 
 (async () => {
   const browser = await chromium.launch();
-  const giveUp = setTimeout(() => { console.log('GAVE UP after 75 seconds'); process.exit(2); }, 75_000);
+  const giveUp = setTimeout(() => { console.log('GAVE UP after 3 minutes'); process.exit(2); }, 180_000);
   try {
     const context = await browser.newContext({ locale: 'pt-BR', timezoneId: 'America/Sao_Paulo', viewport: { width: 1280, height: 900 } });
     let page = await context.newPage();

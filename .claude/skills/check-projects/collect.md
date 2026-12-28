@@ -7,7 +7,7 @@ When proof is missing, answer `unknown`: that is a useful result, and a guess is
 
 `node scripts/check-projects/visit.cjs <address>` opens a real browser and prints the text, links and newest years, and saves a screenshot. Run it with `--help` for clicks and typing. Look at the screenshots: broken maps, empty charts and parked domains are often invisible in the text.
 
-A failure may be temporary or caused by this network. Repeat it later in the session and look for independent proof before calling it permanent.
+Charts and maps can take over a minute: before calling one empty, look again with a longer `--wait`. A failure may be temporary or caused by this network. Repeat it later in the session and look for independent proof before calling it permanent.
 
 ## Questions
 
