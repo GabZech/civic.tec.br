@@ -368,6 +368,7 @@ h1 {
 }
 
 .chips .active { background: #d9f0dc; color: #14532d; }
+.chips .outdated { background: #ffdcc2; color: #6b2f00; }
 .chips .unverified { background: #fff0bf; color: #5c4400; }
 .chips .inactive { background: #3a4263; color: #ffffff; }
 

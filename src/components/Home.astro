@@ -18,7 +18,7 @@ const description = 'Um mapa aberto da tecnologia cívica no Brasil: ferramentas
 // "participar" comes first because it also reads well when the words do not change.
 const verbs = [...categories].sort((a, b) => Number(b.verb === 'participar') - Number(a.verb === 'participar'));
 
-const order = { active: 0, unverified: 1, inactive: 2 };
+const order = { active: 0, outdated: 1, unverified: 2, inactive: 3 };
 const projects = (await listProjects()).sort((a, b) => order[a.status] - order[b.status] || a.name.localeCompare(b.name, 'pt-BR'));
 const count = (subcategory: Subcategory) => projects.filter(project => project.subcategories.includes(subcategory.id)).length;
 const shown = new Set(projects.filter(project => open

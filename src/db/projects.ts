@@ -21,9 +21,9 @@ export interface Project {
   maker: string;
   maker_type: string;
   maker_group: string;
-  status: 'active' | 'unverified' | 'inactive';
+  status: 'active' | 'outdated' | 'unverified' | 'inactive';
   last_activity: string;
-  /** Why an inactive project ended. */
+  /** What stopped in an outdated project, or why an inactive one ended. */
   ending: string;
   has_icon: boolean;
 }
