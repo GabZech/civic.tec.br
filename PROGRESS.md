@@ -16,4 +16,4 @@ Depois do aceite, atualizar `docs/vision/screens.md`, `docs/technical/ui-guideli
 
 ## Próximo passo
 
-Teste que falha e a mudança.
+A mudança está pronta e os testes passam. Falta quem mantém o mapa testar em um pull request em rascunho (só abrir se pedirem) e aceitar.
