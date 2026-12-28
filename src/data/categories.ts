@@ -66,19 +66,18 @@ export const categories: Category[] = [
       { id: 'my-rights', name: 'Saber quais são os meus direitos', hint: 'Trabalho, leis e internet' },
       { id: 'public-services', name: 'Usar um serviço do governo', hint: 'Documentos, benefícios e prefeitura' },
       { id: 'complaints', name: 'Reclamar ou pedir uma informação', hint: 'Empresas e órgãos públicos' },
-      { id: 'nearby', name: 'Encontrar um serviço perto de mim', hint: 'Saúde, escola, ônibus e reciclagem' },
       { id: 'accessibility', name: 'Encontrar acessibilidade e acolhimento', hint: 'Libras e comunidade LGBTI+' },
     ],
   },
   {
-    id: 'region', name: 'Monitorar sua região', verb: 'monitorar', question: KNOW,
+    id: 'region', name: 'Conhecer e monitorar sua região', verb: 'monitorar', question: KNOW,
     subcategories: [
       { id: 'safety', name: 'Se a região é segura', hint: 'Tiroteios, roubos e assédio' },
       { id: 'water', name: 'Se vai alagar ou faltar água', hint: 'Chuva, rios e abastecimento' },
       { id: 'air-forests', name: 'Como estão o ar e as florestas', hint: 'Fumaça, queimadas e desmatamento' },
       { id: 'health', name: 'O que pode afetar a minha saúde', hint: 'Dengue, praias e poluição' },
       { id: 'getting-around', name: 'Como me locomover', hint: 'Ônibus, bicicleta e trânsito' },
-      { id: 'neighbourhood', name: 'Como é a vida no meu bairro', hint: 'Território e desigualdade' },
+      { id: 'nearby', name: 'O que existe perto de mim', hint: 'Escolas, saúde, reciclagem e dados do bairro' },
     ],
   },
   {
@@ -86,7 +85,6 @@ export const categories: Category[] = [
     subcategories: [
       { id: 'report-problem', name: 'Avisar de um problema na rua', hint: 'Buracos, iluminação e água' },
       { id: 'risk-alerts', name: 'Alertar sobre um risco', hint: 'Crimes, assédio, queimadas e enchentes' },
-      { id: 'recycling', name: 'Reciclar e descartar', hint: 'Pontos de coleta e catadores' },
       { id: 'nature', name: 'Registrar plantas e animais', hint: 'Fotos e sons para a ciência' },
       { id: 'help', name: 'Ajudar pessoas e animais', hint: 'Doações, adoção e animais perdidos' },
       { id: 'city-map', name: 'Completar o mapa da cidade', hint: 'Ruas, ciclovias e lugares acolhedores' },

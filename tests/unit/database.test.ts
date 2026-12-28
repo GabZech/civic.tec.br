@@ -52,9 +52,23 @@ test('the fact-check category has three subcategories, each with its own project
   });
 });
 
-test('crowdfunding is a way of helping people', async () => {
-  expect((await slugsIn('care')).help).toEqual(expect.arrayContaining(['vakinha', 'voaa']));
-  expect(await database.query("select slug from projects where slug in ('vakinha', 'voaa') and 'rights' in (category, second_category)")).toEqual([]);
+test('the region category is where a visitor finds out what is around', async () => {
+  const region = await slugsIn('region');
+  expect(Object.keys(region)).toEqual(['safety', 'water', 'air-forests', 'health', 'getting-around', 'nearby']);
+  expect(region['getting-around']).toEqual(['ciclomapa', 'cittamobi', 'cor-rio']);
+  expect(region.nearby).toEqual(['cataki', 'cidades-sustentaveis', 'ecycle-postos', 'geosampa', 'mapa-da-desigualdade', 'mapas-sociais-do-df', 'qedu', 'rota-da-reciclagem']);
+});
+
+test('the care category only has projects in which people do something', async () => {
+  const care = await slugsIn('care');
+  expect(Object.keys(care)).toEqual(['report-problem', 'risk-alerts', 'nature', 'help', 'city-map']);
+  expect(care.help).toEqual(['cataki', 'local-patas', 'para-quem-doar', 'pataachada', 'vakinha', 'voaa']);
+  expect(await database.query("select slug from projects where 'care' in (category, second_category) and slug in ('ciclomapa', 'ecycle-postos', 'rota-da-reciclagem')")).toEqual([]);
+});
+
+test('the rights category no longer has what is only nearby', async () => {
+  expect(Object.keys(await slugsIn('rights'))).toEqual(['violence', 'my-rights', 'public-services', 'complaints', 'accessibility']);
+  expect(await database.query("select slug from projects where 'rights' in (category, second_category)")).toHaveLength(17);
 });
 
 test('every project has a place for the filter', async () => {
