@@ -1,34 +1,29 @@
 # Telas
 
-Como devem funcionar as três telas principais. Um protótipo com elas foi aprovado em 27/12/2026, mas **ainda não foram construídas nem testadas com usuários**. O visual está no [guia visual](../technical/ui-guidelines.md).
+Como devem funcionar as três telas principais. As duas primeiras já estão no site; **o formulário ainda não foi construído**. Nenhuma foi testada com usuários. O visual está no [guia visual](../technical/ui-guidelines.md).
 
 ## Explorar uma categoria
 
-Tocar em uma categoria não abre outra página: as outras somem, aparece acima dela o link "Ver todas as categorias", discreto e com uma seta de voltar em pixels, e os projetos surgem logo abaixo. Isso serve a quem tem uma curiosidade, mas não sabe o que procura. Os projetos já aparecem, misturando os assuntos, e a pergunta "O que você quer saber?" ajuda a reduzir a lista. O endereço guarda a categoria, o assunto e os filtros, para não se perderem ao recarregar.
+Tocar em uma categoria não abre outra página: as outras somem, aparece acima dela o link "Ver todas as categorias", discreto e com uma seta de voltar em pixels, e os projetos surgem logo abaixo. Isso serve a quem tem uma curiosidade, mas não sabe o que procura. Os projetos já aparecem, misturando os assuntos, e uma pergunta, como "O que você quer saber?", ajuda a reduzir a lista. A lista começa com 12 projetos, os ativos primeiro, e "Mostrar mais" traz os próximos. O endereço guarda a categoria, o assunto e os filtros, para não se perderem ao recarregar.
 
-Os filtros ficam sempre à vista, depois dos assuntos e menores que eles: lugar, formato, quem fez e "Só projetos ativos". Não há filtro de tema, porque os assuntos já fazem esse papel. Lugar não é o foco, porque estado é uma ideia distante para a maioria das pessoas: elas pensam em soluções gerais ou bem próximas. Cada filtro lista só as opções que ainda levam a algum projeto, de acordo com o assunto e os outros filtros escolhidos. O assunto tem prioridade: ao trocá-lo, um filtro que deixaria a lista vazia volta para "Todos". Um filtro some quando não ajudaria a reduzir a lista da categoria.
+A pergunta e o assunto escolhido usam a cor da categoria. Cada assunto mostra quantos projetos tem, só com o número, à direita.
+
+Os filtros ficam sempre à vista, depois dos assuntos e menores que eles: lugar, formato, quem fez e "Só projetos ativos". Não há filtro de tema, porque os assuntos já fazem esse papel. Lugar não é o foco, porque estado é uma ideia distante para a maioria das pessoas: elas pensam em soluções gerais ou bem próximas. Cada filtro lista só as opções que ainda levam a algum projeto, de acordo com o assunto e os outros filtros escolhidos. O assunto tem prioridade: ao trocá-lo, um filtro que deixaria a lista vazia volta para "Todos". Um filtro some quando não ajudaria a reduzir a lista da categoria. "Remover filtros" limpa os filtros e também o assunto.
 
 A base tem formatos e autores descritos com muitas palavras diferentes, então os filtros usam grupos maiores:
 
 - **Formato:** site ou plataforma, aplicativo, mapa, painel ou indicadores, dados ou código aberto, robô, acervo ou wiki, rede social ou fórum. Um projeto pode ter mais de um, e "site ou plataforma" reúne mais da metade da base inicial.
 - **Quem fez:** pessoas e comunidades, organizações sociais, imprensa, empresas, universidades e pesquisa, poder público, autoria a conferir.
 
-Só "Acompanhar política e governo" já tem assuntos definidos, e um projeto pode estar em mais de um:
+Os assuntos de cada categoria estão na [taxonomia](taxonomy.md#subcategorias). Um projeto pode estar em mais de um.
 
-- **O que os políticos fazem**
-- **Para onde vai o dinheiro**
-- **O que muda nas leis**
-- **O que acontece na minha cidade**
-- **Como andam saúde, educação e ambiente**
-- **Investigar por conta própria**
-
-**Cada projeto** mostra o ícone oficial ou a primeira letra do nome, quem fez, a descrição e três etiquetas: o tema, com um ponto na cor da categoria principal, o lugar e a situação. Sem o nome de quem fez, aparece o tipo de responsável ou "Autoria a conferir".
+**Cada projeto** mostra o ícone oficial ou a primeira letra do nome, quem fez, a descrição e duas etiquetas: o lugar e a situação. Sem o nome de quem fez, aparece o tipo de responsável ou "Autoria a conferir".
 
 ## Ver um projeto
 
 Tocar em um projeto abre um painel sobre a lista, para ninguém perder o lugar em que estava. Ele fecha no X, com Esc, tocando fora ou com o botão voltar do navegador. Fica sempre no centro da tela, no celular e no computador.
 
-- **Mostra:** situação, o que faz, por que importa, quem fez, onde, categorias, cada uma em uma caixa, tema, formato e último sinal de atividade, com a data antes do que ela significa.
+- **Mostra:** situação, o que faz, por que importa, quem fez, onde, categorias, cada uma em uma caixa, formato e último sinal de atividade, com a data antes do que ela significa.
 - **Por que importa?:** uma ou duas frases sobre como aquele tipo de ferramenta ajuda a participar da vida pública. Os textos não elogiam os projetos, porque [endossar não é um objetivo](proposition.md#-o-que-não-é-objetivo).
 - **Avisos:** um texto em amarelo explica quando o projeto acabou, não foi verificado ou perdeu o endereço.
 - **Botões:** o principal, em amarelo claro e à direita, leva ao site do projeto; "Sugerir mudança" abre o [formulário](#adicionar-um-projeto-ou-sugerir-uma-mudança). Quando só conhecemos uma página que fala do projeto, o botão diz "Ler sobre o projeto". Quando o endereço não serve mais, não há botão.
@@ -38,7 +33,7 @@ Tocar em um projeto abre um painel sobre a lista, para ninguém perder o lugar e
 
 Os dois casos usam o mesmo formulário, em um painel igual ao dos projetos e sem pedir uma conta.
 
-- **Adicionar projeto:** pede o link, o nome, o que ele faz e onde funciona. "Por que importa?", categoria e e-mail são opcionais, e a categoria começa em "Não sei". Quem fez, tema e formato não são perguntados, então ficam para a triagem.
+- **Adicionar projeto:** pede o link, o nome, o que ele faz e onde funciona. "Por que importa?", categoria e e-mail são opcionais, e a categoria começa em "Não sei". Quem fez e formato não são perguntados, então ficam para a triagem.
 - **Destino de cada informação:** cada campo diz onde o texto vai aparecer no site, ou avisa que só quem avalia o envio vai ver.
 - **Limite de 140 caracteres:** vale para o resumo e para "Por que importa?". A tela conta os caracteres e deixa passar do limite enquanto a pessoa escreve, mas não envia.
 - **Por que importa?:** se ficar em branco e o projeto for aprovado, um texto será gerado por IA, e o formulário avisa isso.

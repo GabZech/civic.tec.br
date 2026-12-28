@@ -15,6 +15,19 @@ Como os projetos são organizados no mapa. As categorias partem do que a pessoa 
 
 Os exemplos ilustram a categoria e não garantem que o projeto entre no mapa.
 
+## Subcategorias
+
+Cada categoria se divide em assuntos, que respondem à pergunta feita ao abri-la, como "O que você quer saber?". Um projeto pode estar em vários assuntos das suas categorias, ou em nenhum.
+
+- **Acompanhar política e governo:** O que os políticos fazem; Para onde vai o dinheiro; O que muda nas leis; O que acontece na minha cidade; Como andam saúde, educação e ambiente; Investigar por conta própria.
+- **Participar de decisões:** Opinar sobre leis e planos do governo; Decidir como gastar o dinheiro público; Apoiar ou criar uma campanha; Ouvir a minha comunidade.
+- **Escolher em quem votar:** Quem são os candidatos; Que candidato pensa como eu; Quem financia cada candidato; O que já fez quem tenta se reeleger; Como funciona a eleição.
+- **Verificar informações:** Se uma informação ou notícia é verdade; O que está circulando nas redes; Como se proteger da desinformação.
+- **Entender direitos e buscar ajuda:** Buscar ajuda contra a violência; Saber quais são os meus direitos; Usar um serviço do governo; Reclamar ou pedir uma informação; Encontrar acessibilidade e acolhimento.
+- **Conhecer e monitorar sua região:** Se a região é segura; Se vai alagar ou faltar água; Como estão o ar e as florestas; O que pode afetar a minha saúde; Como me locomover; O que existe perto de mim.
+- **Contribuir para o lugar onde vive:** Avisar de um problema na rua; Alertar sobre um risco; Registrar plantas e animais; Ajudar pessoas e animais; Completar o mapa da cidade.
+- **Preservar cultura e história:** A história da minha cidade; Histórias de vida; Ditadura e lutas sociais; Favelas, periferias e povos indígenas; Natureza e parques; Guardar uma memória.
+
 ## Como escolher a categoria
 
 **Vale o motivo principal do projeto,** não os casos menores que ele também atende. Cada projeto tem uma categoria principal e, só quando necessário, uma segunda. Ele aparece nas duas.
@@ -34,14 +47,13 @@ Informações separadas da categoria, que podem ser combinadas com ela:
 
 - **Lugar:** o país todo, um ou mais estados, um ou mais municípios, ou uma região, como a Amazônia. Um projeto municipal também aparece no estado dele.
 - **Situação:** ativo ou inativo, seguindo os [critérios da proposta](proposition.md#o-que-entra-no-mapa).
-- **Tema:** o assunto, por exemplo saúde, ambiente ou transporte. Ele não é um filtro: aparece como assuntos para explorar dentro da categoria.
 - **Formato:** por exemplo site, aplicativo, robô ou base de dados.
 - **Quem está por trás:** por exemplo pessoa, organização, universidade, empresa ou governo.
 
-**As opções de tema, formato e quem está por trás ainda não estão decididas.** As [telas aprovadas](screens.md#explorar-uma-categoria) usam grupos provisórios para formato e quem fez. Falta [revisar temas e formatos](../roadmap.md#️-questões-em-aberto); as opções que aparecem aqui são só exemplos.
+**As opções de formato e quem está por trás ainda não estão decididas, e os temas saíram do site.** As [telas aprovadas](screens.md#explorar-uma-categoria) usam grupos provisórios para formato e quem fez. Falta [revisar temas e formatos](../roadmap.md#️-questões-em-aberto); as opções que aparecem aqui são só exemplos.
 
 ## ⚠️ Limites conhecidos
 
 **A lista foi testada só por leitura.** Uma primeira versão foi aplicada a 48 projetos brasileiros e 236 de um mapa argentino, a partir de descrições curtas, e ajustada depois. Nenhum usuário testou os nomes.
 
-**Alguns projetos ainda se encaixam mal:** indicadores gerais, como inflação e emprego, e iniciativas de solidariedade ou de animais perdidos. As categorias podem mudar com o tempo, e subcategorias só surgem se uma delas ficar cheia demais para navegar.
+**Alguns projetos ainda se encaixam mal:** indicadores gerais, como inflação e emprego, e iniciativas de solidariedade ou de animais perdidos. As categorias e as subcategorias podem mudar com o tempo.

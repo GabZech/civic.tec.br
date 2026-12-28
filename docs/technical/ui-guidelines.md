@@ -1,6 +1,6 @@
 # Guia visual
 
-O visual aprovado, como está no site. O funcionamento das próximas telas está em [Telas](../vision/screens.md). As regras valem para toda tela nova; mudar uma delas exige a aprovação de quem mantém o mapa.
+O visual aprovado, como está no site. O funcionamento das telas está em [Telas](../vision/screens.md). As regras valem para toda tela nova; mudar uma delas exige a aprovação de quem mantém o mapa.
 
 ## 🎯 Ideia
 
@@ -42,8 +42,9 @@ Cada categoria tem uma cor e um ícone. A cor nunca é a única pista.
 
 - **Mapa:** pixels grandes, cores do relevo, contorno de areia e bandeirinhas com o ícone da categoria. No celular, ele é pequeno, para que as categorias apareçam logo.
 - **Título da página inicial:** a última palavra troca a cada 3 segundos, um verbo por categoria. Um toque pausa a troca, e ela fica parada para quem desativou animações.
-- **Cartão de projeto:** ícone oficial ou primeira letra, nome, quem fez, resumo e etiquetas de tema, lugar e situação. O cartão inteiro é clicável.
+- **Cartão de projeto:** ícone oficial ou primeira letra, nome, quem fez, resumo e etiquetas de lugar e situação. O cartão inteiro é clicável.
 - **Projeto:** situação, resumo, "Por que importa?" em uma caixa azul-clara, lista de informações e, no fim, "Sugerir mudança" à esquerda e "Abrir o site" à direita.
+- **Assunto de uma categoria:** nome, descrição curta e número de projetos à direita. O escolhido fica com o fundo na cor da categoria e o texto sempre branco. A pergunta acima deles usa a mesma cor.
 - **Botões:** pelo menos 44 pixels de altura, com contorno escuro.
 
 ## Regras para o código
