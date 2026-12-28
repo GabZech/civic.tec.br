@@ -38,7 +38,8 @@ Só precisa ser feita uma vez.
 ## Publicar e desfazer
 
 - **Publicar:** o merge na `main` faz a Vercel atualizar o banco e publicar o site. Se a montagem falhar, a versão anterior continua no ar.
-- **Desfazer:** na Vercel, em Deployments, use Instant Rollback para voltar à versão anterior. Depois, reverta o pull request no GitHub. O banco não volta atrás sozinho.
+- **Desfazer:** o agente que fez o merge confere o site e, se a mudança o quebrou, publica sozinho um pull request que a desfaz. Se o problema aparecer depois, basta pedir a um agente para arrumar. O banco não volta atrás sozinho.
+- **Sem um agente por perto:** na Vercel, em Deployments, o Instant Rollback volta à versão anterior. **⚠️ Depois dele, a Vercel para de publicar os merges** até alguém usar Promote em uma publicação nova.
 
 ## Conferir o site
 
