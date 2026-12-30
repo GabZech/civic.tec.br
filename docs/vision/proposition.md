@@ -29,14 +29,33 @@ Quem não tem conhecimento técnico deve se sentir tão à vontade no site quant
 
 No site, cada projeto do mapa é chamado de **ferramenta**, para deixar claro que o mapa reúne o que as pessoas podem usar. Nestes documentos, "projeto" e "ferramenta" são a mesma coisa.
 
-Um projeto entra quando cumpre as quatro condições:
+Um projeto entra quando cumpre as cinco condições:
 
-- **É para cidadãos:** foi feito para eles usarem, não para o trabalho de governos e gestores públicos.
+- **Serve à vida pública:** ajuda a participar de decisões, fiscalizar o poder, entender direitos ou resolver um problema coletivo. Um aplicativo de previsão do tempo ou de enquetes de entretenimento não entra.
+- **É para cidadãos:** foi feito para eles usarem, não para o trabalho de governos e gestores públicos. Não precisa servir a todos: ferramentas para um grupo relevante de cidadãos, como quem cria projetos, pesquisa ou cuida de um acervo, também entram. Ex.: Tainacan, Eleições.dev.
 - **Trata do Brasil:** do país todo ou de um lugar específico.
 - **É uma ferramenta digital:** dá para usar ou consultar, como um site, aplicativo, robô ou base de dados. Não precisa ser interativa: um site para ler, com informação útil, e um manual também são ferramentas. O que não entra é o site que só apresenta uma iniciativa, como o de uma organização ou de um museu físico.
-- **É acessível:** qualquer pessoa pode usá-lo, mesmo que o projeto peça a criação de uma conta.
+- **É acessível:** qualquer pessoa pode usá-lo. Pedir uma conta não é problema quando qualquer um pode criá-la. Não entra o que só abre para um grupo restrito, como os associados ou funcionários de uma organização.
 
 Uma organização não entra sozinha: ela aparece como responsável pelos projetos que criou. Nenhum projeto fica de fora por ser simples, feito com IA, de código fechado ou de autoria desconhecida.
+
+### Casos que geram dúvida
+
+- **Partidos e candidatos:** uma ferramenta feita para promover um partido ou um candidato não entra, porque o mapa não endossa nenhum. Uma ferramenta dedicada a uma causa entra, e também a que compara candidatos ou partidos.
+- **Vaquinhas e doações:** entram quando o foco é uma causa coletiva, e não necessidades pessoais. As que já estavam no mapa em dezembro de 2026 continuam.
+- **Notícias:** entra um site dedicado a um tema da vida pública, como o De Olho nos Ruralistas. Um jornal geral ou uma reportagem isolada não entra.
+- **Redes sociais e mensagens:** um perfil em rede social ou um grupo de WhatsApp não entra.
+
+Na dúvida, a análise automática não descarta o projeto: explica o motivo e deixa a decisão para quem mantém o mapa.
+
+### O que conta como um projeto
+
+- **Mesma função em formatos diferentes:** um site e o aplicativo dele são um só projeto.
+- **Funções diferentes do mesmo responsável:** são projetos separados, como o MapBiomas Alerta e a plataforma MapBiomas.
+- **Parte de um site maior:** só entra sozinha se tiver endereço próprio e servir para algo diferente do resto.
+- **Mesma plataforma em várias cidades:** é um só projeto. Uma versão local entra separada quando tem responsável e conteúdo próprios.
+
+### Situação de cada projeto
 
 **Projetos inativos continuam no mapa, com um aviso claro.** Os ativos aparecem primeiro, para que ninguém perca tempo com algo que não funciona, mas ainda é possível aprender com o que já foi tentado. Um projeto é inativo em dois casos:
 
