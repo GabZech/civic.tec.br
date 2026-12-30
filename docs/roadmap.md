@@ -26,13 +26,14 @@ O problema, o público, os limites, as partes do projeto e o visual já estão d
 
 ### 🎯 Próximas funcionalidades
 
-O MVP tem cinco partes, nesta ordem, detalhadas nos [épicos](vision/epics.md):
+O MVP tem seis partes, nesta ordem, detalhadas nos [épicos](vision/epics.md):
 
-- [ ] **Abastecer o mapa:** reunir e publicar os projetos que já existem. Os 121 primeiros já estão no mapa; faltam a aprovação em lotes, a correção e a retirada
-- [ ] **Encontrar um projeto:** navegar, buscar e ver a página de cada um. Navegar e filtrar já funcionam; falta a busca, a presença no Google e a medição do uso
+- [x] **Abastecer o mapa:** reunir e publicar os projetos que já existem. Os 121 primeiros já estão no mapa
+- [ ] **Encontrar um projeto:** navegar, buscar e ver a página de cada um. Navegar e filtrar já funcionam; falta a busca
+- [ ] **Receber, analisar e aprovar projetos e mudanças:** o caminho completo do que as pessoas enviam, sem criar uma conta, até a decisão, inclusive em lotes. Também cobre a correção e a retirada. O primeiro passo é definir o que é uma ferramenta e o que conta como uma
+- [ ] **Manter o mapa em dia:** busca semanal por projetos novos e verificação dos publicados
 - [ ] **Consultar por agentes de IA:** ler todas as informações do mapa
-- [ ] **Adicionar um projeto ou sugerir uma mudança:** sem criar uma conta
-- [ ] **Manter o mapa em dia:** busca e verificação semanais. O primeiro passo é definir o que é uma ferramenta e o que conta como uma
+- [ ] **Aparecer no Google e medir o uso:** ser encontrado por quem busca na internet e saber se o mapa está sendo útil, desde o dia do lançamento
 
 ### ⚠️ Questões em aberto
 
@@ -67,20 +68,25 @@ O MVP tem cinco partes, nesta ordem, detalhadas nos [épicos](vision/epics.md):
 - Voltar ao mapa é mesmo sinal de sucesso? Uma pessoa pode encontrar o que queria, gostar e nunca voltar.
 - O que é preciso para o site aparecer no Google em buscas como "civic tech" e "mapa civic tech"? Isso influencia as escolhas de arquitetura.
 - Como agentes de IA encontram o mapa e consultam todas as suas informações com facilidade, para usá-lo como fonte quando alguém pede projetos sobre um tema?
-- Como aprovar muitos projetos novos com uma baixa carga horária semanal, principalmente na carga inicial? A aprovação será em uma área protegida do site, pensada para o celular e a qualquer momento, com avisos no Telegram. Falta decidir como aprovar em lotes.
+- Como aprovar muitos projetos novos com uma baixa carga horária semanal? A aprovação será em uma área protegida do site, pensada para o celular e a qualquer momento, com avisos no Telegram. Falta decidir como aprovar em lotes.
 
-**Para abastecer o mapa**
+**Para receber e aprovar projetos e mudanças**
 
-O que o primeiro épico ainda precisa preparar ou provar:
+O que o épico 3 ainda precisa preparar ou provar:
 
 - A estrutura definitiva de um projeto no banco. A atual já cobre segunda categoria, assuntos, vários lugares e formatos, mas não o histórico de mudanças nem os envios.
-- Como os agentes entregam propostas ao site com segurança, sem permissão para publicar, e o tamanho máximo de cada lote.
-- Se a assinatura do Claude dá conta das buscas periódicas, dentro do limite de uso.
 - A fila de aprovação na área de revisão, com histórico para desfazer mudanças, e os avisos no Telegram.
 - A atualização das cópias prontas logo que uma mudança é aprovada, sem esperar uma publicação.
 - Como ver a área de revisão nas cópias de teste, onde o login do GitHub não funciona.
 - O que as cópias de teste podem conter quando o banco guardar e-mails, porque elas partem de uma cópia do banco real.
 - A cópia aberta dos projetos publicados no repositório, sem dados pessoais.
+
+**Para manter o mapa em dia**
+
+O que o épico 4 ainda precisa preparar ou provar:
+
+- Como os agentes entregam propostas ao site com segurança, sem permissão para publicar, e o tamanho máximo de cada lote.
+- Se a assinatura do Claude dá conta das buscas periódicas, dentro do limite de uso.
 
 **Antes do lançamento**
 
