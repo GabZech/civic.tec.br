@@ -10,6 +10,7 @@ const categories = [project.category, project.second_category].filter(id => id !
   class="card" hidden={hidden}
   data-categories={categories.join('|')} data-subcategories={project.subcategories.join('|')}
   data-places={project.places.join('|')} data-formats={project.formats.join('|')} data-maker={project.maker_group} data-status={project.status}
+  data-format={project.format} data-why={project.why_it_matters}
 >
   <div class="card-header">
     <ProjectLogo project={project} loading="lazy" />

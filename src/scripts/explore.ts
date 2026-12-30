@@ -1,11 +1,16 @@
 // Opens categories, filters and projects on the home page. The address always says what is open:
-// /categorias/<category>/<subcategory>?lugar=…&formato=…&quem=…&inativas=1&mostrar=24, or /ferramentas/<slug> over the list.
+// /categorias/<category>/<subcategory>?lugar=…&formato=…&quem=…&inativas=1&mostrar=24, /busca?q=<words> with the same
+// filters, or /ferramentas/<slug> over the list.
 import { statusName } from '../data/categories.ts';
 import { nearness, type Location } from '../lib/nearby.ts';
-import { pageTitle, WHOLE_CATEGORY } from '../lib/titles.ts';
+import { createSearch, type Found, type Searchable } from '../lib/search.ts';
+import { pageTitle, searchTitle, WHOLE_CATEGORY } from '../lib/titles.ts';
 import { playScene, reveal, stopMotion } from './motion.ts';
 
 const PAGE_SIZE = 12;
+const FEW = 4; // with fewer results, filters are no help
+const MOST_SUBJECTS = 4;
+const SEARCH_PATH = '/busca';
 const find = <T extends HTMLElement>(selector: string) => document.querySelector<T>(selector)!;
 const findAll = <T extends HTMLElement>(selector: string) => [...document.querySelectorAll<T>(selector)];
 
@@ -18,6 +23,9 @@ const withInactive = find<HTMLInputElement>('#with-inactive');
 const clearButton = find('#clear');
 const moreButton = find('#more');
 const resultsTitle = find('#results-title');
+const searchForm = find<HTMLFormElement>('.search');
+const searchField = find<HTMLInputElement>('.search input');
+const results = find('#results');
 const panel = find<HTMLDialogElement>('#project');
 
 // Format and maker keep their options as the server wrote them. Places are gathered from the projects.
@@ -26,6 +34,9 @@ const allOptions = new Map(selects.map(select => [select, [...select.options]]))
 
 let category: HTMLAnchorElement | undefined;
 let subcategory: HTMLAnchorElement | undefined;
+let query = ''; // a search and a category are never open together
+let found: Found<SearchCard> | undefined;
+let pool = cards; // what can be listed, in the order it is listed
 let limit = PAGE_SIZE;
 let listAddress: string | undefined; // what the list was last drawn from, while a project may be open over it
 let wantedProject = ''; // the answer for a project closed in the meantime is ignored
@@ -40,7 +51,7 @@ const matches = (card: HTMLElement, except?: HTMLSelectElement) =>
   matchesAnyStatus(card, except) && (withInactive.checked || isActive(card));
 
 const matchesAnyStatus = (card: HTMLElement, except?: HTMLSelectElement) =>
-  list(card, 'categories').includes(category!.dataset.category!)
+  (!category || list(card, 'categories').includes(category.dataset.category!))
   && (!subcategory || list(card, 'subcategories').includes(subcategory.dataset.subcategory!))
   && selects.every(select => select === except || !select.value || valuesOf(card, select).includes(select.value));
 
@@ -59,7 +70,7 @@ function placeOptions(found: Set<string>) {
 /** Lists only the options that still lead to a project, given the subcategory and the other filters. */
 function fillOptions(select: HTMLSelectElement) {
   const { value } = select;
-  const found = new Set(cards.filter(card => matches(card, select)).flatMap(card => valuesOf(card, select)));
+  const found = new Set(pool.filter(card => matches(card, select)).flatMap(card => valuesOf(card, select)));
   select.replaceChildren(...(select === placeSelect
     ? placeOptions(found)
     : allOptions.get(select)!.filter(option => !option.value || found.has(option.value))));
@@ -69,13 +80,13 @@ function fillOptions(select: HTMLSelectElement) {
 
 function resetFilters() {
   for (const select of selects) select.value = '';
-  withInactive.checked = false;
+  withInactive.checked = Boolean(query); // a search looks everywhere, unless asked not to
 }
 
 /** The subcategory wins over the filters: those that would leave the list empty go back to "Todos", and without an active project it shows the others. */
 function useFilters(wanted: string[], inactive: boolean) {
   resetFilters();
-  withInactive.checked = inactive || !cards.some(card => matches(card));
+  withInactive.checked = inactive || !pool.some(card => matches(card));
   selects.forEach((select, index) => {
     fillOptions(select);
     select.value = wanted[index] ?? '';
@@ -84,22 +95,77 @@ function useFilters(wanted: string[], inactive: boolean) {
 }
 
 function draw() {
-  const found = cards.filter(card => matches(card));
+  const listed = pool.filter(card => matches(card));
   selects.forEach(fillOptions);
-  const either = cards.filter(card => matchesAnyStatus(card));
+  const either = pool.filter(card => matchesAnyStatus(card));
   withInactive.disabled = !either.some(isActive) || either.every(isActive); // it would empty the list, or change nothing
   for (const card of cards) card.hidden = true;
-  for (const card of found.slice(0, limit)) card.hidden = false;
+  for (const card of listed.slice(0, limit)) card.hidden = false;
   for (const link of subcategories) {
     if (link === subcategory) link.setAttribute('aria-current', 'true');
     else link.removeAttribute('aria-current');
     link.querySelector('.count')!.firstChild!.textContent = String(cards.filter(card =>
       list(card, 'subcategories').includes(link.dataset.subcategory!) && (withInactive.checked || isActive(card))).length);
   }
-  resultsTitle.textContent = nameOf(subcategory) ?? WHOLE_CATEGORY;
-  find('#total').textContent = String(found.length);
-  clearButton.hidden = !subcategory && !withInactive.checked && selects.every(select => !select.value);
-  moreButton.hidden = found.length <= limit;
+  resultsTitle.textContent = query ? `Resultados para “${found!.corrected ?? query}”` : nameOf(subcategory) ?? WHOLE_CATEGORY;
+  find('#total').textContent = String(listed.length);
+  clearButton.hidden = !subcategory && (withInactive.checked === Boolean(query) || withInactive.disabled) && selects.every(select => !select.value);
+  moreButton.hidden = listed.length <= limit;
+}
+
+interface SearchCard extends Searchable { card: HTMLElement }
+const textOf = (card: HTMLElement, selector: string) => card.querySelector(selector)?.textContent ?? '';
+let search: ((words: string) => Found<SearchCard>) | undefined;
+
+/** The projects are read from their cards, and only when somebody searches. */
+function searchFor(words: string) {
+  search ??= createSearch(cards.map(card => ({
+    card,
+    name: textOf(card, 'h3'),
+    summary: textOf(card, ':scope > p'),
+    why_it_matters: card.dataset.why!,
+    maker: textOf(card, '.maker'),
+    place: textOf(card, '.chips li'),
+    places: list(card, 'places'),
+    format: card.dataset.format!,
+    subcategories: list(card, 'subcategories'),
+    status: card.dataset.status!,
+  })));
+  return search(words);
+}
+
+function usePool(next: HTMLElement[]) {
+  pool = next;
+  find('.cards').append(...next);
+}
+
+/** What the search understood, and the subjects it is about. */
+function drawFound() {
+  const note = find('#note');
+  note.textContent = !found ? ''
+    : !found.projects.length ? 'Nenhuma ferramenta encontrada. Tente uma palavra mais geral, como “saúde” ou “eleições”, ou escolha uma categoria acima.'
+    : found.partial ? 'Nenhuma ferramenta combina com todas as palavras. Estas são as mais próximas.'
+    : found.corrected ? `Você escreveu “${query}”.` : '';
+  note.hidden = !note.textContent;
+
+  const links = (found?.subjects ?? []).slice(0, MOST_SUBJECTS).map(({ id }) => {
+    const subject = subcategories.find(link => link.dataset.subcategory === id)!;
+    const link = document.createElement('a');
+    link.href = subject.pathname;
+    link.textContent = nameOf(subject)!;
+    link.dataset.category = subject.closest<HTMLElement>('.subcategories')!.dataset.category;
+    onPlainClick(link, () => goTo(link.pathname));
+    const item = document.createElement('li');
+    item.append(link);
+    return item;
+  });
+  find('#found-subjects ul').replaceChildren(...links);
+  find('#found-subjects').hidden = !links.length;
+
+  results.classList.toggle('searching', Boolean(query));
+  // Moved instead of only shown elsewhere, so that the keyboard and screen readers follow the same order.
+  if (query) results.prepend(find('.results-header'));
+  else find('.filters').after(find('.results-header'));
 }
 
 /** Brings the nearest projects to the front of each status. Without a location, the order stays as it came. */
@@ -109,20 +175,21 @@ async function sortByNearness() {
   const statuses = Object.keys(statusName);
   const rank = new Map(cards.map(card => [card, statuses.indexOf(card.dataset.status!) * 10 + nearness(list(card, 'places'), here)]));
   cards.sort((a, b) => rank.get(a)! - rank.get(b)!);
-  find('.cards').append(...cards);
+  if (query) return; // the results have an order of their own
+  usePool(cards);
   if (category) draw();
 }
 
 const nameOf = (link?: HTMLAnchorElement) => link?.querySelector('.name, strong')!.textContent;
-const setTitle = () => { document.title = pageTitle(nameOf(category), nameOf(subcategory)); };
+const setTitle = () => { document.title = query ? searchTitle(query) : pageTitle(nameOf(category), nameOf(subcategory)); };
 
 function saveToAddress() {
-  const state = new URLSearchParams();
+  const state = new URLSearchParams(query && { q: query });
   for (const select of selects) if (select.value) state.set(select.name, select.value);
-  if (withInactive.checked) state.set(withInactive.name, '1');
+  if (withInactive.checked !== Boolean(query)) state.set(withInactive.name, query ? '0' : '1');
   if (limit > PAGE_SIZE) state.set('mostrar', String(limit));
   const search = state.toString().replaceAll('%3A', ':');
-  listAddress = (subcategory ?? category!).pathname + (search && `?${search}`);
+  listAddress = (query ? SEARCH_PATH : (subcategory ?? category!).pathname) + (search && `?${search}`);
   history.replaceState(history.state, '', listAddress);
   setTitle();
 }
@@ -146,27 +213,35 @@ function openFromAddress() {
   if (pathname + search === listAddress) { setTitle(); return; } // the list behind the panel stays as it is
   const isFirst = listAddress === undefined;
   const previous = category;
+  const previousQuery = query;
   drawFromAddress();
-  if (category && category !== previous && !(isFirst && scrollY)) find('#categories').scrollIntoView();
+  if (isFirst && scrollY) return;
+  if (category && category !== previous) find('#categories').scrollIntoView();
+  if (query && query !== previousQuery) searchForm.scrollIntoView();
 }
 
 function drawFromAddress() {
   const { pathname, search } = location;
+  const state = new URLSearchParams(search);
   listAddress = pathname + search;
   const previous = category;
   category = categories.find(link => `${pathname}/`.startsWith(`${link.pathname}/`));
   subcategory = subcategories.find(link => link.pathname === pathname);
+  query = pathname.replace(/\/$/, '') === SEARCH_PATH ? tidy(state.get('q') ?? '') : '';
+  found = query ? searchFor(query) : undefined;
+  usePool(found ? found.projects.map(({ card }) => card) : cards);
+  searchField.value = query;
   setTitle();
+  drawFound();
 
   find('.home').classList.toggle('open', Boolean(category));
   for (const link of categories) link.parentElement!.hidden = Boolean(category) && link !== category;
   for (const group of findAll('.subcategories')) group.hidden = group.dataset.category !== category?.dataset.category;
   find('.back').hidden = !category;
-  find('#results').hidden = !category;
-  find('.search').hidden = Boolean(category);
+  results.hidden = !category && !query;
+  searchForm.hidden = Boolean(category);
 
-  if (category) {
-    const state = new URLSearchParams(search);
+  if (category || query) {
     const chosen = subcategory;
     subcategory = undefined;
     resetFilters();
@@ -176,14 +251,17 @@ function drawFromAddress() {
       select.parentElement!.hidden = select.options.length < 3; // it would not narrow anything
     }
     subcategory = chosen;
-    useFilters(selects.map(select => state.get(select.name) ?? ''), state.get(withInactive.name) === '1');
+    const few = Boolean(query) && pool.length < FEW;
+    useFilters(selects.map(select => few ? '' : state.get(select.name) ?? ''), query ? few || state.get(withInactive.name) !== '0' : state.get(withInactive.name) === '1');
     limit = Math.max(PAGE_SIZE, Number(state.get('mostrar')) || 0);
     draw();
-    find('.filters').hidden = false;
+    find('.filters').hidden = few;
   } else {
     previous?.focus({ preventScroll: true });
   }
 }
+
+const tidy = (words: string) => words.trim().replace(/\s+/g, ' ').slice(0, 200);
 
 function goTo(address: string) {
   history.pushState({ fromList: true }, '', address);
@@ -198,7 +276,7 @@ function openCategory(link: HTMLAnchorElement) {
   if (link === category || link.pathname === location.pathname) return;
   history.pushState({ fromList: true }, '', link.pathname);
   void playScene({
-    leaving: [...categories.filter(other => other !== link), find('.search')],
+    leaving: [...categories.filter(other => other !== link), searchForm, ...(query ? [results] : [])],
     moving: [...surroundings, ...link.children],
     change: drawFromAddress,
     arriving: () => [
@@ -268,14 +346,24 @@ for (const control of [...selects, withInactive]) control.addEventListener('chan
 
 clearButton.addEventListener('click', () => {
   subcategory = undefined;
-  useFilters([], false);
+  useFilters([], Boolean(query));
   update();
   resultsTitle.focus(); // the button is gone
 });
 
+searchForm.addEventListener('submit', event => {
+  event.preventDefault();
+  const words = tidy(searchField.value);
+  if (words === query) { if (!words) searchField.focus(); return; }
+  if (!words) { goTo('/'); searchField.focus(); return; }
+  goTo(`${SEARCH_PATH}?${new URLSearchParams({ q: words })}`);
+  reveal(visibleCards());
+  resultsTitle.focus({ preventScroll: true }); // read out, and the phone puts its keyboard away
+});
+
 moreButton.addEventListener('click', () => {
   const shown = visibleCards();
-  const next = cards.filter(card => matches(card))[limit]!;
+  const next = pool.filter(card => matches(card))[limit]!;
   limit += PAGE_SIZE;
   draw();
   saveToAddress();

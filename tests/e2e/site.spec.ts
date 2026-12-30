@@ -233,9 +233,107 @@ test.describe('open to the public', () => {
     await page.goto('/');
     await page.getByRole('button', { name: 'Adicionar ferramenta' }).click();
     await expect(page.getByRole('dialog')).toContainText('ainda não foi construída');
-    await page.getByRole('button', { name: 'Fechar' }).click();
-    await page.getByRole('button', { name: 'Buscar' }).click();
-    await expect(page.getByRole('dialog')).toBeVisible();
+  });
+
+  const searchFor = async (page: Page, words: string) => {
+    await page.getByRole('searchbox').fill(words);
+    await page.getByRole('searchbox').press('Enter');
+  };
+
+  test('a search shows its results below the field, and the categories stay', async ({ page }) => {
+    await page.goto('/');
+    await page.evaluate(() => { document.body.dataset.samePage = 'yes'; });
+    await searchFor(page, 'transporte');
+    await expect(page).toHaveURL('/busca?q=transporte');
+    await expect(page).toHaveTitle('Busca por “transporte”: civic.tec.br');
+    await expect(page.locator('.category:visible')).toHaveCount(8);
+    await expect(page.getByRole('heading', { name: 'Resultados para “transporte”' })).toBeFocused();
+    await expect(page.locator('.card:visible h3')).toHaveText(['CicloMapa', 'Cittamobi', 'COR Rio']);
+    await expect(page.locator('.filters')).toBeHidden();
+    const top = async (selector: string) => (await page.locator(selector).boundingBox())!.y;
+    expect(await top('.search')).toBeGreaterThan(await top('#categories'));
+    expect(await top('#results')).toBeGreaterThan(await top('.search'));
+    expect(await top('.search')).toBeLessThan(200); // the page went to it
+
+    await page.getByRole('link', { name: 'COR Rio' }).click();
+    await expect(page.getByRole('dialog', { name: 'COR Rio' })).toBeVisible();
+    await page.goBack();
+    await expect(cards(page)).toHaveCount(3);
+    await page.getByRole('navigation', { name: 'Assuntos relacionados' }).getByRole('link', { name: 'Como me locomover' }).click();
+    await expect(page).toHaveURL('/categorias/conhecer-e-monitorar-sua-regiao/como-me-locomover');
+    await expect(page.locator('.search')).toBeHidden();
+    await expect(page.locator('#found-subjects')).toBeHidden();
+    await expect(page.locator('#results-title')).toHaveText('Como me locomover');
+    await page.goBack();
+    await expect(page.getByRole('searchbox')).toHaveValue('transporte');
+    await expect(cards(page)).toHaveCount(3);
+    await page.goBack();
+    await expect(page).toHaveURL('/');
+    await expect(page.locator('#results')).toBeHidden();
+    await expect(page.getByRole('searchbox')).toHaveValue('');
+    expect(await page.evaluate(() => document.body.dataset.samePage)).toBe('yes');
+  });
+
+  test('a search has the same filters, and an address that brings it back', async ({ page }) => {
+    await page.goto('/busca?q=gastos');
+    const others = page.getByLabel('Incluir as que não estão ativas');
+    const total = page.locator('#total');
+    await expect(total).toHaveText('12');
+    await expect(others).toBeChecked(); // a search looks everywhere
+    const order = await page.locator('#results > :visible').evaluateAll(parts => parts.map(part => part.className));
+    expect(order.slice(0, 4)).toEqual(['results-header', 'found-subjects', 'filters', 'cards']);
+    await expect(page.getByRole('button', { name: 'Remover filtros' })).toBeHidden();
+    await others.uncheck();
+    await expect(total).toHaveText('8');
+    await expect(page).toHaveURL('/busca?q=gastos&inativas=0');
+    await page.reload();
+    await expect(total).toHaveText('8');
+    await page.getByRole('button', { name: 'Remover filtros' }).click();
+    await expect(total).toHaveText('12');
+    await expect(page).toHaveURL('/busca?q=gastos');
+    await searchFor(page, 'eleições');
+    await expect(cards(page)).toHaveCount(12);
+    await page.getByRole('button', { name: 'Mostrar mais' }).click();
+    await expect(cards(page)).toHaveCount(Number(await total.textContent()));
+
+    // Opening a category from the results leaves nothing of the search behind.
+    await page.getByRole('link', { name: 'Escolher em quem votar' }).click();
+    await expect(page.locator('#results-title')).toHaveText('Tudo desta categoria');
+    await expect(total).toHaveText('5');
+    await expect(others).not.toBeChecked();
+  });
+
+  test('a search explains what it understood, and odd ones break nothing', async ({ page }) => {
+    const problems: string[] = [];
+    page.on('pageerror', error => problems.push(error.message));
+    await page.goto('/');
+    const note = page.locator('#note');
+    await searchFor(page, 'tranporte');
+    await expect(page.locator('#results-title')).toHaveText('Resultados para “transporte”');
+    await expect(note).toHaveText('Você escreveu “tranporte”.');
+    await searchFor(page, 'dengue Londrina');
+    await expect(note).toContainText('todas as palavras');
+    await searchFor(page, 'gay');
+    await expect(cards(page)).toHaveCount(2); // both inactive
+    await expect(note).toBeHidden();
+    for (const words of ['<img src=qqq onerror=zzz()>', '%', 'x'.repeat(200)]) {
+      await searchFor(page, words);
+      await expect(note).toContainText('Nenhuma ferramenta encontrada');
+      await expect(page.locator('#results-title img')).toHaveCount(0);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), words).toBe(true);
+    }
+    await searchFor(page, '   ');
+    await expect(page).toHaveURL('/');
+    await expect(page.locator('#results')).toBeHidden();
+    await page.goto('/busca');
+    await expect(page.locator('.category:visible')).toHaveCount(8);
+    await expect(page.locator('#results')).toBeHidden();
+    expect(problems).toEqual([]);
+  });
+
+  test('Google is told to ignore searches', async ({ request }) => {
+    expect((await request.get('/busca?q=dengue')).headers()['x-robots-tag']).toBe('noindex');
+    expect((await request.get('/')).headers()['x-robots-tag']).toBeUndefined();
   });
 
   test('the title starts at any word and keeps changing, also with less motion', async ({ page }) => {

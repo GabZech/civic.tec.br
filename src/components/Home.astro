@@ -3,7 +3,7 @@ import { categories, formatName, makerName, statusName, type Category, type Subc
 import { listProjects, type Project } from '../db/projects.ts';
 import Page from '../layouts/Page.astro';
 import { categoryPath, slugOf } from '../lib/addresses.ts';
-import { pageTitle, WHOLE_CATEGORY } from '../lib/titles.ts';
+import { pageTitle, searchTitle, WHOLE_CATEGORY } from '../lib/titles.ts';
 import BackLink from './BackLink.astro';
 import ProjectCard from './ProjectCard.astro';
 
@@ -11,10 +11,12 @@ interface Props {
   /** The open one. scripts/explore.ts opens the others without leaving the page. */
   category?: Category;
   subcategory?: Subcategory;
+  /** The address of a search. The words are only known to scripts/explore.ts, which fills in the results. */
+  searching?: boolean;
 }
-const { category: open, subcategory: chosen } = Astro.props;
+const { category: open, subcategory: chosen, searching = false } = Astro.props;
 
-const [before, strong, after] = ['Um ', 'mapa aberto da tecnologia cívica', ' no Brasil: ferramentas feitas para cidadãos, reunidas em um só lugar.'] as const;
+const [before, strong, after] = ['Um ', 'mapa aberto da tecnologia cívica', ' no Brasil: ferramentas feitas para cidadãos, reunidas em um só lugar e organizadas por propósito.'] as const;
 const description = before + strong + after;
 // "participar" comes first because it also reads well where scripts do not run.
 const verbs = [...categories].sort((a, b) => Number(b.verb === 'participar') - Number(a.verb === 'participar'));
@@ -35,7 +37,7 @@ const filters = [
   { id: 'maker', name: 'quem', label: 'Quem fez', options: makerName },
 ];
 ---
-<Page title={pageTitle(open?.name, chosen?.name)} description={open ? `Projetos de tecnologia cívica no Brasil: ${chosen ? `${chosen.name}, em ` : ''}${open.name}.` : description}>
+<Page title={searching ? searchTitle() : pageTitle(open?.name, chosen?.name)} description={open ? `Projetos de tecnologia cívica no Brasil: ${chosen ? `${chosen.name}, em ` : ''}${open.name}.` : description}>
   <main class:list={['home', { open }]} id="content" tabindex="-1">
     <div class="intro">
       <h1>Encontre ferramentas que te ajudam a <span class="unseen">participar</span><span class="verbs" id="verbs" aria-hidden="true">{verbs.map(({ id, verb }, index) => <span data-category={id} class:list={{ shown: index === 0 }}>{verb}</span>)}</span></h1>
@@ -66,11 +68,17 @@ const filters = [
         </ul>
       </nav>
     ))}
-    <form class="search" role="search" data-not-built hidden={Boolean(open)}>
-      <input type="search" name="q" autocomplete="off" enterkeyhint="search" aria-label="Buscar ferramentas por cidade, tema ou nome" placeholder="Ex.: dengue, Curitiba…">
+    <form class="search" role="search" action="/busca" hidden={Boolean(open)}>
+      <input type="search" name="q" maxlength="200" autocomplete="off" enterkeyhint="search" aria-label="Buscar ferramentas por cidade, tema ou nome" placeholder="Ex.: dengue, Curitiba…">
       <button type="submit">Buscar</button>
     </form>
+    {searching && <noscript><p class="note">A busca precisa de JavaScript. Escolha uma categoria acima para ver as ferramentas.</p></noscript>}
     <section id="results" aria-labelledby="results-title" hidden={!open}>
+      <p class="note" id="note" hidden></p>
+      <nav class="found-subjects" id="found-subjects" aria-label="Assuntos relacionados" hidden>
+        <p>Assuntos relacionados</p>
+        <ul></ul>
+      </nav>
       {/* Hidden until the script that makes them work has run */}
       <div class="filters" role="group" aria-label="Filtros" hidden>
         {filters.map(({ id, name, label, options }) => (
