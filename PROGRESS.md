@@ -15,16 +15,18 @@
 - Listas só com ferramentas ativas por padrão, com a opção "Incluir as que não estão ativas" (`?inativas=1`): feito
 - "Remover filtros" abaixo do título da lista, e sem o aviso sobre a localização: feito
 - Ferramenta de outra cidade do mesmo estado vem depois das nacionais: feito
-- Uma pergunta própria para cada categoria: falta aprovar a lista de perguntas, antes de mudar o código
+- Uma pergunta própria para cada categoria (a de "Preservar" ficou como estava): feito
+- Subtítulo da página inicial termina em "e organizadas por propósito": feito
+- A busca inclui as ferramentas não ativas, depois das ativas: feito
 
 **Fica como está:** o banco, os textos dos projetos, as telas de categoria (sem campo de busca) e as ferramentas externas.
 
 ## Etapas
 
 1. Regras da busca (`src/lib/search.ts`), com testes sobre os projetos reais: feita
-2. Tela de resultados: prévia aprovada, depois campo, endereço, filtros e botão voltar: não iniciada
-3. Casos difíceis: sem resultado, busca vazia, texto longo, símbolos, link aberto direto: não iniciada
+2. Tela de resultados, com endereço, filtros e botão voltar: feita
+3. Casos difíceis: feita
 
 ## Próximo passo
 
-Aprovação da lista de perguntas e da prévia da busca. Depois, a etapa 2.
+Quem mantém o mapa testa a cópia do PR. Depois da aprovação: atualizar `docs/vision/screens.md`, `docs/vision/taxonomy.md`, `docs/technical/architecture.md` e o roadmap, e apagar este arquivo.
