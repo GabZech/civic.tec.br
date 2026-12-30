@@ -16,7 +16,7 @@ interface Props {
 }
 const { category: open, subcategory: chosen, searching = false } = Astro.props;
 
-const [before, strong, after] = ['Um ', 'mapa aberto da tecnologia cívica', ' no Brasil: ferramentas feitas para cidadãos, reunidas em um só lugar e organizadas por propósito.'] as const;
+const [before, strong, after] = ['Um ', 'mapa aberto da tecnologia cívica', ' no Brasil: ferramentas para exercer a sua cidadania, reunidas em um só lugar e organizadas por propósito.'] as const;
 const description = before + strong + after;
 // "participar" comes first because it also reads well where scripts do not run.
 const verbs = [...categories].sort((a, b) => Number(b.verb === 'participar') - Number(a.verb === 'participar'));
