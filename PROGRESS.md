@@ -52,4 +52,4 @@ O formulário só pode abrir ao público depois da etapa 4, porque antes dela a 
 
 ## Próximo passo
 
-A definição está em `docs/vision/proposition.md`. A regra sobre código ainda precisa do sim de quem mantém o mapa. A prévia do formulário fica em `preview/`, fora do Git, e precisa ser aprovada antes do código do produto.
+A definição está em `docs/vision/proposition.md`: o que decide é o propósito da ferramenta, e não a plataforma. A regra sobre código ainda precisa do sim de quem mantém o mapa. A prévia do formulário foi mostrada em 30/12/2026 e espera aprovação. Ela fica em `preview/`, fora do Git. Depois do sim: construir a etapa 2.
