@@ -75,6 +75,7 @@ test('a record becomes an update of its own project only, with quotes kept safe'
   }));
   expect(sql).toContain("status = 'outdated'");
   expect(sql).toContain("caixa d''água");
+  expect(sql).toContain("checked_on = '2026-12-28'");
   expect(sql).toContain("last_activity = '01/2023 (transferência do portal)'");
   expect(sql).toContain('second_category = null');
   expect(sql).toContain("formats = array['map']::text[]");

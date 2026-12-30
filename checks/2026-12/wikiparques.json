@@ -46,7 +46,7 @@
   },
   "care": {
     "last_sign": "2015-06-09",
-    "what": "palestra organizada pelo projeto",
+    "what": "palestra organizada pela equipe",
     "ended": false,
     "proof": [
       {
@@ -99,7 +99,7 @@
     },
     "why_it_matters": null
   },
-  "notice": "O site não abre: o servidor não respondeu em nenhuma tentativa, em dois dias diferentes de dezembro de 2026.",
+  "notice": "O site não abre: o servidor não respondeu em nenhuma tentativa.",
   "for_maintainer": null,
   "challenge": {
     "agrees": true,

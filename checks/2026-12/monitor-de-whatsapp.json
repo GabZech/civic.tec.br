@@ -57,8 +57,8 @@
     ]
   },
   "belongs": {
-    "answer": "doubt",
-    "reason": "A versão atual é uma área restrita, sem opção de criar conta. O critério pede que qualquer pessoa possa usar.",
+    "answer": "no",
+    "reason": "É uma área restrita, sem opção de criar conta. Retirado por decisão de quem mantém o mapa.",
     "repeats": null
   },
   "changes": {},
@@ -70,7 +70,7 @@
     "why_it_matters": null
   },
   "notice": "",
-  "for_maintainer": "A versão nova do Monitor pede login e não oferece cadastro. Um projeto só para jornalistas e pesquisadores deve ficar no mapa?",
+  "for_maintainer": null,
   "challenge": {
     "agrees": true,
     "corrections": [

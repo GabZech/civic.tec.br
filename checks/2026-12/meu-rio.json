@@ -57,8 +57,8 @@
     ]
   },
   "belongs": {
-    "answer": "doubt",
-    "reason": "O site apresenta uma organização e campanhas encerradas. Não há nele uma campanha atual para apoiar, só o convite para receber alertas.",
+    "answer": "no",
+    "reason": "É uma organização. Retirado por decisão de quem mantém o mapa.",
     "repeats": null
   },
   "changes": {},
@@ -70,7 +70,7 @@
     "why_it_matters": null
   },
   "notice": "O site não mostra campanhas novas desde 2020, mas a rede continua atuando na cidade.",
-  "for_maintainer": "O Meu Rio é uma rede que continua atuando, mas o site só mostra campanhas antigas. Ele fica no mapa, com esse aviso, ou sai por ser uma organização?",
+  "for_maintainer": null,
   "challenge": {
     "agrees": true,
     "corrections": [

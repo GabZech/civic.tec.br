@@ -46,7 +46,7 @@
   },
   "belongs": {
     "answer": "no",
-    "reason": "É um site de enquetes de entretenimento, com duas das três enquetes sobre o BBB. Não ajuda a conhecer candidatos nem a participar de uma decisão pública.",
+    "reason": "Enquetes de entretenimento, sem utilidade para uma decisão pública. Retirado por decisão de quem mantém o mapa.",
     "repeats": null
   },
   "changes": {
@@ -81,7 +81,7 @@
     "why_it_matters": null
   },
   "notice": "",
-  "for_maintainer": "O VotaAí é um site de enquetes, a maioria sobre o BBB. Posso tirá-lo do mapa?",
+  "for_maintainer": null,
   "challenge": {
     "agrees": true,
     "corrections": []

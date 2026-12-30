@@ -38,7 +38,7 @@
   },
   "care": {
     "last_sign": "2024-01-31",
-    "what": "atualização da apresentação do projeto",
+    "what": "atualização da apresentação",
     "ended": false,
     "proof": [
       {
@@ -89,10 +89,13 @@
     }
   },
   "texts": {
-    "summary": null,
+    "summary": {
+      "value": "Usava ciência de dados para analisar os gastos reembolsados a parlamentares, com a robô Rosie apontando casos suspeitos.",
+      "why": "A consulta saiu do ar."
+    },
     "why_it_matters": null
   },
-  "notice": "O Jarbas, onde se consultavam os gastos, saiu do ar. O site do projeto ainda abre, mas não recebe novidades desde 2024.",
+  "notice": "O Jarbas, onde se consultavam os gastos, saiu do ar. O site ainda abre, mas não recebe novidades desde 2024.",
   "for_maintainer": null,
   "challenge": {
     "agrees": true,

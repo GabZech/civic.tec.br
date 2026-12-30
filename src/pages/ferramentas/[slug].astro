@@ -15,9 +15,10 @@ const linkText = {
 }[project.link_kind];
 const warning = [
   // An active project can also have a part that stopped.
-  project.ending || { inactive: 'Este projeto acabou.', outdated: 'Este projeto funciona, mas parou de ser atualizado.', active: '', unverified: '' }[project.status],
-  project.status === 'unverified' && 'Ainda não conseguimos confirmar se este projeto funciona.',
-  project.link_kind === 'none' && !project.ending && 'O endereço que conhecíamos não leva mais ao projeto.',
+  project.ending || { inactive: 'Esta ferramenta não funciona mais.', outdated: 'Esta ferramenta funciona, mas parou de ser atualizada.', active: '', unverified: '' }[project.status],
+  project.status === 'unverified' && 'Ainda não conseguimos confirmar se esta ferramenta funciona.',
+  project.link_kind === 'none' && !project.ending && 'O endereço que conhecíamos não leva mais à ferramenta.',
+  project.status === 'inactive' && project.checked_on && `Última checagem: ${project.checked_on.split('-').reverse().join('/')}.`,
 ].filter(Boolean).join(' ');
 const projectCategories = [project.category, project.second_category].filter(id => id !== null);
 ---

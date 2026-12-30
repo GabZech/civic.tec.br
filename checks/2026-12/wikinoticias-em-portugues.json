@@ -49,8 +49,8 @@
     ]
   },
   "belongs": {
-    "answer": "doubt",
-    "reason": "Era um site de notícias do mundo todo em português, e não um projeto sobre o Brasil.",
+    "answer": "no",
+    "reason": "Trazia notícias do mundo todo e não trata do Brasil em especial. Retirado por decisão de quem mantém o mapa.",
     "repeats": null
   },
   "changes": {},
@@ -65,7 +65,7 @@
     }
   },
   "notice": "A Fundação Wikimedia encerrou o projeto em maio de 2026, e o acervo ficou só para consulta.",
-  "for_maintainer": "O Wikinotícias trazia notícias do mundo todo em português, sem foco no Brasil. Ele deve continuar no mapa?",
+  "for_maintainer": null,
   "challenge": {
     "agrees": true,
     "corrections": [

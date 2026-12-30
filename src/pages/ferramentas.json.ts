@@ -8,7 +8,7 @@ export const GET: APIRoute = async () => {
   const address = siteUrl();
   const projects = (await listProjects()).map(project => ({
     nome: project.name,
-    pagina: `${address}/projetos/${project.slug}`,
+    pagina: `${address}/ferramentas/${project.slug}`,
     site: project.url,
     resumo: project.summary,
     por_que_importa: project.why_it_matters,
@@ -19,6 +19,7 @@ export const GET: APIRoute = async () => {
     quem_fez: project.maker,
     situacao: statusName[project.status],
     ultimo_sinal_de_atividade: project.last_activity,
+    ultima_checagem: project.checked_on,
   }));
-  return Response.json({ aviso: 'Versão inicial: as informações dos projetos ainda serão revisadas.', projetos: projects });
+  return Response.json({ aviso: 'Versão inicial: as informações das ferramentas ainda serão revisadas.', ferramentas: projects });
 };

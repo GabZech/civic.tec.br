@@ -1,6 +1,6 @@
 {
   "slug": "fatima",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "identity": {
     "answer": "yes",
     "url": "https://www.aosfatos.org/fatima/",
@@ -13,17 +13,13 @@
     ]
   },
   "works": {
-    "answer": "unknown",
-    "tried": "Opened the chat on two visits: it loads and suggests questions. On the second check, opening the chat's own address was refused by the site's security service, so no question was sent and no answer was seen. No proof of use by others was found in the last 90 days.",
+    "answer": "yes",
+    "tried": "O site bloqueia a rede da checagem. Quem mantém o mapa conversou com a robô.",
     "failure": null,
     "proof": [
       {
         "url": "https://www.aosfatos.org/fatima/",
-        "seen": "Text box 'Pergunte para a Fátima' and suggestions 'Trump fugiu do jantar do G20?' and 'Lula tem um clone?'"
-      },
-      {
-        "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/ajudante-digital/ad-47-ia-nas-eleicoes-o-que-o-tse-proibe-na-reta-final-da-campanha",
-        "seen": "31/08/2026: recommends Fátima as available 24 hours a day on WhatsApp and Telegram. Older than 90 days"
+        "seen": "Confirmado por quem mantém o mapa, em um navegador no Brasil, em 30/12/2026: a Fátima funciona"
       }
     ]
   },
@@ -70,7 +66,7 @@
     "why_it_matters": null
   },
   "notice": "",
-  "for_maintainer": "A conversa abre, mas o site bloqueou nosso acesso antes de enviarmos uma pergunta. Você pode perguntar algo à Fátima e confirmar que ela responde?",
+  "for_maintainer": null,
   "challenge": {
     "agrees": true,
     "corrections": [

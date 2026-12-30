@@ -24,7 +24,7 @@ test('a short secret is an error, not a weak session', () => {
 });
 
 test('after login, only paths of this site are accepted', () => {
-  expect(localPath('/projetos/colab?a=1')).toBe('/projetos/colab?a=1');
+  expect(localPath('/ferramentas/colab?a=1')).toBe('/ferramentas/colab?a=1');
   for (const path of [null, undefined, '', 'https://evil.example', '//evil.example', '/\\evil.example', '/a\\b', '/a\nb', '/a b']) {
     expect(localPath(path)).toBe('/');
   }

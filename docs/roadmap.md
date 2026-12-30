@@ -2,7 +2,7 @@
 
 ## Onde estamos
 
-O site está no ar, fechado ao público, com 127 projetos conferidos em dezembro de 2026. Já dá para explorá-los por categoria e assunto, filtrar a lista e abrir cada projeto. A busca, o formulário e a área de aprovação ainda não foram feitos.
+O site está no ar, fechado ao público, com 121 projetos conferidos em dezembro de 2026. Já dá para explorá-los por categoria e assunto, filtrar a lista e abrir cada projeto. A busca, o formulário e a área de aprovação ainda não foram feitos.
 
 ### 🔭 Visão
 
@@ -28,7 +28,7 @@ O problema, o público, os limites, as partes do projeto e o visual já estão d
 
 O MVP tem cinco partes, nesta ordem, detalhadas nos [épicos](vision/epics.md):
 
-- [ ] **Abastecer o mapa:** reunir e publicar os projetos que já existem. Os 127 primeiros já estão no mapa; faltam a aprovação em lotes, a correção e a retirada
+- [ ] **Abastecer o mapa:** reunir e publicar os projetos que já existem. Os 121 primeiros já estão no mapa; faltam a aprovação em lotes, a correção e a retirada
 - [ ] **Encontrar um projeto:** navegar, buscar e ver a página de cada um. Navegar e filtrar já funcionam; falta a busca, a presença no Google e a medição do uso
 - [ ] **Consultar por agentes de IA:** ler todas as informações do mapa
 - [ ] **Adicionar um projeto ou sugerir uma mudança:** sem criar uma conta

@@ -36,10 +36,10 @@ const filters = [
 <Page title={pageTitle(open?.name, chosen?.name)} description={open ? `Projetos de tecnologia cívica no Brasil: ${chosen ? `${chosen.name}, em ` : ''}${open.name}.` : description}>
   <main class:list={['home', { open }]} id="content" tabindex="-1">
     <div class="intro">
-      <h1>Encontre projetos que te ajudam a <span class="unseen">participar</span><span class="verbs" id="verbs" aria-hidden="true">{verbs.map(({ id, verb }, index) => <span data-category={id} class:list={{ shown: index === 0 }}>{verb}</span>)}</span></h1>
+      <h1>Encontre ferramentas que te ajudam a <span class="unseen">participar</span><span class="verbs" id="verbs" aria-hidden="true">{verbs.map(({ id, verb }, index) => <span data-category={id} class:list={{ shown: index === 0 }}>{verb}</span>)}</span></h1>
       <p>{before}<strong>{strong}</strong>{after}</p>
     </div>
-    <img class="map" src="/img/map.svg" width="360" height="352" fetchpriority="high" alt="Mapa do Brasil em pixels com projetos marcados">
+    <img class="map" src="/img/map.svg" width="360" height="352" fetchpriority="high" alt="Mapa do Brasil em pixels com ferramentas marcadas">
     <section id="categories" aria-label="Categorias">
       <BackLink hidden={!open} />
       <ul class="categories">
@@ -57,7 +57,7 @@ const filters = [
             <li>
               <a class="subcategory" href={`${categoryPath(category)}/${slugOf(subcategory.name)}`} data-subcategory={subcategory.id} aria-current={subcategory === chosen ? 'true' : undefined}>
                 <span><strong>{subcategory.name}</strong><span class="hint">{subcategory.hint}</span></span>
-                <span class="count">{count(subcategory)}<span class="unseen"> projetos</span></span>
+                <span class="count">{count(subcategory)}<span class="unseen"> ferramentas</span></span>
               </a>
             </li>
           ))}
@@ -65,7 +65,7 @@ const filters = [
       </nav>
     ))}
     <form class="search" role="search" data-not-built hidden={Boolean(open)}>
-      <input type="search" name="q" autocomplete="off" enterkeyhint="search" aria-label="Buscar projetos por cidade, tema ou nome" placeholder="Ex.: dengue, Curitiba…">
+      <input type="search" name="q" autocomplete="off" enterkeyhint="search" aria-label="Buscar ferramentas por cidade, tema ou nome" placeholder="Ex.: dengue, Curitiba…">
       <button type="submit">Buscar</button>
     </form>
     <section id="results" aria-labelledby="results-title" hidden={!open}>
@@ -77,12 +77,12 @@ const filters = [
             {Object.entries(options).map(([value, text]) => <option value={value}>{text}</option>)}
           </select></label>
         ))}
-        <label class="check"><input type="checkbox" id="active-only" name="ativos" autocomplete="off"> Só projetos ativos</label>
+        <label class="check"><input type="checkbox" id="active-only" name="ativos" autocomplete="off"> Só ferramentas ativas</label>
       </div>
       <div class="results-header">
         <h2 id="results-title" tabindex="-1">{chosen?.name ?? WHOLE_CATEGORY}</h2>
         <button type="button" class="link" id="clear" hidden>Remover filtros</button>
-        <span class="count" role="status"><span id="total">{shown.size}</span><span class="unseen"> projetos</span></span>
+        <span class="count" role="status"><span id="total">{shown.size}</span><span class="unseen"> ferramentas</span></span>
       </div>
       <p class="near" id="near" hidden></p>
       <ul class="cards">{projects.map(project => <ProjectCard project={project} hidden={!shown.has(project)} />)}</ul>

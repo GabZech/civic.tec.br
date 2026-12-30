@@ -1,8 +1,8 @@
 # civic.tec.br
 
-Um mapa aberto de projetos de civic tech no Brasil, para que cidadãos encontrem o que lhes é útil e criadores descubram o que já existe.
+Um mapa aberto de ferramentas de civic tech no Brasil, para que cidadãos encontrem o que lhes é útil e criadores descubram o que já existe.
 
-O projeto está no começo. Há uma versão mínima do site, com 133 projetos ainda não conferidos um a um, que ainda não está aberta ao público. Comece pela [proposta](docs/vision/proposition.md) ou veja no [roadmap](docs/roadmap.md) o que vem a seguir.
+O projeto está no começo. Há uma versão mínima do site, com 121 ferramentas, que ainda não está aberta ao público. Comece pela [proposta](docs/vision/proposition.md) ou veja no [roadmap](docs/roadmap.md) o que vem a seguir.
 
 Para rodar o site no seu computador, veja [Desenvolvimento](docs/technical/development.md).
 

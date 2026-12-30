@@ -53,8 +53,8 @@
     ]
   },
   "belongs": {
-    "answer": "doubt",
-    "reason": "Mostra leis de vários países, e não só do Brasil. O critério pede que o projeto trate do Brasil.",
+    "answer": "no",
+    "reason": "Trata das leis de vários países, e não do Brasil em especial. Retirado por decisão de quem mantém o mapa.",
     "repeats": null
   },
   "changes": {},
@@ -66,7 +66,7 @@
     "why_it_matters": null
   },
   "notice": "As leis mostradas no mapa vão só até 2023.",
-  "for_maintainer": "O mapa mostra leis do mundo todo, e o Brasil é um dos países. Ele deve continuar em um mapa de projetos sobre o Brasil?",
+  "for_maintainer": null,
   "challenge": {
     "agrees": true,
     "corrections": []

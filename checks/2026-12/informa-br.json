@@ -1,0 +1,50 @@
+{
+  "slug": "informa-br",
+  "checked": "2026-12-30",
+  "identity": {
+    "answer": "yes",
+    "url": "https://informabr.cgu.gov.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.gov.br/pt-br/servicos/acessar-informacoes-de-orgaos-publicos",
+        "seen": "A CGU oferece o Informa.BR – Plataforma de Transparência e Acesso à Informação"
+      }
+    ]
+  },
+  "works": {
+    "answer": "unknown",
+    "tried": "Abri a página inicial, a busca e o formulário: a estrutura carrega, mas o serviço que traz o conteúdo recusa esta rede (403). Não achei prova de uso por terceiros nos últimos 90 dias.",
+    "failure": null,
+    "proof": []
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2026-07-14",
+    "what": "atualização da página do serviço no GOV.BR",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.gov.br/pt-br/servicos/acessar-informacoes-de-orgaos-publicos",
+        "seen": "Última modificação: 14/07/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": "Abra informabr.cgu.gov.br no Brasil: a busca mostra pedidos já respondidos?",
+  "challenge": null
+}

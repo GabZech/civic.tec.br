@@ -57,8 +57,8 @@
     ]
   },
   "belongs": {
-    "answer": "doubt",
-    "reason": "Hoje BONDE é o nome da própria organização, e o centro do site são cursos por assinatura. As campanhas são abertas a todos, mas são dela, e não uma ferramenta para criar as suas.",
+    "answer": "no",
+    "reason": "É uma organização. Retirado por decisão de quem mantém o mapa.",
     "repeats": null
   },
   "changes": {
@@ -98,7 +98,7 @@
     }
   },
   "notice": "",
-  "for_maintainer": "O Bonde virou o nome da organização (antigo NOSSAS), com cursos por assinatura e campanhas próprias abertas a todos: ele continua no mapa?",
+  "for_maintainer": null,
   "challenge": {
     "agrees": true,
     "corrections": [

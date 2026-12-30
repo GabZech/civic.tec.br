@@ -27,11 +27,13 @@ Quem não tem conhecimento técnico deve se sentir tão à vontade no site quant
 
 ## O que entra no mapa
 
+No site, cada projeto do mapa é chamado de **ferramenta**, para deixar claro que o mapa reúne o que as pessoas podem usar. Nestes documentos, "projeto" e "ferramenta" são a mesma coisa.
+
 Um projeto entra quando cumpre as quatro condições:
 
 - **É para cidadãos:** foi feito para eles usarem, não para o trabalho de governos e gestores públicos.
 - **Trata do Brasil:** do país todo ou de um lugar específico.
-- **É uma ferramenta digital:** dá para usar ou consultar, como um site, aplicativo, robô ou base de dados. O mapa não é um catálogo de iniciativas: o site que só apresenta uma organização ou um museu físico não entra.
+- **É uma ferramenta digital:** dá para usar ou consultar, como um site, aplicativo, robô ou base de dados. Não precisa ser interativa: um site para ler, com informação útil, e um manual também são ferramentas. O que não entra é o site que só apresenta uma iniciativa, como o de uma organização ou de um museu físico.
 - **É acessível:** qualquer pessoa pode usá-lo, mesmo que o projeto peça a criação de uma conta.
 
 Uma organização não entra sozinha: ela aparece como responsável pelos projetos que criou. Nenhum projeto fica de fora por ser simples, feito com IA, de código fechado ou de autoria desconhecida.
@@ -41,7 +43,7 @@ Uma organização não entra sozinha: ela aparece como responsável pelos projet
 - **Saiu do ar:** não abre em pelo menos dois dias diferentes, por falha do próprio site, ou há prova de que acabou, como outro site no mesmo endereço ou um aplicativo retirado das lojas.
 - **O fim foi anunciado:** os responsáveis disseram que ele acabou ou que o desenvolvimento parou.
 
-A página explica em poucas palavras por que ele está inativo, e o aviso sai se o projeto voltar. Quando ele não tem mais um endereço próprio, a página fica sem link: o mapa nunca leva a uma reportagem sobre o projeto.
+A página explica em poucas palavras por que ele está inativo e mostra a data da última checagem. O aviso sai se o projeto voltar. Quando ele não tem mais um endereço próprio, a página fica sem link: o mapa nunca leva a uma reportagem sobre o projeto.
 
 **Um projeto que funciona, mas parou no tempo, aparece como desatualizado.** Um site com dados de 2021 pode enganar quem procura a situação de hoje, então a página diz o que parou e quando. O prazo depende do ritmo prometido: um mapa de tiroteios envelhece em semanas, um painel anual em mais de um ano, e um guia que não depende de data não envelhece.
 

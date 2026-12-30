@@ -4,96 +4,83 @@
   "identity": {
     "answer": "yes",
     "url": "https://todxs.org/",
-    "link_kind": "organization",
+    "link_kind": "none",
     "proof": [
       {
-        "url": "https://todxs.org/",
-        "seen": "Site da associação TODXS, com blog, biblioteca, consultoria e doações"
+        "url": "https://www.jornalopcao.com.br/ultimas-noticias/discriminacao-e-agressao-a-comunidade-lgbti-podem-ser-denunciados-por-aplicativo-112840/",
+        "seen": "18/12/2017: a CGU passa a receber denúncias feitas pelo aplicativo TODXS, que também permite achar organizações de apoio"
       }
     ]
   },
   "works": {
-    "answer": "yes",
-    "tried": "Abriu a biblioteca, uma cartilha, o blog e o site interativo TODXS na Luta, que funciona sem cadastro. Baixar a cartilha pela biblioteca pede nome e e-mail, e isso não foi feito.",
-    "failure": null,
+    "answer": "no",
+    "tried": "Procurei o aplicativo no site da organização e na Google Play.",
+    "failure": "permanent",
     "proof": [
       {
-        "url": "https://todxs.org/biblioteca/",
-        "seen": "Guias, cartilhas, calendário e pesquisas com botão “Baixar agora”"
+        "url": "https://todxs.org/",
+        "seen": "Menu e página sem nenhum link para o aplicativo"
       },
       {
-        "url": "https://todxs.org/biblioteca/guia-todxs/cartilha-todxs-na-luta/",
-        "seen": "Cartilha de 2026 sobre HIV, com descrição e link para baixar"
-      },
-      {
-        "url": "https://www.todxs.org/todxsnaluta/",
-        "seen": "Site interativo sobre HIV, com prevenção, testagem, direitos e como acessar o SUS"
+        "url": "https://play.google.com/store/search?q=todxs&c=apps&hl=pt_BR",
+        "seen": "A busca por \"todxs\" não mostra nenhum aplicativo da organização"
       }
     ]
   },
   "freshness": {
-    "rhythm": "regular",
-    "until": "2026-12-23",
-    "proof": [
-      {
-        "url": "https://todxs.org/blog/",
-        "seen": "Texto sobre mpox de 23/12/2026"
-      }
-    ]
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
   },
   "care": {
-    "last_sign": "2026-12-23",
-    "what": "texto novo no blog",
+    "last_sign": "2017-12-18",
+    "what": "denúncias passam a chegar à CGU",
     "ended": false,
     "proof": [
       {
-        "url": "https://todxs.org/blog/",
-        "seen": "“Mpox: o que você precisa saber”, 23/12/2026"
+        "url": "https://www.jornalopcao.com.br/ultimas-noticias/discriminacao-e-agressao-a-comunidade-lgbti-podem-ser-denunciados-por-aplicativo-112840/",
+        "seen": "18/12/2017: a CGU passa a receber denúncias feitas pelo aplicativo TODXS, que também permite achar organizações de apoio"
       }
     ]
   },
   "belongs": {
-    "answer": "doubt",
-    "reason": "O endereço é de uma organização, e organizações não entram sozinhas. O aplicativo dela não aparece mais no site nem no Google Play. O projeto concreto mais claro hoje é o site TODXS na Luta, sobre HIV e direitos.",
+    "answer": "yes",
+    "reason": "",
     "repeats": null
   },
   "changes": {
-    "formats": {
-      "value": [
-        "site"
-      ],
-      "why": "O site não menciona nem oferece mais o aplicativo.",
+    "format": {
+      "value": "Aplicativo",
+      "why": "A página é do aplicativo, e não da organização.",
       "proof": [
         {
-          "url": "https://todxs.org/",
-          "seen": "Menu e página sem nenhum link para aplicativo"
-        },
-        {
-          "url": "https://play.google.com/store/search?q=todxs&c=apps&hl=pt_BR",
-          "seen": "A busca por “todxs” não mostra nenhum aplicativo da organização"
+          "url": "https://www.jornalopcao.com.br/ultimas-noticias/discriminacao-e-agressao-a-comunidade-lgbti-podem-ser-denunciados-por-aplicativo-112840/",
+          "seen": "18/12/2017: a CGU passa a receber denúncias feitas pelo aplicativo TODXS, que também permite achar organizações de apoio"
         }
       ]
     },
-    "format": {
-      "value": "Site",
-      "why": "O site não menciona nem oferece mais o aplicativo.",
+    "formats": {
+      "value": [
+        "app"
+      ],
+      "why": "Acompanha o formato.",
       "proof": [
         {
-          "url": "https://todxs.org/",
-          "seen": "Menu e página sem nenhum link para aplicativo"
+          "url": "https://www.jornalopcao.com.br/ultimas-noticias/discriminacao-e-agressao-a-comunidade-lgbti-podem-ser-denunciados-por-aplicativo-112840/",
+          "seen": "18/12/2017: a CGU passa a receber denúncias feitas pelo aplicativo TODXS, que também permite achar organizações de apoio"
         }
       ]
     }
   },
   "texts": {
     "summary": {
-      "value": "Reúne guias, cartilhas e pesquisas sobre direitos, saúde e inclusão de pessoas LGBTI+.",
-      "why": "O texto atual descreve a organização, e não o que se encontra no site."
+      "value": "Aplicativo em que pessoas LGBTI+ denunciavam agressões e discriminação e encontravam organizações de apoio.",
+      "why": "A página passa a tratar do aplicativo, que era a ferramenta."
     },
     "why_it_matters": null
   },
-  "notice": "",
-  "for_maintainer": "A TODXS é uma organização, e o aplicativo dela sumiu. A página passa a ser do site TODXS na Luta, sobre HIV e direitos, fica como está ou sai do mapa?",
+  "notice": "O aplicativo não está mais no site da organização nem na Google Play.",
+  "for_maintainer": null,
   "challenge": {
     "agrees": true,
     "corrections": [

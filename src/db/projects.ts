@@ -26,10 +26,12 @@ export interface Project {
   last_activity: string;
   /** What stopped, or why the project ended. */
   ending: string;
+  /** Day of the last check, YYYY-MM-DD. */
+  checked_on: string | null;
   has_icon: boolean;
 }
 
-const COLUMNS = 'slug, name, url, summary, why_it_matters, category, second_category, subcategories, link_kind, place, places, format, formats, maker, maker_type, maker_group, status, last_activity, ending, has_icon';
+const COLUMNS = 'slug, name, url, summary, why_it_matters, category, second_category, subcategories, link_kind, place, places, format, formats, maker, maker_type, maker_group, status, last_activity, ending, has_icon, to_char(checked_on, \'YYYY-MM-DD\') as checked_on';
 
 export async function listProjects(): Promise<Project[]> {
   return (await database()).query<Project>(`select ${COLUMNS} from projects order by name`);

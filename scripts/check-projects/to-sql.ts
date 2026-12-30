@@ -20,6 +20,7 @@ export function updateFor(record: CheckRecord): string {
     status: decide(record),
     last_activity: last_sign ? `${brazilianDate(last_sign)} (${what.replace(/\.$/, '').replace(/^\p{Lu}(?=\p{Ll})/u, letter => letter.toLowerCase())})` : 'Não encontrado',
     ending: record.notice,
+    checked_on: record.checked,
     ...Object.fromEntries(Object.entries(record.changes).map(([column, change]) => [column, change.value])),
     ...(record.texts.summary && { summary: record.texts.summary.value }),
     ...(record.texts.why_it_matters && { why_it_matters: record.texts.why_it_matters.value }),

@@ -1,10 +1,10 @@
 {
   "slug": "pegabot",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "identity": {
     "answer": "yes",
     "url": "https://pegabot.com.br/",
-    "link_kind": "site",
+    "link_kind": "none",
     "proof": [
       {
         "url": "https://pegabot.com.br/",
@@ -13,21 +13,17 @@
     ]
   },
   "works": {
-    "answer": "unknown",
-    "tried": "Searched for the public profile @SenadoFederal on several visits: the results page opens with no result, because the service that does the analysis refuses the request. The refusal does not say whether it applies to everyone or only to this machine, and no announcement or news about it was found.",
-    "failure": null,
+    "answer": "no",
+    "tried": "Searched for the public profile @SenadoFederal on several visits: the results page opens with no result, because the service that does the analysis refuses the request. The refusal does not say whether it applies to everyone or only to this machine, and no announcement or news about it was found. Em 30/12/2026, o site não abre mais.",
+    "failure": "permanent",
     "proof": [
       {
-        "url": "https://pegabot.com.br/resultados?socialnetwork=twitter&profile=%40SenadoFederal&search_for=profile&limit=12",
-        "seen": "'Resultados' is empty; the 28% shown is only the example picture"
+        "url": "https://dns.google/resolve?name=pegabot.com.br&type=A",
+        "seen": "Em 30/12/2026, o registro de domínios .br responde que o endereço não existe (NXDOMAIN)"
       },
       {
-        "url": "https://backend.pegabot.com.br/botometer?socialnetwork=twitter&profile=%40SenadoFederal&search_for=profile&limit=1",
-        "seen": "403 'Forbidden', on repeated tries"
-      },
-      {
-        "url": "https://github.com/AppCivico/pegabot-backend",
-        "seen": "The public code depends on old Twitter addresses (users/show, statuses/user_timeline). The live version may differ"
+        "url": "https://pegabot.com.br/",
+        "seen": "Em 28/12/2026 a análise não respondia; em 30/12/2026 o site não abriu para nós nem para quem mantém o mapa"
       }
     ]
   },
@@ -55,13 +51,13 @@
   "changes": {},
   "texts": {
     "summary": {
-      "value": "Estima a probabilidade de uma conta do X (antigo Twitter) ser um robô.",
-      "why": "It only analyses Twitter accounts, not any social network: 'Por enquanto, a plataforma é integrada ao Twitter' (itsrio.org)."
+      "value": "Estimava a probabilidade de uma conta do X (antigo Twitter) ser um robô.",
+      "why": "O site saiu do ar."
     },
     "why_it_matters": null
   },
-  "notice": "",
-  "for_maintainer": "A busca do Pegabot não devolveu resultado daqui. Você pode testar uma conta no seu navegador e dizer se aparece uma nota?",
+  "notice": "O site saiu do ar: o endereço dele deixou de existir em dezembro de 2026.",
+  "for_maintainer": null,
   "challenge": {
     "agrees": true,
     "corrections": [

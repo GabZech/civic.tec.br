@@ -13,7 +13,7 @@ afterAll(() => database.close());
 const names = async () => (await database.query<{ name: string }>('select name from projects')).map(row => row.name);
 
 test('migrations create the first projects and run only once', async () => {
-  expect(await names()).toHaveLength(127);
+  expect(await names()).toHaveLength(121);
   expect(await migrate(database)).toEqual([]);
 });
 
@@ -38,17 +38,17 @@ test('the decisions category has four subcategories, each with its own projects'
   expect(await slugsIn('decisions')).toEqual({
     consultations: ['banlegis-curitiba-capiban', 'brasil-participativo', 'colab', 'participe', 'portal-e-cidadania', 'votenaweb'],
     budget: ['consulta-popular-rs', 'orcamento-participativo-digital-do-piaui', 'participe'],
-    campaigns: ['bonde', 'change-org-brasil', 'meu-rio', 'mudamos'],
+    campaigns: ['change-org-brasil', 'mudamos'],
     community: ['empurrando-juntas'],
   });
-  expect(await database.query("select slug from projects where 'decisions' in (category, second_category)")).toHaveLength(13);
+  expect(await database.query("select slug from projects where 'decisions' in (category, second_category)")).toHaveLength(11);
 });
 
 test('the fact-check category has three subcategories, each with its own projects', async () => {
   expect(await slugsIn('fact-check')).toEqual({
     news: ['agencia-lupa', 'boatos-org', 'comprova', 'e-farsas', 'fatima', 'fato-ou-boato', 'fato-ou-fake'],
-    circulating: ['monitor-de-whatsapp', 'pegabot', 'radar-aos-fatos'],
-    protection: ['agencia-lupa', 'fato-ou-boato', 'lupa-mundi'],
+    circulating: ['pegabot', 'radar-aos-fatos'],
+    protection: ['agencia-lupa', 'fato-ou-boato'],
   });
 });
 
@@ -68,7 +68,7 @@ test('the care category only has projects in which people do something', async (
 
 test('the rights category no longer has what is only nearby', async () => {
   expect(Object.keys(await slugsIn('rights'))).toEqual(['violence', 'my-rights', 'public-services', 'complaints', 'accessibility']);
-  expect(await database.query("select slug from projects where 'rights' in (category, second_category)")).toHaveLength(16);
+  expect(await database.query("select slug from projects where 'rights' in (category, second_category)")).toHaveLength(17);
 });
 
 test('every project has a place for the filter', async () => {
@@ -94,8 +94,9 @@ test('an address that asks for encryption also checks who the server is', () => 
 
 test('the check of December 2026 decided every project, and a link only leads to the project', async () => {
   const count = async (status: string) => (await database.query('select slug from projects where status = $1', [status])).length;
-  expect([await count('active'), await count('outdated'), await count('unverified'), await count('inactive')]).toEqual([89, 9, 10, 19]);
+  expect([await count('active'), await count('outdated'), await count('unverified'), await count('inactive')]).toEqual([87, 7, 7, 20]);
   expect(await database.query("select slug from projects where status in ('outdated', 'inactive') and coalesce(ending, '') = ''")).toEqual([]);
+  expect(await database.query("select slug from projects where checked_on is null or checked_on not between '2026-12-28' and '2026-12-30'")).toEqual([]);
   expect(await database.query("select slug from projects where link_kind = 'news' or (link_kind = 'none') <> (url is null)")).toEqual([]);
   expect(await database.query("select slug from projects where url ~ '(cidadera|ondefuiroubado|chegadefiufiu|votenaweb|votae[.]com[.]br|not[ií]cia|/news/)'")).toEqual([]);
 });

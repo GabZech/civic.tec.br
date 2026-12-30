@@ -8,7 +8,7 @@ Tocar em uma categoria não abre outra página: as outras somem, aparece acima d
 
 A pergunta e o assunto escolhido usam a cor da categoria. Cada assunto mostra quantos projetos tem, só com o número, à direita.
 
-Os filtros ficam sempre à vista, depois dos assuntos e menores que eles: lugar, formato, quem fez e "Só projetos ativos". Não há filtro de tema, porque os assuntos já fazem esse papel. Lugar não é o foco, porque estado é uma ideia distante para a maioria das pessoas: elas pensam em soluções gerais ou bem próximas. Cada filtro lista só as opções que ainda levam a algum projeto, de acordo com o assunto e os outros filtros escolhidos. O assunto tem prioridade: ao trocá-lo, um filtro que deixaria a lista vazia volta para "Todos". Um filtro some quando não ajudaria a reduzir a lista da categoria. "Remover filtros" limpa os filtros e também o assunto.
+Os filtros ficam sempre à vista, depois dos assuntos e menores que eles: lugar, formato, quem fez e "Só ferramentas ativas". Não há filtro de tema, porque os assuntos já fazem esse papel. Lugar não é o foco, porque estado é uma ideia distante para a maioria das pessoas: elas pensam em soluções gerais ou bem próximas. Cada filtro lista só as opções que ainda levam a algum projeto, de acordo com o assunto e os outros filtros escolhidos. O assunto tem prioridade: ao trocá-lo, um filtro que deixaria a lista vazia volta para "Todos". Um filtro some quando não ajudaria a reduzir a lista da categoria. "Remover filtros" limpa os filtros e também o assunto.
 
 A base tem formatos e autores descritos com muitas palavras diferentes, então os filtros usam grupos maiores:
 
@@ -23,11 +23,13 @@ Os assuntos de cada categoria estão na [taxonomia](taxonomy.md#subcategorias). 
 
 ## Ver um projeto
 
+Nos textos do site, o projeto é sempre chamado de ferramenta, e a situação concorda com essa palavra: ativa, desatualizada, não verificada ou inativa. Os endereços começam com `/ferramentas/`.
+
 Tocar em um projeto abre um painel sobre a lista, para ninguém perder o lugar em que estava. Ele fecha no X, com Esc, tocando fora ou com o botão voltar do navegador. Fica sempre no centro da tela, no celular e no computador.
 
 - **Mostra:** situação, o que faz, por que importa, quem fez, onde, categorias, cada uma em uma caixa, formato e último sinal de atividade, com a data antes do que ela significa.
 - **Por que importa?:** uma ou duas frases sobre como aquele tipo de ferramenta ajuda a participar da vida pública. Os textos não elogiam os projetos, porque [endossar não é um objetivo](proposition.md#-o-que-não-é-objetivo).
-- **Avisos:** um texto em amarelo explica quando o projeto acabou, parou de ser atualizado, não foi verificado ou perdeu o endereço. Também aparece em um projeto ativo quando só uma parte dele parou.
+- **Avisos:** um texto em amarelo explica quando o projeto acabou, parou de ser atualizado, não foi verificado ou perdeu o endereço. Também aparece em um projeto ativo quando só uma parte dele parou. Em um inativo, termina com a data da última checagem.
 - **Botões:** o principal, em amarelo claro e à direita, leva ao site do projeto; "Sugerir mudança" abre o [formulário](#adicionar-um-projeto-ou-sugerir-uma-mudança). Quando o projeto não tem mais um endereço próprio, não há botão, porque o mapa não leva a reportagens.
 - **Endereço próprio:** cada projeto tem um link que pode ser compartilhado. Ele também precisa funcionar como página completa, porque o [MVP](epics.md) inclui aparecer no Google.
 
@@ -35,7 +37,7 @@ Tocar em um projeto abre um painel sobre a lista, para ninguém perder o lugar e
 
 Os dois casos usam o mesmo formulário, em um painel igual ao dos projetos e sem pedir uma conta.
 
-- **Adicionar projeto:** pede o link, o nome, o que ele faz e onde funciona. "Por que importa?", categoria e e-mail são opcionais, e a categoria começa em "Não sei". Quem fez e formato não são perguntados, então ficam para a triagem.
+- **Adicionar ferramenta:** pede o link, o nome, o que ele faz e onde funciona. "Por que importa?", categoria e e-mail são opcionais, e a categoria começa em "Não sei". Quem fez e formato não são perguntados, então ficam para a triagem.
 - **Destino de cada informação:** cada campo diz onde o texto vai aparecer no site, ou avisa que só quem avalia o envio vai ver.
 - **Limite de 140 caracteres:** vale para o resumo e para "Por que importa?". A tela conta os caracteres e deixa passar do limite enquanto a pessoa escreve, mas não envia.
 - **Por que importa?:** se ficar em branco e o projeto for aprovado, um texto será gerado por IA, e o formulário avisa isso.

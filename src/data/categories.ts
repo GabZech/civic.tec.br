@@ -106,7 +106,7 @@ export const categories: Category[] = [
 export const categoryName = (id: string) => categories.find(category => category.id === id)?.name ?? id;
 
 /** In the order of the lists. */
-export const statusName = { active: 'Ativo', outdated: 'Desatualizado', unverified: 'Não verificado', inactive: 'Inativo' } as const;
+export const statusName = { active: 'Ativa', outdated: 'Desatualizada', unverified: 'Não verificada', inactive: 'Inativa' } as const;
 
 /** Groups of the filters, in the order they are listed. */
 export const formatName = {

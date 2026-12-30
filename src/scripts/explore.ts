@@ -1,5 +1,5 @@
 // Opens categories, filters and projects on the home page. The address always says what is open:
-// /categorias/<category>/<subcategory>?lugar=…&formato=…&quem=…&ativos=1&mostrar=24, or /projetos/<slug> over the list.
+// /categorias/<category>/<subcategory>?lugar=…&formato=…&quem=…&ativos=1&mostrar=24, or /ferramentas/<slug> over the list.
 import { statusName } from '../data/categories.ts';
 import { nearness, type Location } from '../lib/nearby.ts';
 import { pageTitle, WHOLE_CATEGORY } from '../lib/titles.ts';
@@ -33,7 +33,7 @@ let wantedProject = ''; // the answer for a project closed in the meantime is ig
 const list = (card: HTMLElement, name: string) => card.dataset[name]!.split('|');
 const valuesOf = (card: HTMLElement, select: HTMLSelectElement) => list(card, { place: 'places', format: 'formats', maker: 'maker' }[select.id]!);
 const isActive = (card: HTMLElement) => card.dataset.status === 'active';
-const isProject = (path: string) => path.startsWith('/projetos/');
+const isProject = (path: string) => path.startsWith('/ferramentas/');
 
 /** Whether a card fits the subcategory and every filter in use, leaving one filter out if asked. */
 const matches = (card: HTMLElement, except?: HTMLSelectElement) =>
@@ -106,7 +106,7 @@ function showNearby(first?: HTMLElement) {
   const distance = here && first && !placeSelect!.value ? nearness(placesOf(first), here) : 3;
   const line = find('#near');
   line.hidden = distance > 1;
-  if (!line.hidden) line.textContent = `Primeiro, os projetos perto de você: ${distance === 0 ? here!.city : here!.state}, segundo a sua conexão.`;
+  if (!line.hidden) line.textContent = `Primeiro, as ferramentas perto de você: ${distance === 0 ? here!.city : here!.state}, segundo a sua conexão.`;
 }
 
 /** Brings the nearest projects to the front of each status. Without a location, the order stays as it came. */

@@ -509,11 +509,11 @@ html:has(dialog[open]) { overflow: hidden; background: #466d92; } /* the dimmed 
   body { padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
   .page { border: 0; border-radius: 0; }
   .header { padding: 8px 12px; }
-  .brand { gap: 6px; font-size: 27px; }
-  .brand img { height: 25px; }
-  .header { gap: 8px; }
+  .brand { gap: 5px; font-size: 25px; }
+  .brand img { height: 23px; }
+  .header { gap: 6px; }
   .header nav { gap: 6px; font-size: 14px; }
-  .header .button { padding: 0 9px; font-size: 14px; }
+  .header .button { padding: 0 8px; font-size: 14px; }
   .home { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 16px; }
   h1 { font-size: 30px; }
   .categories { gap: 8px; }
@@ -547,11 +547,19 @@ html:has(dialog[open]) { overflow: hidden; background: #466d92; } /* the dimmed 
 }
 
 /* The narrowest phones: the brand and both buttons still share one line */
-@media (max-width: 374px) {
+@media (max-width: 389px) {
   .brand { gap: 4px; font-size: 22px; -webkit-text-stroke-width: 2.5px; }
   .brand img { height: 21px; }
   .header nav { gap: 2px; font-size: 13px; }
   .header .button { padding: 0 7px; font-size: 13px; }
+}
+@media (max-width: 349px) {
+  .brand { gap: 3px; font-size: 19px; -webkit-text-stroke-width: 2px; }
+  .brand img { height: 18px; }
+  .header { padding: 8px 12px; gap: 4px; }
+  .header nav { gap: 0; }
+  .header .nav-link { padding: 0 4px; }
+  .header .button { padding: 0 6px; font-size: 12px; }
 }
 
 .button.plain { min-height: 44px; background: #fff; }

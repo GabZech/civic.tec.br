@@ -9,12 +9,12 @@ O civic.tec.br é um único programa ligado a um banco de dados, os dois em São
 | **Páginas** | Página inicial, uma lista por categoria e assunto e uma página por projeto, montadas no servidor para que o Google e os agentes leiam o conteúdo sem depender de JavaScript | `src/pages/`, `src/components/`, `src/layouts/`, `src/styles/` |
 | **Exploração** | Abre categorias, filtros e projetos sem sair da página inicial. O endereço sempre diz o que está aberto | `src/scripts/explore.ts` |
 | **Categorias** | Nomes, perguntas e assuntos. O banco guarda só os identificadores | `src/data/categories.ts` |
-| **Dados para agentes** | Os mesmos projetos das páginas, em `/projetos.json` | `src/pages/projetos.json.ts` |
+| **Dados para agentes** | Os mesmos projetos das páginas, em `/ferramentas.json` | `src/pages/ferramentas.json.ts` |
 | **Localização** | Estima a cidade e o estado de quem visita, em `/perto.json`, para mostrar antes os projetos próximos. Usa só o que a Vercel informa em cada acesso e não guarda nada, nem a cópia pronta | `src/pages/perto.json.ts`, `src/lib/nearby.ts` |
 | **Entrada** | Login com o GitHub. Só uma conta é aceita, a de quem mantém o mapa | `src/pages/entrar/`, `src/lib/` |
 | **Proteção** | Decide quem vê o quê, fecha o site antes do lançamento e define as regras de segurança do navegador e das cópias prontas | `src/middleware.ts` |
 | **Área de revisão** | Página que só quem mantém o mapa abre. Ainda não tem fila de aprovação | `src/pages/revisao.astro` |
-| **Banco de dados** | Guarda os projetos. Hoje tem 127, conferidos em dezembro de 2026 | `migrations/`, `src/db/` |
+| **Banco de dados** | Guarda os projetos. Hoje tem 121, conferidos em dezembro de 2026 | `migrations/`, `src/db/` |
 | **Checagem** | Regras em código decidem a situação de cada projeto a partir das provas que agentes de IA registram, e transformam o resultado em uma migração. Roda fora do site, quando alguém pede | `.claude/skills/check-projects/`, `scripts/check-projects/`, `checks/` |
 
 ## Como os dados circulam
