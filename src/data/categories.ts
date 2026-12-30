@@ -18,13 +18,10 @@ export interface Category {
   subcategories: Subcategory[];
 }
 
-const KNOW = 'O que você quer saber?';
-const DO = 'O que você quer fazer?';
-
 /** In the order of the home page. Colours live in global.css, by data-category. */
 export const categories: Category[] = [
   {
-    id: 'politics', name: 'Acompanhar política e governo', verb: 'acompanhar', question: KNOW,
+    id: 'politics', name: 'Acompanhar política e governo', verb: 'acompanhar', question: 'O que você quer acompanhar?',
     subcategories: [
       { id: 'politicians', name: 'O que os políticos fazem', hint: 'Votos, presença e promessas',
         search: 'político parlamentar deputado senador vereador congresso câmara senado votação mandato' },
@@ -41,7 +38,7 @@ export const categories: Category[] = [
     ],
   },
   {
-    id: 'decisions', name: 'Participar de decisões', verb: 'participar', question: DO,
+    id: 'decisions', name: 'Participar de decisões', verb: 'participar', question: 'Como você quer participar?',
     subcategories: [
       { id: 'consultations', name: 'Opinar sobre leis e planos do governo', hint: 'Projetos de lei e consultas públicas',
         search: 'consulta pública participação opinar proposta democracia' },
@@ -54,7 +51,7 @@ export const categories: Category[] = [
     ],
   },
   {
-    id: 'voting', name: 'Escolher em quem votar', verb: 'votar', question: KNOW,
+    id: 'voting', name: 'Escolher em quem votar', verb: 'votar', question: 'O que você quer saber antes de votar?',
     subcategories: [
       { id: 'candidates', name: 'Quem são os candidatos', hint: 'Histórico, bens e propostas',
         search: 'candidato eleição política voto TSE' },
@@ -69,7 +66,7 @@ export const categories: Category[] = [
     ],
   },
   {
-    id: 'fact-check', name: 'Verificar informações', verb: 'verificar', question: KNOW,
+    id: 'fact-check', name: 'Verificar informações', verb: 'verificar', question: 'O que você quer verificar?',
     subcategories: [
       { id: 'news', name: 'Se uma informação ou notícia é verdade', hint: 'Checagens, inclusive sobre eleições',
         search: 'fake news notícia falsa mentira boato checagem desinformação fato verdade' },
@@ -95,7 +92,7 @@ export const categories: Category[] = [
     ],
   },
   {
-    id: 'region', name: 'Conhecer e monitorar sua região', verb: 'monitorar', question: KNOW,
+    id: 'region', name: 'Conhecer e monitorar sua região', verb: 'monitorar', question: 'O que você quer saber sobre a sua região?',
     subcategories: [
       { id: 'safety', name: 'Se a região é segura', hint: 'Tiroteios, roubos e assédio',
         search: 'segurança pública crime violência polícia perigo' },
@@ -112,7 +109,7 @@ export const categories: Category[] = [
     ],
   },
   {
-    id: 'care', name: 'Contribuir para o lugar onde vive', verb: 'contribuir', question: DO,
+    id: 'care', name: 'Contribuir para o lugar onde vive', verb: 'contribuir', question: 'Como você quer contribuir?',
     subcategories: [
       { id: 'report-problem', name: 'Avisar de um problema na rua', hint: 'Buracos, iluminação e água',
         search: 'problema urbano zeladoria rua buraco iluminação prefeitura' },
