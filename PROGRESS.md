@@ -52,4 +52,4 @@ O formulário só pode abrir ao público depois da etapa 4, porque antes dela a 
 
 ## Próximo passo
 
-A definição está em `docs/vision/proposition.md`. Falta quem mantém o mapa decidir quando um código sem site ou aplicativo pronto entra, e se o Orçamentômetro continua no mapa. Depois, preparar a prévia do formulário.
+A definição está em `docs/vision/proposition.md`. Falta quem mantém o mapa decidir quando um código sem site ou aplicativo pronto entra. Depois, preparar a prévia do formulário.
