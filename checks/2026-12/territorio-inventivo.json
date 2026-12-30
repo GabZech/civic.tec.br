@@ -1,0 +1,112 @@
+{
+  "slug": "territorio-inventivo",
+  "checked": "2026-12-30",
+  "identity": {
+    "answer": "no",
+    "url": "https://circocrescereviver.org.br/territorio-inventivo/",
+    "link_kind": "none",
+    "proof": [
+      {
+        "url": "https://circocrescereviver.org.br/territorio-inventivo/",
+        "seen": "Aparece em buscas como a página \"Território Inventivo\", com galeria de verbetes, filtros e busca; hoje dá erro 500"
+      },
+      {
+        "url": "https://istoe.com.br/plataforma-digital-resgata-historia-de-bairro-no-centro-do-rio",
+        "seen": "Endereço atual do mapa: é uma reportagem, e bloqueia visitas desta rede"
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "Abri a plataforma e a página sobre ela em momentos diferentes: as duas dão erro 500, embora o site do circo abra. O endereço citado em uma notícia de julho de 2026, territorioinventivo.br, não existe. O aplicativo está na App Store, mas não o instalei. Em 30/12/2026, falhou de novo.",
+    "failure": "repeated",
+    "proof": [
+      {
+        "url": "https://circocrescereviver.org.br/territorio-inventivo/",
+        "seen": "Erro 500, página em branco"
+      },
+      {
+        "url": "https://circocrescereviver.org.br/territorio-inventivo/sobre",
+        "seen": "Erro 500"
+      },
+      {
+        "url": "https://circocrescereviver.org.br/",
+        "seen": "O site do circo abre normalmente"
+      },
+      {
+        "url": "https://circocrescereviver.org.br/territorio-inventivo/",
+        "seen": "Erro 500 em 30/12/2026"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2026-07-24",
+    "what": "anúncio de exposição feita com o conteúdo da plataforma",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://diariodorio.com/muhcab-recebe-exposicao-imersiva-sobre-a-historia-da-pequena-africa/",
+        "seen": "Notícia de 24/07/26: a mostra \"foi criada a partir do conteúdo da plataforma digital Território Inventivo\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Circo Crescer e Viver",
+      "why": "É o nome completo de quem criou a plataforma.",
+      "proof": [
+        {
+          "url": "https://diariodorio.com/circo-crescer-e-viver-lanca-projeto-digital-dedicado-a-memoria-da-cidade-nova/",
+          "seen": "\"o Circo lança no dia 28 de junho o projeto 'Território Inventivo'\""
+        }
+      ]
+    },
+    "formats": {
+      "value": [
+        "map",
+        "archive",
+        "app"
+      ],
+      "why": "É uma enciclopédia com os verbetes localizados no mapa, e há um aplicativo do projeto.",
+      "proof": [
+        {
+          "url": "https://diariodorio.com/circo-crescer-e-viver-lanca-projeto-digital-dedicado-a-memoria-da-cidade-nova/",
+          "seen": "\"enciclopédia interativa com georreferenciamento, fotos e informações\""
+        },
+        {
+          "url": "https://apps.apple.com/br/app/territ%C3%B3rio-inventivo/id6738393160",
+          "seen": "Aplicativo \"Território Inventivo\", do Circo Crescer e Viver, versão 1.03"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Enciclopédia que reunia mapa, fotos e cerca de 300 verbetes sobre a história da Cidade Nova, no Rio, e arredores, desde 1811.",
+      "why": "O projeto saiu do ar."
+    },
+    "why_it_matters": null
+  },
+  "notice": "A plataforma não abre: deu erro em todas as tentativas.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "identity: encontrado o endereço da plataforma, no site do Circo Crescer e Viver",
+      "works: de \"unknown\" para \"no\", com falha temporária: o endereço dá erro 500, e o resto do site do circo abre",
+      "formats: inclui o aplicativo para iPhone",
+      "care.what: frase curta para o público",
+      "for_maintainer: a pergunta foi respondida"
+    ]
+  }
+}

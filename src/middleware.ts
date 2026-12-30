@@ -33,7 +33,8 @@ export const onRequest = defineMiddleware(async (context, next) => {
 
   // Vercel keeps a ready copy, so visits and robots neither run code nor wake the database. A new deploy discards it.
   const isPublicPage = siteIsOpen() && !needsLogin && !ALWAYS_OPEN.test(pathname);
-  if (isPublicPage && context.request.method === 'GET' && [200, 404].includes(response.status)) {
+  const isPersonal = response.headers.get('cache-control')?.includes('no-store');
+  if (isPublicPage && !isPersonal && context.request.method === 'GET' && [200, 404].includes(response.status)) {
     response.headers.set('cache-control', 'public, max-age=0, must-revalidate');
     response.headers.set('vercel-cdn-cache-control', 'max-age=86400');
   }

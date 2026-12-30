@@ -1,0 +1,90 @@
+{
+  "slug": "banlegis-curitiba-capiban",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://banlegis-curitiba-2026.netlify.app/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://banlegis-curitiba-2026.netlify.app/",
+        "seen": "\"Acompanhe as propostas de quem vive em Curitiba, da sugestão à decisão da Câmara.\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri a teia de temas, a página de dados e a de tramitação, e cliquei na história \"Pets no ônibus\".",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://banlegis-curitiba-2026.netlify.app/",
+        "seen": "Teia com 491 ideias em 16 temas aparece na tela"
+      },
+      {
+        "url": "https://banlegis-curitiba-2026.netlify.app/tramitacao/",
+        "seen": "24 histórias com situação, cronologia e fontes; a dos pets no ônibus abriu"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-11",
+    "proof": [
+      {
+        "url": "https://banlegis-curitiba-2026.netlify.app/dados/",
+        "seen": "\"Curitiba · agosto de 2022 a novembro de 2026\", período das 491 fichas"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-27",
+    "what": "Edição 12 publicada",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://banlegis-curitiba-2026.netlify.app/",
+        "seen": "\"Edição 12 · 27/12/2026\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Thiago Perez Bernardes de Moraes",
+      "why": "O site credita publicamente o autor; o mapa dizia \"Pessoa ou coletivo independente\".",
+      "proof": [
+        {
+          "url": "https://banlegis-curitiba-2026.netlify.app/sobre/",
+          "seen": "\"Projeto independente de Thiago Perez Bernardes de Moraes\""
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Pessoa",
+      "why": "O projeto é de uma pessoa.",
+      "proof": [
+        {
+          "url": "https://banlegis-curitiba-2026.netlify.app/sobre/",
+          "seen": "\"A responsabilidade editorial é do autor.\""
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "freshness.until: de 26/12/2026, data em que os dados foram gerados, para novembro de 2026, data das fichas mais novas."
+    ]
+  }
+}

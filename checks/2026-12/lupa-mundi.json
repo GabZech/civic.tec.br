@@ -1,0 +1,74 @@
+{
+  "slug": "lupa-mundi",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.agencialupa.org/lupa-mundi/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.agencialupa.org/lupa-mundi/",
+        "seen": "'O LupaMundi - Mapa das Legislações sobre Desinformação é um mapa interativo'"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the map and clicked on Brazil: its laws, sources and topics open.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.agencialupa.org/lupa-mundi/",
+        "seen": "Panel 'Brasil' opens with text, references and topics"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2023-10",
+    "proof": [
+      {
+        "url": "https://docs.google.com/spreadsheets/d/1pRwX8SJQd9MXDQ8zkq0opkGNIqUHqNVLetoslRIaSv8/export?format=csv",
+        "seen": "Public sheet that feeds the map: the newest month cited is October 2023; 2024 and 2025 appear only as future milestones of a British law"
+      },
+      {
+        "url": "https://www.agencialupa.org/lupa-mundi/",
+        "seen": "The Brazil entry still says Congress 'está debatendo' PL 2630/2020"
+      },
+      {
+        "url": "https://www.gazetadopovo.com.br/republica/lira-diz-que-pl-das-fake-news-nao-sera-votado-e-que-grupo-de-trabalho-vai-discutir-novo-texto/",
+        "seen": "Headline: Lira says the bill will not be voted (April 2024)"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2023-11-23",
+    "what": "Última alteração na página do mapa",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://pythoniccafe.gitlab.io/lupa-mapa-leis-desinformacao/",
+        "seen": "The server gives 23 Nov 2023 as the last change of the map page"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "no",
+    "reason": "Trata das leis de vários países, e não do Brasil em especial. Retirado por decisão de quem mantém o mapa.",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Mapa interativo das leis sobre desinformação em vários países, com informações reunidas até 2023.",
+      "why": "It no longer fits its state: the data stopped in 2023."
+    },
+    "why_it_matters": null
+  },
+  "notice": "As leis mostradas no mapa vão só até 2023.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

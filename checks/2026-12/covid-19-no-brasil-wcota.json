@@ -1,0 +1,66 @@
+{
+  "slug": "covid-19-no-brasil-wcota",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://covid19br.wcota.me/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://covid19br.wcota.me/",
+        "seen": "\"Monitoramento do número de casos de COVID-19 no Brasil\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri o painel: totais, vacinação e tabelas por estado e município aparecem.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://covid19br.wcota.me/",
+        "seen": "37.085.520 casos e 699.310 óbitos, com mapa, séries e tabelas"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2023-03-18",
+    "proof": [
+      {
+        "url": "https://covid19br.wcota.me/",
+        "seen": "\"Dados consolidados até: 18 de março de 2023\""
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2023-03-31",
+    "what": "Aviso de que os dados não seriam mais atualizados",
+    "ended": true,
+    "proof": [
+      {
+        "url": "https://covid19br.wcota.me/",
+        "seen": "\"A atualização dos dados foi interrompida no dia 31 de março de 2023\"; \"foi decidida a não atualização dos dados\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Guarda a série de casos e mortes por covid-19 em cada município e estado, além da vacinação, até março de 2023.",
+      "why": "O texto atual não diz que os dados param em 2023 e dá a entender que a vacinação está por município."
+    },
+    "why_it_matters": null
+  },
+  "notice": "Os dados pararam em março de 2023, quando o Ministério da Saúde mudou a forma de divulgá-los.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

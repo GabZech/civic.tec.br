@@ -1,0 +1,82 @@
+{
+  "slug": "voaa",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://nova.voaa.me/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://nova.voaa.me/",
+        "seen": "Página da Voaa: \"plataforma de vaquinhas do Brasil com 100% das histórias verificadas\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri a lista e cinco vaquinhas, que levam ao site da Vaquinha do Razões. No horário de Brasília, elas abrem com história e valor arrecadado, mas todas aparecem como \"Encerrada\", sem opção de doar. O filtro \"Abertas\" não mostra nenhuma. Com o navegador em outro fuso, o mesmo clique dá \"Nenhuma vaquinha encontrada\". Não doei.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://nova.voaa.me/campanhas",
+        "seen": "Lista com 12 vaquinhas; com o filtro \"Abertas\", \"Nenhuma vaquinha encontrada\""
+      },
+      {
+        "url": "https://vaquinhadorazoes.com/vaquinha/21082612036308",
+        "seen": "Primeira vaquinha da lista, aberta no horário de Brasília: história, 448 doadores e \"Encerrada\""
+      },
+      {
+        "url": "https://vaquinhadorazoes.com/vaquinha/21082615036308",
+        "seen": "A mesma vaquinha, com o navegador em outro fuso: \"Nenhuma vaquinha encontrada\""
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "live",
+    "until": "2026-10-30",
+    "proof": [
+      {
+        "url": "https://nova.voaa.me/campanhas",
+        "seen": "Os dados que a página carrega trazem 30/10/2026 como o encerramento mais recente entre as 12 vaquinhas da lista"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-08-21",
+    "what": "lançamento da vaquinha mais recente",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://nova.voaa.me/campanhas",
+        "seen": "Os dados que a página carrega trazem 21/08/2026 como a data de criação da primeira vaquinha em \"Mais Recentes\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Vaquinhas escolhidas pela equipe, para causas como saúde e moradia. A Voaa afirma verificar cada história antes de publicar.",
+      "why": "O texto atual não diz para que são as vaquinhas e trata a verificação como fato, quando é o que a própria Voaa afirma."
+    },
+    "why_it_matters": null
+  },
+  "notice": "Em 28 de dezembro de 2026, não havia nenhuma vaquinha aberta para doação. As últimas foram encerradas em outubro.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "works: as vaquinhas abrem para quem está no horário de Brasília. O erro \"Nenhuma vaquinha encontrada\" surge quando o navegador usa outro fuso, porque o link inclui a hora local",
+      "Todas as vaquinhas da lista estão encerradas, e o filtro \"Abertas\" não mostra nenhuma",
+      "freshness: ritmo \"live\" no lugar de \"community\", porque quem publica é a equipe e uma vaquinha encerrada já não serve para doar; a data vem do encerramento mais recente",
+      "care: data de lançamento confirmada nos dados da página, e não deduzida do código",
+      "notice: novo",
+      "texts.summary: sem afirmar que só há saúde e moradia",
+      "for_maintainer: a pergunta foi respondida"
+    ]
+  }
+}

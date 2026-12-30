@@ -1,0 +1,76 @@
+{
+  "slug": "156-curitiba",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "no",
+    "url": "https://play.google.com/store/apps/details?id=br.org.curitiba.ici.curitiba156",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.curitiba.pr.gov.br/noticias/aplicativo-do-156-cresce-em-numero-de-registros-e-torna-se-o-principal-canal-de-comunicacao-com-a-prefeitura/77393",
+        "seen": "O endereço atual é de uma notícia da prefeitura e bloqueia esta rede (Access Denied)"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=br.org.curitiba.ici.curitiba156",
+        "seen": "Página do aplicativo \"Curitiba 156\", da Prefeitura Municipal de Curitiba"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Conferi a página na Google Play e as avaliações recentes. Não instalei o aplicativo nem abri um pedido.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://play.google.com/store/apps/details?id=br.org.curitiba.ici.curitiba156",
+        "seen": "Disponível para instalar; avaliação de 9/12/2026 conta como foi abrir um chamado de manutenção de via e pede um campo de observação"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2026-10-20",
+    "what": "atualização do aplicativo",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://play.google.com/store/apps/details?id=br.org.curitiba.ici.curitiba156",
+        "seen": "\"Atualizado em 20 de out. de 2026\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "name": {
+      "value": "Curitiba 156",
+      "why": "É o nome que a prefeitura usa no aplicativo.",
+      "proof": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=br.org.curitiba.ici.curitiba156",
+          "seen": "\"Curitiba 156\", da Prefeitura Municipal de Curitiba"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "changes.name: nome oficial do aplicativo",
+      "care: registrado que existe o Curitiba App, sem anúncio de que ele encerrou o Curitiba 156"
+    ]
+  }
+}

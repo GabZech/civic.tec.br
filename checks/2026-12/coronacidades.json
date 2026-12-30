@@ -1,0 +1,104 @@
+{
+  "slug": "coronacidades",
+  "checked": "2026-12-30",
+  "identity": {
+    "answer": "yes",
+    "url": "https://coronacidades.org/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://coronacidades.org/",
+        "seen": "\"Apoio gratuito aos municípios na resposta ao coronavírus\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri a lista de ferramentas e o guia de rastreamento de contatos: funcionam. Os painéis Farol Covid e Escola Segura não responderam.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://coronacidades.org/guia-coronacidades-para-rastreamento-de-contatos-no-brasil/",
+        "seen": "Guia completo abre, com link para PDF"
+      },
+      {
+        "url": "https://farolcovid.coronacidades.org/",
+        "seen": "Erro 522: o servidor do painel não responde"
+      },
+      {
+        "url": "https://escolasegura.coronacidades.org/",
+        "seen": "Erro 522: o servidor não responde"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2021-08-05",
+    "proof": [
+      {
+        "url": "https://coronacidades.org/",
+        "seen": "Notícia mais recente: 5 de agosto de 2021"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2021-08-05",
+    "what": "Notícia mais recente publicada no site",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://coronacidades.org/",
+        "seen": "5 de agosto de 2021"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "no",
+    "reason": "Foi feito para gestores públicos. Retirado por decisão de quem mantém o mapa.",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Impulso, Instituto Arapyaú e IEPS",
+      "why": "O site diz quem fez; o mapa dizia \"Autoria a conferir\".",
+      "proof": [
+        {
+          "url": "https://coronacidades.org/instituicoes/",
+          "seen": "\"Nós, Impulso, Arapyau e IEPS, estamos alocando todos os nossos esforços\""
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Organizações sem fins lucrativos",
+      "why": "O site descreve as três assim.",
+      "proof": [
+        {
+          "url": "https://coronacidades.org/instituicoes/",
+          "seen": "As três são descritas como organizações sem fins lucrativos"
+        }
+      ]
+    },
+    "maker_group": {
+      "value": "organization",
+      "why": "Acompanha a autoria encontrada.",
+      "proof": [
+        {
+          "url": "https://coronacidades.org/instituicoes/",
+          "seen": "Três organizações sem fins lucrativos"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "O site não recebe novidades desde agosto de 2021. Os guias ainda abrem, mas os painéis Farol Covid e Escola Segura não responderam.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "works e notice: a ferramenta Escola Segura também está fora do ar."
+    ]
+  }
+}

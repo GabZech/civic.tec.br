@@ -1,0 +1,69 @@
+{
+  "slug": "de-olho-nos-ruralistas",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://deolhonosruralistas.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://deolhonosruralistas.com.br/",
+        "seen": "De Olho nos Ruralistas - Observatório do Agronegócio no Brasil"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri a página inicial, a reportagem mais recente e a página Quem Somos.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://deolhonosruralistas.com.br/2026/12/01/chico-buarque-terra/",
+        "seen": "Texto sobre o documentário abre completo"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-01",
+    "proof": [
+      {
+        "url": "https://deolhonosruralistas.com.br/2026/12/01/chico-buarque-terra/",
+        "seen": "Publicado em 01/12/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-19",
+    "what": "novo vídeo no canal do observatório",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.youtube.com/channel/UCg0ltZmZAXnr9zHUFswKI7A",
+        "seen": "Vídeo sobre o fogo na Amazônia, publicado em 19/12/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Observatório do agronegócio com reportagens, relatórios e vídeos.",
+      "why": "O site não apresenta um programa em vídeo: tem reportagens, relatórios (em \"Publicações\") e vídeos avulsos no YouTube."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "care: vídeo mais recente que a última reportagem",
+      "texts.summary: o site não apresenta mais um programa, e sim reportagens, relatórios e vídeos"
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "museu-da-pessoa",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://museudapessoa.org/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://museudapessoa.org/historias/",
+        "seen": "O endereço aparece em buscas como a página de histórias do Museu da Pessoa; não abriu desta rede"
+      },
+      {
+        "url": "https://abcdoabc.com.br/museu-da-pessoa-colecao-futebol-varzea",
+        "seen": "Notícia sobre a plataforma do Museu da Pessoa"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "O site recusa visitas desta rede com erro 403, então procurei provas de outros. Uma reportagem de novembro de 2026 descreve uma coleção com 18 depoimentos em vídeo, com acesso gratuito pelo portal do museu. Em dezembro, outro museu divulgou uma exposição virtual feita em parceria.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.bs9.com.br/estado/2026/11/20/acervo-digital-preserva-memoria-de-pescadores-e-trabalhadores-portuarios-da-baixada-santista-sp-e-sao-luis-ma.html",
+        "seen": "20/11/2026: \"O acesso ao acervo é gratuito e pode ser feito diretamente pelo portal do Museu da Pessoa\""
+      },
+      {
+        "url": "https://www.museudadiversidadesexual.org.br/noticias/exposicao-virtual-memoria-pajuba",
+        "seen": "Lançamento da exposição virtual \"Memória Pajubá\", com 20 histórias de vida, no sábado, 5 de dezembro"
+      },
+      {
+        "url": "https://museudapessoa.org/",
+        "seen": "Erro 403 da CloudFront nesta rede: \"Request blocked\""
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": "2026-12-05",
+    "proof": [
+      {
+        "url": "https://www.museudadiversidadesexual.org.br/noticias/exposicao-virtual-memoria-pajuba",
+        "seen": "Lançamento marcado para \"5 de dezembro (sábado)\", o que corresponde a 2026, em parceria com o Museu da Pessoa"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-05",
+    "what": "lançamento da exposição virtual Memória Pajubá",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.museudadiversidadesexual.org.br/noticias/exposicao-virtual-memoria-pajuba",
+        "seen": "Lançamento marcado para \"5 de dezembro (sábado)\", o que corresponde a 2026, em parceria com o Museu da Pessoa"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "works: de \"unknown\" para \"yes\", com reportagem de 20/11/2026 sobre uma coleção que se acessa no portal",
+      "freshness e care: de agosto para dezembro de 2026",
+      "for_maintainer: retirado, porque há prova recente de uso"
+    ]
+  }
+}

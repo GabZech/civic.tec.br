@@ -1,0 +1,83 @@
+{
+  "slug": "vakinha",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.vakinha.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.vakinha.com.br/",
+        "seen": "Página do Vakinha com \"Criar vaquinha\" e \"Buscar vaquinhas\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri a lista de vaquinhas e uma campanha, com valor arrecadado, chave Pix e texto. Não doei nem criei campanha.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.vakinha.com.br/vaquinhas/explore",
+        "seen": "Lista de campanhas com valores, metas e filtros por estado e categoria"
+      },
+      {
+        "url": "https://www.vakinha.com.br/vaquinha/ajude-a-andreia-a-voltar-a-dancar",
+        "seen": "Página da campanha abre, com chave Pix e \"Vaquinha criada em: 17/12/2026\""
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": "2026-12-17",
+    "proof": [
+      {
+        "url": "https://www.vakinha.com.br/vaquinha/ajude-a-andreia-a-voltar-a-dancar",
+        "seen": "\"Vaquinha criada em: 17/12/2026\""
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-28",
+    "what": "publicação no blog",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.vakinha.com.br/blog",
+        "seen": "Texto datado de 28 dez 2026 em \"Todas as publicações\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "formats": {
+      "value": [
+        "site",
+        "app"
+      ],
+      "why": "Também há aplicativo, com links para as duas lojas no rodapé do site.",
+      "proof": [
+        {
+          "url": "https://www.vakinha.com.br/",
+          "seen": "\"Baixe nosso App\", com links para o Google Play e a App Store"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "care.what: frase curta para o público"
+    ]
+  }
+}

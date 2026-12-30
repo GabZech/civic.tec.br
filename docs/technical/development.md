@@ -12,7 +12,7 @@ npm ci
 npm run dev
 ```
 
-O site abre em `http://localhost:4321`, aberto ao público e com um banco temporário que já traz os 133 projetos da pesquisa inicial. Não é preciso instalar o Postgres. A área de revisão pede o login do GitHub, que só funciona no site publicado.
+O site abre em `http://localhost:4321`, aberto ao público e com um banco temporário que já traz os projetos da pesquisa inicial. Não é preciso instalar o Postgres. A área de revisão pede o login do GitHub, que só funciona no site publicado.
 
 ## Testar
 

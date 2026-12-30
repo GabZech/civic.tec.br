@@ -1,0 +1,68 @@
+{
+  "slug": "taxeus",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.taxeus.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.taxeus.com.br/",
+        "seen": "\"Táxeus, listas de espécies\", now only a farewell notice"
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "Opened the address: only the farewell notice is left, with no lists, search or sign-in.",
+    "failure": "permanent",
+    "proof": [
+      {
+        "url": "https://www.taxeus.com.br/",
+        "seen": "\"A plataforma Táxeus foi descontinuada\""
+      },
+      {
+        "url": "https://www.taxeus.com.br/lista/9939",
+        "seen": "An old list now gives \"404 Page not found\""
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2025",
+    "what": "Aviso de encerramento no site",
+    "ended": true,
+    "proof": [
+      {
+        "url": "https://www.taxeus.com.br/",
+        "seen": "\"Agradecemos a todas as pessoas e instituições que colaboraram conosco durante os 14 anos que ficamos no ar. Copyright 2025\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Permitia criar, manter e consultar listas de espécies de cada lugar. Encerrada após 14 anos no ar.",
+      "why": "O texto antigo não dizia o que a pessoa fazia ali."
+    },
+    "why_it_matters": null
+  },
+  "notice": "Os responsáveis encerraram a plataforma após 14 anos no ar.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Maker: proposal withdrawn. The source only says the idea came up among members of Ecoavis, not who made the platform, and the Ecoavis site does not list it.",
+      "Works: confirmed that the old lists are gone too."
+    ]
+  }
+}

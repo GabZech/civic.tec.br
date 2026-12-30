@@ -1,0 +1,91 @@
+{
+  "slug": "pataachada",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://pataachada.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://pataachada.com.br/",
+        "seen": "\"Busca Nacional de Pets Perdidos e para Adoção\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the list of pets, the national numbers with their map, and the photo search form. No photo was sent and nothing was published. The page of one pet stayed on \"Carregando\" for 4 seconds.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://pataachada.com.br/pets",
+        "seen": "\"400 pets encontrados\", with photos and filters by state and city"
+      },
+      {
+        "url": "https://pataachada.com.br/brasil",
+        "seen": "Map by state, 45 reunions and 4 adoptions"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": "2026-12-24",
+    "proof": [
+      {
+        "url": "https://pataachada.com.br/pets",
+        "seen": "Dog in Conquista: \"Visto dia 24/12/2026\""
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-27",
+    "what": "Nova versão do site",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://pataachada.com.br/",
+        "seen": "Footer: \"versão 2026-12-27 23:00 UTC\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Jovino Oliveira (IHIA)",
+      "why": "O site diz quem fez.",
+      "proof": [
+        {
+          "url": "https://pataachada.com.br/",
+          "seen": "\"Desenvolvido por IHIA Inteligência Humana e Inteligência Artificial, Jovino Oliveira\""
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Pessoa",
+      "why": "Faltava o tipo.",
+      "proof": [
+        {
+          "url": "https://pataachada.com.br/",
+          "seen": "\"Desenvolvido por IHIA Inteligência Humana e Inteligência Artificial, Jovino Oliveira\""
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Site para publicar e procurar animais perdidos, encontrados ou para adoção em todo o Brasil, com busca por foto.",
+      "why": "O texto antigo não dizia o que a pessoa faz no site."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

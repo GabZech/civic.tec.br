@@ -1,0 +1,106 @@
+{
+  "slug": "operacao-serenata-de-amor",
+  "checked": "2026-12-30",
+  "identity": {
+    "answer": "yes",
+    "url": "https://serenata.ai/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://serenata.ai/",
+        "seen": "Página da Operação Serenata de Amor, que apresenta a Rosie e o Jarbas"
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "O site do projeto abre, mas o Jarbas, onde se consultam os gastos e as suspeitas, não respondeu em nenhuma das tentativas feitas ao longo do dia por duas verificações. A lista de artigos também não carrega, e o perfil da Rosie no X bloqueou a visita. Em 30/12/2026, falhou de novo.",
+    "failure": "repeated",
+    "proof": [
+      {
+        "url": "https://jarbas.serenata.ai/",
+        "seen": "Erro 522: o servidor não respondeu"
+      },
+      {
+        "url": "https://serenata.ai/stories/",
+        "seen": "A lista de artigos fica em \"Carregando...\""
+      },
+      {
+        "url": "https://jarbas.serenata.ai/dashboard/",
+        "seen": "Erro 522 em 30/12/2026"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2024-01-31",
+    "what": "atualização da apresentação",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://github.com/okfn-brasil/serenata-de-amor/commits",
+        "seen": "\"Update README.md\", em 31/01/2024"
+      },
+      {
+        "url": "https://apoia.se/serenata/contents/view/Por-onde-anda-a-Operacao-Serenata-de-Amor-w9FjFX-az",
+        "seen": "Texto de 23/01/2024: \"a Serenata não acabou\", mas segue \"sem atualizações constantes\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Open Knowledge Brasil e voluntários",
+      "why": "O site diz que o projeto integra um programa da organização",
+      "proof": [
+        {
+          "url": "https://serenata.ai/about/",
+          "seen": "\"O projeto integra o Programa Ciência de Dados para Inovação Cívica da Open Knowledge Brasil\""
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Organização sem fins lucrativos",
+      "why": "O projeto integra um programa da Open Knowledge Brasil",
+      "proof": [
+        {
+          "url": "https://serenata.ai/about/",
+          "seen": "\"O projeto integra o Programa Ciência de Dados para Inovação Cívica da Open Knowledge Brasil\""
+        }
+      ]
+    },
+    "maker_group": {
+      "value": "organization",
+      "why": "O projeto integra um programa da Open Knowledge Brasil",
+      "proof": [
+        {
+          "url": "https://serenata.ai/about/",
+          "seen": "\"O projeto integra o Programa Ciência de Dados para Inovação Cívica da Open Knowledge Brasil\""
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Usava ciência de dados para analisar os gastos reembolsados a parlamentares, com a robô Rosie apontando casos suspeitos.",
+      "why": "A consulta saiu do ar."
+    },
+    "why_it_matters": null
+  },
+  "notice": "O Jarbas, onde se consultavam os gastos, saiu do ar. O site ainda abre, mas não recebe novidades desde 2024.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "notice: avisa que a consulta aos gastos não respondeu"
+    ]
+  }
+}

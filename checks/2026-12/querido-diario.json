@@ -1,0 +1,65 @@
+{
+  "slug": "querido-diario",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://queridodiario.org.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://queridodiario.org.br/sobre",
+        "seen": "'libertar os conteúdos dos diários oficiais dos municípios brasileiros', by Open Knowledge Brasil"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Searched for 'creche' since 01/10/2026: results from several cities, with text and download. Later the same day the search failed in six tries over about an hour (503 or no answer), which looks like a temporary fault of its server.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://queridodiario.org.br/pesquisa?term=creche&since=2026-10-01",
+        "seen": "2326 resultados, e.g. Itaúna (MG), 2026-11-30"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-24",
+    "proof": [
+      {
+        "url": "https://api.queridodiario.ok.org.br/gazettes?querystring=creche&size=3&sort_by=descending_date",
+        "seen": "gazettes of 2026-12-24 from Ouro Branco (AL) and Feira de Santana (BA)"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-24",
+    "what": "Coleta de novos diários",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://api.queridodiario.ok.org.br/gazettes?querystring=creche&size=3&sort_by=descending_date",
+        "seen": "scraped_at 2026-12-24"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Recorded that the search stopped answering later the same day. It had worked hours before with gazettes of 24/12/2026, so works stays yes."
+    ]
+  }
+}

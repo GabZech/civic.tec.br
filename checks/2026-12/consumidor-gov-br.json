@@ -1,0 +1,84 @@
+{
+  "slug": "consumidor-gov-br",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.consumidor.gov.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.consumidor.gov.br/",
+        "seen": "'No Consumidor.gov.br, você pode se comunicar diretamente com as empresas participantes'"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the public complaints and ran the search with no filters. No complaint was filed.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.consumidor.gov.br/pages/indicador/relatos/abrir",
+        "seen": "Complaints from several cities are listed, with the companies' answers"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": "2026-12-28",
+    "proof": [
+      {
+        "url": "https://www.consumidor.gov.br/pages/indicador/relatos/abrir",
+        "seen": "Newest complaints dated 28/12/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-28",
+    "what": "Reclamações recebidas e publicadas no dia da checagem",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.consumidor.gov.br/pages/indicador/relatos/abrir",
+        "seen": "Entries dated 28/12/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Senacon",
+      "why": "More precise than 'Governo federal'.",
+      "proof": [
+        {
+          "url": "https://www.consumoempauta.com.br/alertas/reclamacoes-no-consumidor-gov-br-caem-pelo-segundo-mes/",
+          "seen": "'plataforma administrada pela Secretaria Nacional do Consumidor (Senacon)'"
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Governo federal",
+      "why": "The field is empty.",
+      "proof": [
+        {
+          "url": "https://www.consumidor.gov.br/",
+          "seen": "Footer: 'Ministério da Justiça e Segurança Pública', 'Secretaria Nacional do Consumidor'"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

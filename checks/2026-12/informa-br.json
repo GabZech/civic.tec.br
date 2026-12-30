@@ -1,0 +1,55 @@
+{
+  "slug": "informa-br",
+  "checked": "2026-12-30",
+  "identity": {
+    "answer": "yes",
+    "url": "https://informabr.cgu.gov.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.gov.br/pt-br/servicos/acessar-informacoes-de-orgaos-publicos",
+        "seen": "A CGU oferece o Informa.BR – Plataforma de Transparência e Acesso à Informação"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "O site bloqueia a rede da checagem. Quem mantém o mapa abriu e usou.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://informabr.cgu.gov.br/",
+        "seen": "Confirmado por quem mantém o mapa, em um navegador no Brasil, em 30/12/2026: a ferramenta funciona"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2026-07-14",
+    "what": "atualização da página do serviço no GOV.BR",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.gov.br/pt-br/servicos/acessar-informacoes-de-orgaos-publicos",
+        "seen": "Última modificação: 14/07/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": null
+}

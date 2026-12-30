@@ -1,0 +1,63 @@
+{
+  "slug": "e-farsas",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.e-farsas.com/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.e-farsas.com/sobre",
+        "seen": "'o E-farsas.com nasceu no dia 1 de abril de 2002'; kept by Gilmar Lopes"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the home page and read the newest check.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.e-farsas.com/13-mentiras-sobre-a-reforma-tributaria-que-estao-circulando-na-internet.html",
+        "seen": "Full article opens, with verdicts and sources"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-22",
+    "proof": [
+      {
+        "url": "https://www.e-farsas.com/13-mentiras-sobre-a-reforma-tributaria-que-estao-circulando-na-internet.html",
+        "seen": "'Publicado em 22 de dezembro de 2026'"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-22",
+    "what": "Checagem publicada por Gilmar Lopes",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.e-farsas.com/13-mentiras-sobre-a-reforma-tributaria-que-estao-circulando-na-internet.html",
+        "seen": "By Gilmar Lopes, 22/12/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

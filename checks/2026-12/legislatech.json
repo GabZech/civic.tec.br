@@ -1,0 +1,87 @@
+{
+  "slug": "legislatech",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://legisla.tech/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://legisla.tech/",
+        "seen": "Legislatech: \"ferramenta de clipping de órgãos públicos e da imprensa\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Fiz uma pergunta na busca de leis com inteligência artificial, que respondeu com referências, e abri a lista de fontes e os planos. Não testei os alertas, porque exigem cadastro, mas o contador público mostra que o monitoramento está funcionando.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://legisla.tech/ai/pt",
+        "seen": "Resposta sobre a Lei nº 13.709/2018, com 4 referências"
+      },
+      {
+        "url": "https://legisla.tech/orgaos-monitorados/",
+        "seen": "50 fontes monitoradas, com a frequência de cada uma e avisos sobre as que estão indisponíveis"
+      },
+      {
+        "url": "https://legisla.tech/",
+        "seen": "O contador de documentos encontrados passou de 34.798.856 para 34.798.858 em nove minutos, em 28/12/2026"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-28",
+    "proof": [
+      {
+        "url": "https://legisla.tech/",
+        "seen": "O contador de documentos encontrados passou de 34.798.856 para 34.798.858 em nove minutos, em 28/12/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-08",
+    "what": "atualização da lista de fontes monitoradas",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://legisla.tech/sitemap-pages.xml",
+        "seen": "Lista de fontes alterada em 08/12/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "format": {
+      "value": "Serviço de alertas com plano gratuito",
+      "why": "Há um plano gratuito, além dos pagos",
+      "proof": [
+        {
+          "url": "https://legisla.tech/assinatura/",
+          "seen": "Plano \"100% gratuito\" com uma palavra-chave; planos pagos a partir de R$ 9,90 por mês"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Envia relatórios por e-mail quando as palavras escolhidas aparecem em publicações oficiais ou na imprensa. Há plano gratuito.",
+      "why": "O texto atual cita só o Executivo e o Congresso, mas o serviço também cobre assembleias e diários oficiais, e tem plano gratuito."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "works e freshness: o contador público de documentos subiu durante a verificação, o que mostra o monitoramento funcionando; antes a prova era só a data de edição de uma lista"
+    ]
+  }
+}

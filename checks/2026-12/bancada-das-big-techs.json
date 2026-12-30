@@ -1,0 +1,128 @@
+{
+  "slug": "bancada-das-big-techs",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://bancadadasbigtechs.org/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://bancadadasbigtechs.org/",
+        "seen": "\"Quem faz parte da bancada das big techs?\" Painel próprio, com link para a CTRL+Z"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Busquei uma parlamentar pelo nome e abri os detalhes dos votos, com links para as fontes. O gráfico por partido da primeira pauta aparece vazio.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://bancadadasbigtechs.org/",
+        "seen": "A busca mostrou 1 de 594 parlamentares, com votos em cada pauta e fontes da Câmara"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-16",
+    "proof": [
+      {
+        "url": "https://bancadadasbigtechs.org/",
+        "seen": "Voto no mérito de 16/12/2026 na linha do senador Astronauta Marcos Pontes"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-16",
+    "what": "votos de dezembro e dos eleitos incluídos",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://bancadadasbigtechs.org/",
+        "seen": "\"Legislatura 2027–2031 · 513 deputados e 81 senadores\" e voto de 16/12/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "CTRL+Z",
+      "why": "O painel é da CTRL+Z. A Agência Pública só o usou em uma reportagem.",
+      "proof": [
+        {
+          "url": "https://ctrlz.org.br/",
+          "seen": "\"Bancada das Big Techs\" aparece no menu Projetos"
+        },
+        {
+          "url": "https://apublica.org/2026/09/os-candidatos-das-big-techs-nas-eleicoes-2026/",
+          "seen": "\"painel (...) da organização sem fins lucrativos Ctrl Z\""
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Organização sem fins lucrativos",
+      "why": "A CTRL+Z é uma organização, não um veículo de jornalismo.",
+      "proof": [
+        {
+          "url": "https://apublica.org/2026/09/os-candidatos-das-big-techs-nas-eleicoes-2026/",
+          "seen": "\"organização sem fins lucrativos Ctrl Z\""
+        }
+      ]
+    },
+    "maker_group": {
+      "value": "organization",
+      "why": "Acompanha a correção de quem fez.",
+      "proof": [
+        {
+          "url": "https://ctrlz.org.br/",
+          "seen": "\"A CTRL+Z é uma organização que articula pessoas e instituições\""
+        }
+      ]
+    },
+    "second_category": {
+      "value": null,
+      "why": "Depois da eleição, o painel passou a acompanhar deputados e senadores, não candidatos.",
+      "proof": [
+        {
+          "url": "https://bancadadasbigtechs.org/",
+          "seen": "\"Acompanhe deputados e senadores da legislatura atual ou da próxima\""
+        }
+      ]
+    },
+    "subcategories": {
+      "value": [
+        "politicians"
+      ],
+      "why": "O assunto \"Quem são os candidatos\" pertence à segunda categoria, que sai.",
+      "proof": [
+        {
+          "url": "https://bancadadasbigtechs.org/",
+          "seen": "Lista 594 parlamentares, não candidatos"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Mostra como deputados e senadores votaram e atuaram em projetos sobre redes sociais, inteligência artificial e data centers.",
+      "why": "O texto atual fala em candidatos de 2026; o painel agora acompanha parlamentares da legislatura atual e da próxima."
+    },
+    "why_it_matters": {
+      "value": "Leis sobre a internet afetam a vida de todos. Ver o voto de cada parlamentar permite cobrá-lo. Confira também os critérios da pontuação.",
+      "why": "O texto atual fala em ajudar o eleitor a decidir, mas a eleição passou e o painel mudou de foco."
+    }
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "freshness.until e care.last_sign: há um voto mais novo, de 16/12/2026."
+    ]
+  }
+}

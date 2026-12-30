@@ -12,7 +12,7 @@ test.describe('open to the public', () => {
     page.on('console', message => { if (message.type() === 'error') problems.push(message.text()); });
     page.on('pageerror', error => problems.push(error.message));
     await page.goto('/');
-    await expect(page.getByRole('heading', { level: 1 })).toContainText('Encontre projetos que te ajudam a');
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('Encontre ferramentas que te ajudam a');
     await expect(page.locator('.category')).toHaveCount(8);
     // The license asks a site to offer its source code to whoever uses it.
     await expect(page.getByRole('link', { name: 'Ver o código aberto' })).toHaveAttribute('href', /github\.com/);
@@ -27,11 +27,11 @@ test.describe('open to the public', () => {
   test('themes are not shown', async ({ page, request }) => {
     await page.goto('/categorias/acompanhar-politica-e-governo/o-que-acontece-na-minha-cidade');
     const card = page.locator('.card', { hasText: 'Querido Diário' });
-    await expect(card.locator('.chips li')).toHaveText(['Todo o Brasil', 'Ativo']);
-    await page.goto('/projetos/querido-diario');
+    await expect(card.locator('.chips li')).toHaveText(['Todo o Brasil', 'Ativa']);
+    await page.goto('/ferramentas/querido-diario');
     await expect(page.locator('dt')).toHaveText(['Quem fez', 'Onde', 'Categoria', 'Formato', 'Último sinal de atividade']);
-    const { projetos } = await (await request.get('/projetos.json')).json();
-    expect(projetos[0]).not.toHaveProperty('tema');
+    const { ferramentas } = await (await request.get('/ferramentas.json')).json();
+    expect(ferramentas[0]).not.toHaveProperty('tema');
   });
 
   const cards = (page: Page) => page.locator('.card:visible');
@@ -43,23 +43,22 @@ test.describe('open to the public', () => {
     await page.getByRole('link', { name: 'Escolher em quem votar' }).click();
     await expect(page.locator('.category:visible')).toHaveText(['Escolher em quem votar']);
     await expect(page).toHaveTitle('Escolher em quem votar: civic.tec.br');
-    await expect(page.getByRole('heading', { level: 1 })).toContainText('Encontre projetos');
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('Encontre ferramentas');
     await expect(page.locator('.subcategory:visible strong')).toHaveText([
       'Quem são os candidatos', 'Que candidato pensa como eu', 'Quem financia cada candidato',
       'O que já fez quem tenta se reeleger', 'Como funciona a eleição',
     ]);
-    await expect(page.locator('#total')).toHaveText('13');
-    await expect(cards(page)).toHaveCount(12);
-    await page.getByRole('button', { name: 'Mostrar mais' }).click();
-    await expect(cards(page)).toHaveCount(13);
+    await expect(page.locator('#total')).toHaveText('9');
+    await expect(cards(page)).toHaveCount(9);
+    await expect(page.getByRole('button', { name: 'Mostrar mais' })).toBeHidden();
     await expect(page.getByRole('button', { name: 'Remover filtros' })).toBeHidden();
 
     await page.getByRole('link', { name: 'Que candidato pensa como eu' }).click();
-    // Active projects come first.
-    await expect(page.locator('.card:visible h3')).toHaveText(['MeRepresenta', 'Politicando', 'TemMeuVoto']);
+    // Active, then outdated, then inactive.
+    await expect(page.locator('.card:visible h3')).toHaveText(['Politicando', 'MeRepresenta', 'TemMeuVoto']);
     await expect(page.locator('.subcategory[aria-current]')).toContainText('Que candidato pensa como eu');
     await page.getByRole('button', { name: 'Remover filtros' }).click();
-    await expect(page.locator('#total')).toHaveText('13');
+    await expect(page.locator('#total')).toHaveText('9');
     await page.goBack();
     await expect(page.locator('.category:visible')).toHaveCount(8);
     await expect(cards(page)).toHaveCount(0);
@@ -85,6 +84,18 @@ test.describe('open to the public', () => {
     }
   });
 
+  test('a long list shows twelve projects at a time', async ({ page }) => {
+    await page.goto('/categorias/conhecer-e-monitorar-sua-regiao');
+    const total = Number(await page.locator('#total').textContent());
+    expect(total).toBeGreaterThan(24);
+    await expect(cards(page)).toHaveCount(12);
+    await page.getByRole('button', { name: 'Mostrar mais' }).click();
+    await expect(cards(page)).toHaveCount(24);
+    await page.getByRole('button', { name: 'Mostrar mais' }).click();
+    await expect(cards(page)).toHaveCount(total);
+    await expect(page.getByRole('button', { name: 'Mostrar mais' })).toBeHidden();
+  });
+
   test('filters narrow the list, stay in the address and never lead to nothing', async ({ page }) => {
     await page.goto('/categorias/entender-direitos-e-buscar-ajuda');
     const total = page.locator('#total');
@@ -92,10 +103,10 @@ test.describe('open to the public', () => {
     const place = page.getByLabel('Lugar');
     await expect(place.locator('option').first()).toHaveText('Todos');
     await place.selectOption('Curitiba');
-    await expect(page.locator('.card:visible h3')).toHaveText(['156 Curitiba']);
+    await expect(page.locator('.card:visible h3')).toHaveText(['Curitiba 156']);
     await expect(page.getByLabel('Formato').locator('option')).toHaveText(['Todos', 'Aplicativo']);
     await page.reload();
-    await expect(page.locator('.card:visible h3')).toHaveText(['156 Curitiba']);
+    await expect(page.locator('.card:visible h3')).toHaveText(['Curitiba 156']);
     await expect(place).toHaveValue('city:Curitiba');
     // The subcategory wins: a filter that would leave it empty goes back to "Todos".
     await page.getByRole('link', { name: 'Buscar ajuda contra a violência' }).click();
@@ -104,7 +115,7 @@ test.describe('open to the public', () => {
     await page.getByRole('button', { name: 'Remover filtros' }).click();
     await expect(total).toHaveText(all!);
     await expect(page).toHaveURL('/categorias/entender-direitos-e-buscar-ajuda');
-    await page.getByLabel('Só projetos ativos').check();
+    await page.getByLabel('Só ferramentas ativas').check();
     await expect(page.locator('.card:visible .chips .inactive, .card:visible .chips .unverified')).toHaveCount(0);
     expect(Number(await total.textContent())).toBeLessThan(Number(all));
     await page.getByLabel('Quem fez').selectOption('Poder público');
@@ -118,7 +129,7 @@ test.describe('open to the public', () => {
     const open = async () => {
       await page.getByRole('link', { name: 'TemMeuVoto' }).click();
       await expect(panel.getByRole('heading', { name: 'TemMeuVoto' })).toBeVisible();
-      await expect(page).toHaveURL('/projetos/temmeuvoto');
+      await expect(page).toHaveURL('/ferramentas/temmeuvoto');
     };
     const isBack = async () => {
       await expect(panel).toBeHidden();
@@ -155,19 +166,36 @@ test.describe('open to the public', () => {
   });
 
   test('a project page warns about what does not work', async ({ page }) => {
-    await page.goto('/projetos/temmeuvoto');
-    await expect(page.locator('.warning')).toHaveText('Suspensão anunciada para este ciclo, não necessariamente definitiva.');
-    await page.goto('/projetos/cidadera');
-    await expect(page.locator('.warning')).toContainText('não leva mais ao projeto');
+    await page.goto('/ferramentas/temmeuvoto');
+    await expect(page.locator('.warning')).toContainText('A plataforma foi suspensa em 30 de setembro de 2026');
+    await page.goto('/ferramentas/votenaweb');
+    await expect(page.locator('.warning')).toHaveText('A plataforma saiu do ar. No endereço dela funciona hoje um blog de notícias sem relação com a original. (Última checagem: 28/12/2026)');
     await expect(page.getByRole('link', { name: 'Abrir o site' })).toHaveCount(0);
-    await page.goto('/projetos/156-curitiba');
-    await expect(page.getByRole('link', { name: 'Ler sobre o projeto' })).toBeVisible();
+    await page.goto('/ferramentas/cidadera');
+    await expect(page.locator('.chips')).toContainText('Inativa');
+    await expect(page.locator('.warning')).toContainText('O site saiu do ar');
+    await expect(page.locator('main a[target=_blank]')).toHaveCount(0);
+  });
+
+  test('the brand and both buttons share one line, also on narrow phones', async ({ page }) => {
+    await page.goto('/');
+    for (const width of [320, 360, 375, 390, 412, 1280]) {
+      await page.setViewportSize({ width, height: 700 });
+      const boxes = await Promise.all(['.brand', '.header .nav-link', '.header .button', '.header'].map(part => page.locator(part).boundingBox()));
+      const [brand, about, add, header] = boxes.map(box => ({ ...box!, middle: box!.y + box!.height / 2, end: box!.x + box!.width }));
+      expect(Math.abs(brand!.middle - add!.middle), `at ${width}`).toBeLessThan(2);
+      expect(Math.abs(about!.middle - add!.middle), `at ${width}`).toBeLessThan(2);
+      expect(brand!.end).toBeLessThanOrEqual(about!.x);
+      expect(about!.end).toBeLessThanOrEqual(add!.x);
+      expect(header!.end - add!.end).toBeLessThan(26); // only its padding
+      expect(header!.end - add!.end, `at ${width}`).toBeGreaterThan(11);
+    }
   });
 
   test('nothing is wider than the screen', async ({ page }) => {
     for (const width of [320, 390, 768, 1280]) {
       await page.setViewportSize({ width, height: 800 });
-      for (const path of ['/', '/categorias/preservar-cultura-e-historia', '/categorias/entender-direitos-e-buscar-ajuda', '/projetos/pegabot', '/entrar']) {
+      for (const path of ['/', '/categorias/preservar-cultura-e-historia', '/categorias/entender-direitos-e-buscar-ajuda', '/ferramentas/pegabot', '/entrar']) {
         await page.goto(path);
         expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), `${path} at ${width}`).toBeLessThanOrEqual(0);
       }
@@ -176,46 +204,123 @@ test.describe('open to the public', () => {
 
   test('unbuilt parts say so', async ({ page }) => {
     await page.goto('/');
-    await page.getByRole('button', { name: 'Adicionar projeto' }).click();
+    await page.getByRole('button', { name: 'Adicionar ferramenta' }).click();
     await expect(page.getByRole('dialog')).toContainText('ainda não foi construída');
     await page.getByRole('button', { name: 'Fechar' }).click();
     await page.getByRole('button', { name: 'Buscar' }).click();
     await expect(page.getByRole('dialog')).toBeVisible();
   });
 
-  test('the title changes words, and stays still when asked', async ({ page }) => {
+  test('the title starts at any word and keeps changing, also with less motion', async ({ page }) => {
     await page.clock.install();
-    await page.goto('/');
     const word = page.locator('.verbs .shown');
-    await expect(word).toHaveText('participar');
-    await page.clock.runFor(3100);
-    await expect(word).toHaveText('acompanhar');
-    await page.locator('#verbs').click();
-    await page.clock.runFor(9000);
-    await expect(word).toHaveText('acompanhar');
+    for (const reducedMotion of ['no-preference', 'reduce'] as const) {
+      await page.emulateMedia({ reducedMotion });
+      await page.addInitScript(() => { Math.random = () => 0.99; });
+      await page.goto('/');
+      await expect(word).toHaveText('preservar');
+      await expect(word).toHaveCSS('opacity', '1');
+      await page.clock.runFor(3100);
+      await expect(word).toHaveText('participar');
+    }
+    await expect(page.locator('h1 button')).toHaveCount(0);
+  });
+
+  test('a category opens step by step, and the way there can be interrupted', async ({ page }) => {
+    await page.goto('/');
+    const icon = page.locator('.category[data-category="voting"] .icon');
+    const top = () => icon.evaluate(element => element.getBoundingClientRect().top);
+    const start = await top();
+    const question = page.locator('.question:visible');
+    // Recorded inside the page at every frame, because from here a busy computer could miss the whole way.
+    await icon.evaluate(element => {
+      const way: number[] = [];
+      Object.assign(window, { way });
+      const record = () => { way.push(element.getBoundingClientRect().top); requestAnimationFrame(record); };
+      record();
+    });
+    await page.getByRole('link', { name: 'Escolher em quem votar' }).click();
+    await expect(question).toHaveCSS('opacity', '0');
+    await expect.poll(top).toBeLessThan(80);
+    const way = await page.evaluate(() => (window as unknown as { way: number[] }).way);
+    expect(way.filter(position => position > 100 && position < start - 5).length).toBeGreaterThan(3); // it did not jump
+    await expect(question).toHaveCSS('opacity', '1');
+
+    await page.getByRole('link', { name: 'Ver todas as categorias' }).click();
+    await expect(page.locator('.category:visible')).toHaveCount(8);
+    await page.getByRole('link', { name: 'Participar de decisões' }).click();
+    await page.goBack(); // before the others have left
+    await page.waitForTimeout(600);
+    await expect(page.locator('.category:visible')).toHaveCount(8);
+    await expect(page.locator('.category').first()).toHaveCSS('opacity', '1');
+    await expect(page).toHaveURL('/');
+  });
+
+  test('with less motion, a category opens at once at its place', async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
-    await page.reload();
-    await page.clock.runFor(9000);
-    await expect(word).toHaveText('participar');
+    await page.goto('/');
+    await page.getByRole('link', { name: 'Escolher em quem votar' }).click();
+    await page.locator('.question:visible').waitFor();
+    expect(await page.locator('#categories').evaluate(section => Math.round(section.getBoundingClientRect().top))).toBe(12);
+    expect(await page.evaluate(() => document.getAnimations().some(({ effect }) => (effect as KeyframeEffect).getKeyframes().some(frame => 'transform' in frame)))).toBe(false);
+  });
+
+  test('projects near the visitor come first, after the ones that work', async ({ browser }) => {
+    const open = async (headers: Record<string, string>) => {
+      const page = await (await browser.newContext({ extraHTTPHeaders: headers })).newPage();
+      await page.goto('http://localhost:4401/categorias/contribuir-para-o-lugar-onde-vive');
+      return page;
+    };
+    const order = (page: Page) => page.locator('.card').evaluateAll(all => all.map(card => ({ status: (card as HTMLElement).dataset.status!, places: (card as HTMLElement).dataset.places! })));
+    const far = await open({});
+    await expect(far.locator('#near')).toBeHidden();
+
+    const near = await open({ 'x-vercel-ip-country': 'BR', 'x-vercel-ip-country-region': 'PA', 'x-vercel-ip-city': 'Bel%C3%A9m' });
+    await expect(near.locator('#near')).toContainText('Pará');
+    await expect(near.locator('.card:visible').first()).toHaveAttribute('data-places', /state:Pará/);
+    const cards = await order(near);
+    const statuses = ['active', 'outdated', 'unverified', 'inactive'];
+    expect(cards.map(card => statuses.indexOf(card.status))).toEqual(cards.map(card => statuses.indexOf(card.status)).sort());
+    expect(cards).toHaveLength((await order(far)).length);
+
+    // Nothing to announce when no project of the list is from there.
+    await near.getByLabel('Lugar').selectOption('br');
+    await expect(near.locator('#near')).toBeHidden();
+  });
+
+  test('a location is never kept for another visitor', async ({ request }) => {
+    const answer = await request.get('/perto.json', { headers: { 'x-vercel-ip-country': 'BR', 'x-vercel-ip-country-region': 'BA', 'x-vercel-ip-city': 'Salvador' } });
+    expect(await answer.json()).toEqual({ city: 'Salvador', state: 'Bahia' });
+    expect(answer.headers()['cache-control']).toBe('private, no-store');
+    expect(answer.headers()['vercel-cdn-cache-control']).toBeUndefined();
+    expect(await (await request.get('/perto.json')).json()).toBeNull();
+  });
+
+  test('an outdated project says what stopped, and still leads to its site', async ({ page }) => {
+    await page.goto('/ferramentas/meu-municipio');
+    await expect(page.locator('.chips')).toContainText('Desatualizada');
+    await expect(page.locator('main')).toContainText('Os dados param em 2021.');
+    await expect(page.getByRole('link', { name: /Abrir o site/ })).toBeVisible();
   });
 
   test('agents read the same projects', async ({ request }) => {
-    const { projetos } = await (await request.get('/projetos.json')).json();
-    expect(projetos).toHaveLength(133);
-    const find = (name: string) => projetos.find((project: { nome: string }) => project.nome === name);
+    const { ferramentas } = await (await request.get('/ferramentas.json')).json();
+    expect(ferramentas).toHaveLength(121);
+    const find = (name: string) => ferramentas.find((project: { nome: string }) => project.nome === name);
     expect(find('Colab')).toMatchObject({
-      pagina: 'http://localhost:4401/projetos/colab',
+      pagina: 'http://localhost:4401/ferramentas/colab',
       site: 'https://www.colab.com.br/sou-cidadao/',
       categoria: 'Contribuir para o lugar onde vive',
       segunda_categoria: 'Participar de decisões',
       subcategorias: ['Opinar sobre leis e planos do governo', 'Avisar de um problema na rua'],
     });
     // An address that no longer leads to the project is not passed on.
-    expect(find('Cidadera')).toMatchObject({ site: null, segunda_categoria: null });
+    expect(ferramentas.find((project: { pagina: string }) => project.pagina.endsWith('/votenaweb'))).toMatchObject({ site: null });
+    expect(find('Cidadera')).toMatchObject({ segunda_categoria: null });
   });
 
   test('an unknown address is a 404', async ({ page }) => {
-    for (const path of ['/projetos/nada', '/categorias/nada', '/categorias/escolher-em-quem-votar/nada', '/categorias/escolher-em-quem-votar/quem-sao-os-candidatos/nada', '/nada']) {
+    for (const path of ['/ferramentas/nada', '/categorias/nada', '/categorias/escolher-em-quem-votar/nada', '/categorias/escolher-em-quem-votar/quem-sao-os-candidatos/nada', '/nada']) {
       expect((await page.goto(path))!.status()).toBe(404);
       await expect(page.getByRole('heading', { level: 1 })).toHaveText('Página não encontrada');
     }
@@ -230,8 +335,8 @@ test.describe('open to the public', () => {
 
   test('Vercel keeps a copy of public pages, and of nothing else', async ({ request }) => {
     const copy = async (path: string) => (await request.get(path, { maxRedirects: 0 })).headers()['vercel-cdn-cache-control'];
-    for (const path of ['/', '/categorias/participar-de-decisoes', '/projetos/colab', '/projetos/nada', '/projetos.json']) expect(await copy(path), path).toBe('max-age=86400');
-    for (const path of ['/entrar', '/saude', '/revisao', `${CLOSED}/`, `${CLOSED}/projetos.json`]) expect(await copy(path), path).toBeUndefined();
+    for (const path of ['/', '/categorias/participar-de-decisoes', '/ferramentas/colab', '/ferramentas/nada', '/ferramentas.json']) expect(await copy(path), path).toBe('max-age=86400');
+    for (const path of ['/entrar', '/saude', '/revisao', `${CLOSED}/`, `${CLOSED}/ferramentas.json`]) expect(await copy(path), path).toBeUndefined();
   });
 
   test('the review area opens only for the maintainer', async ({ page, context }) => {
@@ -267,9 +372,9 @@ test.describe('open to the public', () => {
 
 test.describe('closed to the public', () => {
   test('a visitor sees only the login page, and Google is told to ignore it', async ({ page, request }) => {
-    await page.goto(`${CLOSED}/projetos/colab`);
+    await page.goto(`${CLOSED}/ferramentas/colab`);
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('O mapa ainda não abriu');
-    const json = await request.get(`${CLOSED}/projetos.json`);
+    const json = await request.get(`${CLOSED}/ferramentas.json`);
     expect(json.status()).toBe(401);
     expect(json.headers()['x-robots-tag']).toBe('noindex');
     expect(await (await request.get(`${CLOSED}/saude`)).text()).toBe('ok');
@@ -277,7 +382,7 @@ test.describe('closed to the public', () => {
 
   test('the maintainer sees everything', async ({ page, context }) => {
     await login(context);
-    const answer = (await page.goto(`${CLOSED}/projetos/colab`))!;
+    const answer = (await page.goto(`${CLOSED}/ferramentas/colab`))!;
     expect(answer.headers()['vercel-cdn-cache-control']).toBeUndefined();
     expect(answer.headers()['cache-control']).toBe('private, no-store');
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Colab');

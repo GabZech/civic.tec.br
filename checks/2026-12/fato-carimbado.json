@@ -1,0 +1,129 @@
+{
+  "slug": "fato-carimbado",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://fatocarimbado.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://fatocarimbado.com.br/mandato/",
+        "seen": "O endereço leva ao portal: \"o que os políticos que você elegeu estão fazendo\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri a ficha de um deputado federal, com votos, presença e avaliação, e a lista de votações do Congresso.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://fatocarimbado.com.br/mandato/#/p/130002542026",
+        "seen": "Ficha com avaliação do mandato, votos e fontes oficiais"
+      },
+      {
+        "url": "https://fatocarimbado.com.br/mandato/votacao/",
+        "seen": "Lista de votações com os placares"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-21",
+    "proof": [
+      {
+        "url": "https://fatocarimbado.com.br/mandato/votacao/",
+        "seen": "21/12/2026, Câmara: 400 sim e 13 não"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-21",
+    "what": "inclusão das votações mais recentes do Congresso",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://fatocarimbado.com.br/mandato/votacao/",
+        "seen": "21/12/2026, Câmara: 385 sim e 6 não"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Gabriel Ecard",
+      "why": "O site diz quem criou o projeto",
+      "proof": [
+        {
+          "url": "https://fatocarimbado.com.br/quem-somos",
+          "seen": "Gabriel Ecard, criador do projeto; há também um colaborador"
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Pessoa",
+      "why": "O site apresenta uma pessoa como criadora, com um colaborador",
+      "proof": [
+        {
+          "url": "https://fatocarimbado.com.br/quem-somos",
+          "seen": "\"Criador do projeto\""
+        }
+      ]
+    },
+    "maker_group": {
+      "value": "people",
+      "why": "O site apresenta uma pessoa como criadora, com um colaborador",
+      "proof": [
+        {
+          "url": "https://fatocarimbado.com.br/quem-somos",
+          "seen": "\"Criador do projeto\""
+        }
+      ]
+    },
+    "format": {
+      "value": "Site e aplicativo",
+      "why": "O projeto também oferece aplicativos",
+      "proof": [
+        {
+          "url": "https://apps.apple.com/br/app/fato-carimbado/id6829264768",
+          "seen": "Aplicativo gratuito na App Store"
+        },
+        {
+          "url": "https://play.google.com/store/apps/details?id=br.com.fatocarimbado.mandato",
+          "seen": "Aplicativo no Google Play, com mais de mil downloads"
+        }
+      ]
+    },
+    "formats": {
+      "value": [
+        "site",
+        "app"
+      ],
+      "why": "O projeto também oferece aplicativos",
+      "proof": [
+        {
+          "url": "https://apps.apple.com/br/app/fato-carimbado/id6829264768",
+          "seen": "Aplicativo gratuito na App Store"
+        },
+        {
+          "url": "https://play.google.com/store/apps/details?id=br.com.fatocarimbado.mandato",
+          "seen": "Aplicativo no Google Play, com mais de mil downloads"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

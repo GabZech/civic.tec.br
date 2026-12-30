@@ -1,0 +1,68 @@
+{
+  "slug": "pegabot",
+  "checked": "2026-12-30",
+  "identity": {
+    "answer": "yes",
+    "url": "https://pegabot.com.br/",
+    "link_kind": "none",
+    "proof": [
+      {
+        "url": "https://pegabot.com.br/",
+        "seen": "'O PEGABOT verifica um perfil em rede social e dá uma pontuação baseada na probabilidade desse perfil ser um bot'"
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "Searched for the public profile @SenadoFederal on several visits: the results page opens with no result, because the service that does the analysis refuses the request. The refusal does not say whether it applies to everyone or only to this machine, and no announcement or news about it was found. Em 30/12/2026, o site não abre mais.",
+    "failure": "permanent",
+    "proof": [
+      {
+        "url": "https://dns.google/resolve?name=pegabot.com.br&type=A",
+        "seen": "Em 30/12/2026, o registro de domínios .br responde que o endereço não existe (NXDOMAIN)"
+      },
+      {
+        "url": "https://pegabot.com.br/",
+        "seen": "Em 28/12/2026 a análise não respondia; em 30/12/2026 o site não abriu para nós nem para quem mantém o mapa"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2025-12-02",
+    "what": "esquema da versão 2.0 publicado",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://github.com/Pegabots/API",
+        "seen": "Commit of 02/12/2025 by Instituto de Tecnologia e Sociedade do Rio adds 'Pegabot 2.0 - Concept Map.jpg'"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Estimava a probabilidade de uma conta do X (antigo Twitter) ser um robô.",
+      "why": "O site saiu do ar."
+    },
+    "why_it_matters": null
+  },
+  "notice": "O site saiu do ar: o endereço dele deixou de existir em dezembro de 2026.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Works: from \"no\" to \"unknown\", because a refusal does not show whether the tool stopped for everyone.",
+      "Care: newest sign moved from February 2024 to December 2025, when ITS Rio published a plan for Pegabot 2.0."
+    ]
+  }
+}

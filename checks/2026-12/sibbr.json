@@ -1,0 +1,73 @@
+{
+  "slug": "sibbr",
+  "checked": "2026-12-30",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.sibbr.gov.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://api.gbif.org/v1/node/country/BR",
+        "seen": "The international network GBIF lists www.sibbr.gov.br as the site of Brazil's node"
+      },
+      {
+        "url": "https://www.metropoles.com/ciencia/plataforma-dados-sobre-biodiversidade",
+        "seen": "Story on the platform, run by the federal ministry MCTI"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "O site bloqueia a rede da checagem. Quem mantém o mapa abriu e buscou.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.sibbr.gov.br/",
+        "seen": "Confirmado por quem mantém o mapa, em um navegador no Brasil, em 30/12/2026: a busca mostra registros"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-23",
+    "proof": [
+      {
+        "url": "https://api.gbif.org/v1/installation/74d91ce4-0565-4496-b1fd-7440dc47d9d4/dataset?limit=100",
+        "seen": "\"Coleção de Amphipoda da Universidade do Amapá\", on the SiBBr server, changed on 2026-12-23; others changed between 16 and 18 December"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-23",
+    "what": "atualização de uma coleção de dados",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://api.gbif.org/v1/installation/74d91ce4-0565-4496-b1fd-7440dc47d9d4/dataset?limit=100",
+        "seen": "\"Coleção de Amphipoda da Universidade do Amapá\", on the SiBBr server, changed on 2026-12-23; others changed between 16 and 18 December"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Reúne milhões de registros de plantas e animais do Brasil, vindos de museus, centros de pesquisa e ciência cidadã.",
+      "why": "\"Integra dados\" era vago. O novo texto diz o que há ali e de onde vem."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Works: from \"yes\" to \"unknown\". The weekly reading by GBIF proves the data server answers, not the search a visitor uses, and the news story is older than 90 days.",
+      "Freshness and care: from 10/11/2026 to 23/12/2026, the newest change to a collection."
+    ]
+  }
+}

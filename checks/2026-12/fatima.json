@@ -1,0 +1,76 @@
+{
+  "slug": "fatima",
+  "checked": "2026-12-30",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.aosfatos.org/fatima/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.aosfatos.org/fatima/",
+        "seen": "'Fale com a robô checadora Fátima para verificar informações e interagir com o conteúdo do Aos Fatos'"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "O site bloqueia a rede da checagem. Quem mantém o mapa conversou com a robô.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.aosfatos.org/fatima/",
+        "seen": "Confirmado por quem mantém o mapa, em um navegador no Brasil, em 30/12/2026: a Fátima funciona"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-22",
+    "proof": [
+      {
+        "url": "https://www.aosfatos.org/fatima/",
+        "seen": "Suggests the question 'Trump fugiu do jantar do G20?'"
+      },
+      {
+        "url": "https://www.aosfatos.org/noticias/video-trump-fugindo-jantar-g20/",
+        "seen": "The check behind that suggestion was published on 22/12/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-22",
+    "what": "nova sugestão de pergunta no chat",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.aosfatos.org/noticias/video-trump-fugindo-jantar-g20/",
+        "seen": "Published 22/12/2026"
+      },
+      {
+        "url": "https://www.aosfatos.org/noticias/robo-checadora-fatima-ganha-novo-design-e-integracao-com-o-site-do-aos-fatos/",
+        "seen": "07/07/2025: new design and integration with the site"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Robô de conversa que responde se uma informação é verdadeira, com base nas checagens do Aos Fatos.",
+      "why": "The current text does not say where the answers come from; they use only the outlet's own checks and reports."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Works: still unknown. The question now allowed could not be sent, because the site refused this machine. Added the newest outside proof found, from August 2026."
+    ]
+  }
+}

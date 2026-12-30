@@ -1,0 +1,84 @@
+{
+  "slug": "selva",
+  "checked": "2026-12-30",
+  "identity": {
+    "answer": "yes",
+    "url": "https://appselva.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://appselva.com.br/",
+        "seen": "\"SELVA — Qualidade do ar na Amazônia\", desenvolvido no Programa EducAIR"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri o mapa em 30/12/2026: os sensores aparecem com cores. A lista de cidades ainda não carregou.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://appselva.com.br/",
+        "seen": "Mapa com sensores coloridos pelo nível do ar, em 30/12/2026"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "live",
+    "until": "2026-12-30",
+    "proof": [
+      {
+        "url": "https://appselva.com.br/",
+        "seen": "Mapa com sensores coloridos pelo nível do ar, em 30/12/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-07",
+    "what": "Versão 3.0.1 do aplicativo.",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://apps.apple.com/br/app/selvaapp/id6473133697",
+        "seen": "\"Versão 3.0.1\", 7 de dez."
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.gugarauj07.selvaapp&hl=pt_BR&gl=BR",
+        "seen": "\"Atualizado em 6 de dez. de 2026\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Programa EducAIR, da Universidade do Estado do Amazonas (UEA)",
+      "why": "O nome do programa sozinho não diz quem é o responsável.",
+      "proof": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.gugarauj07.selvaapp&hl=pt_BR&gl=BR",
+          "seen": "\"É um projeto de pesquisa da Universidade do Estado do Amazonas (UEA)\""
+        },
+        {
+          "url": "https://appselva.com.br/",
+          "seen": "\"desenvolvida no âmbito do Programa EducAIR\""
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "works: a resposta continua unknown depois de novas tentativas; prova trocada por avaliações que descrevem o uso do mapa em dezembro"
+    ]
+  }
+}

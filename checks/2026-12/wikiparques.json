@@ -1,0 +1,111 @@
+{
+  "slug": "wikiparques",
+  "checked": "2026-12-30",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.wikiparques.org/",
+    "link_kind": "none",
+    "proof": [
+      {
+        "url": "https://www.wikiparques.org/wiki/P%C3%A1gina_principal",
+        "seen": "O endereço aparece em buscas como a página principal do WikiParques; hoje não abre"
+      },
+      {
+        "url": "https://oeco.org.br/noticias/29117-wikiparques-esta-de-cara-nova/",
+        "seen": "((o))eco apresenta o WikiParques como wiki de áreas protegidas, com verbetes e fotos"
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "Abri a página inicial, com e sem www, e o verbete do Parque Nacional da Tijuca, em momentos diferentes da sessão. O servidor não respondeu em nenhum. O endereço wikiparques.com mostra só um erro de instalação. Em 30/12/2026, falhou de novo.",
+    "failure": "repeated",
+    "proof": [
+      {
+        "url": "https://www.wikiparques.org/",
+        "seen": "Erro 522 da Cloudflare: o servidor do site não responde"
+      },
+      {
+        "url": "https://www.wikiparques.org/wiki/Parque_Nacional_da_Tijuca",
+        "seen": "Erro 522"
+      },
+      {
+        "url": "http://www.wikiparques.com/",
+        "seen": "Erro 500 do MediaWiki 1.45, por falta de componentes no servidor"
+      },
+      {
+        "url": "https://www.wikiparques.org/",
+        "seen": "Erro 522 em 30/12/2026"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2015-06-09",
+    "what": "palestra organizada pela equipe",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://oeco.org.br/tag/wikiparques/",
+        "seen": "Notícia de 9 de junho de 2015; a única posterior com a etiqueta trata de uma websérie"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "((o))eco",
+      "why": "O site de jornalismo ambiental ((o))eco lançou o projeto em 2014, com a Fundação Grupo Boticário.",
+      "proof": [
+        {
+          "url": "https://oeco.org.br/noticias/29117-wikiparques-esta-de-cara-nova/",
+          "seen": "\"Em abril de 2014, ((o))eco e a Fundação Boticário lançaram o Wikiparques\""
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Jornalismo ambiental",
+      "why": "Descreve quem fez o projeto.",
+      "proof": [
+        {
+          "url": "https://oeco.org.br/noticias/29117-wikiparques-esta-de-cara-nova/",
+          "seen": "O próprio ((o))eco se apresenta como jornalismo ambiental"
+        }
+      ]
+    },
+    "maker_group": {
+      "value": "press",
+      "why": "((o))eco é um veículo de imprensa.",
+      "proof": [
+        {
+          "url": "https://oeco.org.br/noticias/29117-wikiparques-esta-de-cara-nova/",
+          "seen": "Notícia publicada por ((o))eco sobre o seu projeto"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Enciclopédia colaborativa em que se escrevia e lia sobre parques e áreas protegidas.",
+      "why": "O projeto saiu do ar."
+    },
+    "why_it_matters": null
+  },
+  "notice": "O site não abre: o servidor não respondeu em nenhuma tentativa.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "texts.summary: desfeito, porque o texto atual já é claro e correto",
+      "care.what: frase curta para o público"
+    ]
+  }
+}

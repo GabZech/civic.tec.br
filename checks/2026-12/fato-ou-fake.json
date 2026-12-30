@@ -1,0 +1,63 @@
+{
+  "slug": "fato-ou-fake",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://g1.globo.com/fato-ou-fake/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://g1.globo.com/fato-ou-fake/",
+        "seen": "Title: 'G1 Fato ou Fake - O serviço de checagem de fatos do Grupo Globo'"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the home page and read the newest check.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/28/e-fake-que-video-com-fogo-e-destrocos-em-avenida-mostre-ataque-dos-eua-a-cuba-cenas-sao-de-queda-de-aviao-na-filadelfia-em-2025.ghtml",
+        "seen": "Full check opens, with the verdict and how it was reached"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-28",
+    "proof": [
+      {
+        "url": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/28/e-fake-que-video-com-fogo-e-destrocos-em-avenida-mostre-ataque-dos-eua-a-cuba-cenas-sao-de-queda-de-aviao-na-filadelfia-em-2025.ghtml",
+        "seen": "Published 28/12/2026 11h26"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-28",
+    "what": "Checagem publicada pela redação do g1",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/28/e-fake-que-video-com-fogo-e-destrocos-em-avenida-mostre-ataque-dos-eua-a-cuba-cenas-sao-de-queda-de-aviao-na-filadelfia-em-2025.ghtml",
+        "seen": "'Por Redação g1', 28/12/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

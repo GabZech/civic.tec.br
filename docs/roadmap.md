@@ -2,7 +2,7 @@
 
 ## Onde estamos
 
-O site está no ar, fechado ao público, com 133 projetos ainda não conferidos um a um. Já dá para explorá-los por categoria e assunto, filtrar a lista e abrir cada projeto. A busca, o formulário e a área de aprovação ainda não foram feitos.
+O site está no ar, fechado ao público, com 121 projetos conferidos em dezembro de 2026. Já dá para explorá-los por categoria e assunto, filtrar a lista e abrir cada projeto. A busca, o formulário e a área de aprovação ainda não foram feitos.
 
 ### 🔭 Visão
 
@@ -28,11 +28,11 @@ O problema, o público, os limites, as partes do projeto e o visual já estão d
 
 O MVP tem cinco partes, nesta ordem, detalhadas nos [épicos](vision/epics.md):
 
-- [ ] **Abastecer o mapa:** reunir e publicar os projetos que já existem. Os 133 primeiros já estão no mapa; faltam a aprovação em lotes, a correção e a retirada
+- [ ] **Abastecer o mapa:** reunir e publicar os projetos que já existem. Os 121 primeiros já estão no mapa; faltam a aprovação em lotes, a correção e a retirada
 - [ ] **Encontrar um projeto:** navegar, buscar e ver a página de cada um. Navegar e filtrar já funcionam; falta a busca, a presença no Google e a medição do uso
 - [ ] **Consultar por agentes de IA:** ler todas as informações do mapa
 - [ ] **Adicionar um projeto ou sugerir uma mudança:** sem criar uma conta
-- [ ] **Manter o mapa em dia:** busca e verificação semanais
+- [ ] **Manter o mapa em dia:** busca e verificação semanais. O primeiro passo é definir o que é uma ferramenta e o que conta como uma
 
 ### ⚠️ Questões em aberto
 
@@ -52,12 +52,12 @@ O MVP tem cinco partes, nesta ordem, detalhadas nos [épicos](vision/epics.md):
 - Pedir o e-mail como opcional deixa envios demais sem resposta?
 - Como agrupar bandeirinhas próximas no mapa quando houver muitos projetos?
 - Quais opções entram nos filtros de formato e quem está por trás? As [telas aprovadas](vision/screens.md#explorar-uma-categoria) usam grupos provisórios.
-- **Conferir a base inicial:** falta fazer, em uma fase própria. Os 133 projetos entram no mapa como foram reunidos, e já se sabe que há vários erros. Falta conferir as informações de cada um, descobrir a autoria dos que não têm e revisar os textos de "Por que importa?", feitos por IA. Também é preciso ver se Fogo Cruzado, OTT e Nohs Somos recebem contribuições, o que decide a [categoria](vision/taxonomy.md#como-escolher-a-categoria) deles.
-- **Revisar os formatos da base:** falta fazer. Os 133 projetos usam 58 descrições de formato diferentes, muitas quase iguais, e os filtros as reúnem em grupos provisórios. Os temas saíram do site por enquanto; é preciso decidir se voltam.
+- **Conferir a base inicial:** feito em dezembro de 2026. Agentes de IA abriram os 133 projetos, e um segundo agente contestou cada conclusão; as provas estão em `checks/2026-12/`. Falta resolver os que ficaram não verificados, a maioria por recusar acesso automatizado, e que costumam se resolver quando alguém os abre no Brasil.
+- **Revisar os formatos da base:** falta fazer. Os projetos usam dezenas de descrições de formato diferentes, muitas quase iguais, e os filtros as reúnem em grupos provisórios. Os temas saíram do site por enquanto; é preciso decidir se voltam.
 - **Revisar os ícones das categorias:** falta fazer. Rever os oito em conjunto e trocar pelo menos quatro: "Conhecer e monitorar sua região" (hoje um sino), "Escolher em quem votar" (urna), "Preservar cultura e história" (livro) e "Entender direitos e buscar ajuda" (documento). Os mesmos ícones aparecem nas bandeirinhas do mapa.
-- A base cobre pouco os projetos locais? Só 25 dos 133 são estaduais ou municipais.
+- A base cobre pouco os projetos locais? Só cerca de um em cada cinco é estadual ou municipal.
 - Onde ficam os projetos que se encaixam mal nas categorias? Apareceram indicadores econômicos, doações, vaquinhas e animais perdidos, fóruns e observatórios, software para instituições, plataformas estrangeiras e organizações sem um produto claro.
-- Como verificar projetos que recusam acesso automatizado ou falham na conexão? Há 29 não verificados, e domínios como Cidadera, Chega de Fiu Fiu e Votaê hoje mostram outra coisa.
+- Quando o site recusa o acesso automatizado, basta uma prova de uso feita por outras pessoas nos últimos 90 dias? É a regra atual, e ela deixa sem resposta projetos que funcionam, mas pouco citados.
 - Quais listas existentes são boas fontes para encontrar os primeiros projetos? Pontos de partida já encontrados:
 	- **[Civic Tech Field Guide](https://civictech.guide):** 166 registros do Brasil, dos quais cerca de 48 são ferramentas; o resto são organizações, eventos e publicações. Tem uma [API pública](https://civictech.guide/api/openapi.json) sem cadastro.
 	- **Busca na internet por tema:** uma busca rápida sobre eleições trouxe cinco projetos que não estão no guia, entre eles [Politicando](https://politicando.infinitybit.com.br) e [TemMeuVoto](https://temmeuvoto.org.br), este suspenso.

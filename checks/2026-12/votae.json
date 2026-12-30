@@ -1,0 +1,78 @@
+{
+  "slug": "votae",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "no",
+    "link_kind": "site",
+    "url": "https://votae.org/",
+    "proof": [
+      {
+        "url": "https://votae.com.br/",
+        "seen": "Domínio estacionado na Hostinger, sem projeto"
+      },
+      {
+        "url": "https://fpabramo.org.br/aos-16-anos-jovem-cria-plataforma-para-orientar-novos-eleitores-em-2026/",
+        "seen": "A reportagem sobre o Votaê leva a votae.org"
+      },
+      {
+        "url": "https://votae.org/",
+        "seen": "\"Educação legislativa para a nova geração de eleitores\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "failure": null,
+    "tried": "Em votae.org, abri a explicação dos cargos, a lista de candidatos com resultados de 2026 e a página de representantes eleitos.",
+    "proof": [
+      {
+        "url": "https://votae.org/eleicoes-2026",
+        "seen": "Candidatos com partido, votos, perfil e plano de governo, e busca por nome, cargo ou estado"
+      },
+      {
+        "url": "https://votae.org/entenda-o-sistema",
+        "seen": "Explicação sobre Congresso, senador, deputado, presidente e governador"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "election",
+    "until": "2026",
+    "proof": [
+      {
+        "url": "https://votae.org/eleicoes-2026",
+        "seen": "\"Resultados finais das Eleições 2026\""
+      }
+    ]
+  },
+  "care": {
+    "ended": false,
+    "last_sign": "2026-10-27",
+    "what": "Atualização dos resultados do 2º turno",
+    "proof": [
+      {
+        "url": "https://votae.org/eleicoes-2026",
+        "seen": "\"2º turno: atualização informada em 27/10/2026\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Explica o que faz cada cargo e como nasce uma lei, e mostra os candidatos, os eleitos e os resultados das eleições de 2026.",
+      "why": "O site agora também mostra eleitos e resultados, e \"processo legislativo\" é um termo difícil."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

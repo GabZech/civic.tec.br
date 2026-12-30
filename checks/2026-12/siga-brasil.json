@@ -1,0 +1,91 @@
+{
+  "slug": "siga-brasil",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www12.senado.leg.br/orcamento/sigabrasil",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www12.senado.leg.br/orcamento/sigabrasil",
+        "seen": "SIGA Brasil page, with links to its panels and reports"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened Painel Cidadão, which took over 15 seconds: the search box, topics and budget chart loaded. The general budget view did not open in this browser, and the other panels were not seen. A news report of December quotes its amendments data.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www9.senado.gov.br/QvAJAXZfc/opendoc.htm?document=senado%2Fsigabrasilpainelcidadao.qvw&host=QVS%40www9a&anonymous=true&Sheet=shOrcamentoVisaoGeral",
+        "seen": "chart of the federal budget by year, 2021 to 2026, and search by topic"
+      },
+      {
+        "url": "https://bpmoney.com.br/politica/governo-pagou-40-bilhoes-emendas-parlamentares-2026-ajuste-fiscal/",
+        "seen": "'Ao fim de novembro, havia ainda R$ 12,55 bilhões em emendas de 2026... de acordo com o Siga Brasil'"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-11",
+    "proof": [
+      {
+        "url": "https://www9.senado.gov.br/QvAJAXZfc/opendoc.htm?document=senado%2Fsigabrasilpainelcidadao.qvw&host=QVS%40www9a&anonymous=true&Sheet=shOrcamentoVisaoGeral",
+        "seen": "2026: R$ 6,8 tri"
+      },
+      {
+        "url": "https://bpmoney.com.br/politica/governo-pagou-40-bilhoes-emendas-parlamentares-2026-ajuste-fiscal/",
+        "seen": "'Ao fim de novembro, havia ainda R$ 12,55 bilhões em emendas de 2026... de acordo com o Siga Brasil'"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-07-27",
+    "what": "Atualização da plataforma de relatórios",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www12.senado.leg.br/orcamento/sigabrasil",
+        "seen": "'Em 27/07/2026, a plataforma foi atualizada para o SAP BusinessObjects BI 2025'"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "formats": {
+      "value": [
+        "site",
+        "dashboard"
+      ],
+      "why": "Most of it is a set of interactive panels",
+      "proof": [
+        {
+          "url": "https://www12.senado.leg.br/orcamento/sigabrasil",
+          "seen": "'interfaces gráficas e interativas': Cidadão, Emendas, Especialista, Favorecido, Elaboração"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Painéis do Senado para pesquisar o orçamento federal por assunto, por emenda ou por quem recebeu o dinheiro.",
+      "why": "The old text did not say what can be searched."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Dated the content to 2026-11: a yearly total in the chart did not show how recent the data is.",
+      "Added proof by others that the amendments data was in use."
+    ]
+  }
+}

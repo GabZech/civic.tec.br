@@ -1,0 +1,93 @@
+{
+  "slug": "biofaces",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://biofaces.com/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://biofaces.com/",
+        "seen": "\"Biofaces é uma ferramenta para publicação de fotos, sons, vídeos e estudos de animais\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri os registros mais recentes e dois deles, sem conta.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://biofaces.com/newest",
+        "seen": "Lista de registros novos com foto e espécie"
+      },
+      {
+        "url": "https://biofaces.com/post/437158/gaturamo-verdadeiro",
+        "seen": "Registro com espécie, data e dados da foto"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": "2026-12-28",
+    "proof": [
+      {
+        "url": "https://biofaces.com/post/437158/gaturamo-verdadeiro",
+        "seen": "Publicado em 28 dez 2026 às 10:59"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": null,
+    "what": "Só achei publicações de usuários, e nenhum sinal datado de quem mantém o site.",
+    "ended": false,
+    "proof": []
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Leonardo Avelino Duarte",
+      "why": "A autoria estava a conferir e a reportagem nomeia o criador.",
+      "proof": [
+        {
+          "url": "https://news.mongabay.com/2014/12/meet-biofaces-the-facebook-for-wildlife-enthusiasts/",
+          "seen": "\"according to its creator, Leonardo Avelino Duarte\", advogado brasileiro"
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Pessoa",
+      "why": "Criado por uma pessoa.",
+      "proof": [
+        {
+          "url": "https://news.mongabay.com/2014/12/meet-biofaces-the-facebook-for-wildlife-enthusiasts/",
+          "seen": "\"according to its creator, Leonardo Avelino Duarte\", advogado brasileiro"
+        }
+      ]
+    },
+    "maker_group": {
+      "value": "people",
+      "why": "Criado por uma pessoa.",
+      "proof": [
+        {
+          "url": "https://news.mongabay.com/2014/12/meet-biofaces-the-facebook-for-wildlife-enthusiasts/",
+          "seen": "\"according to its creator, Leonardo Avelino Duarte\", advogado brasileiro"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

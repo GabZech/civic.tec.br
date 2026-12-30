@@ -1,0 +1,72 @@
+{
+  "slug": "participe",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://participemais.prefeitura.sp.gov.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://participemais.prefeitura.sp.gov.br/",
+        "seen": "\"Participe+\" with the mark of the Prefeitura de São Paulo"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the public consultations, the citizen budget and the votes, open and closed. No consultation or vote was open that day. Did not log in.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://participemais.prefeitura.sp.gov.br/budgets",
+        "seen": "Budget for 2027 with its stages and proposals by subprefeitura"
+      },
+      {
+        "url": "https://participemais.prefeitura.sp.gov.br/legislation/processes?filter=past",
+        "seen": "List of closed consultations, many of 2026"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-17",
+    "proof": [
+      {
+        "url": "https://participemais.prefeitura.sp.gov.br/legislation/processes?filter=past",
+        "seen": "Consultation on the Córrego da Traição: 17 Nov 2026 - 17 Dez 2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-11-17",
+    "what": "nova consulta pública aberta",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://participemais.prefeitura.sp.gov.br/legislation/processes?filter=past",
+        "seen": "Proposals from 17 Nov 2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Moradores de São Paulo opinam em consultas da prefeitura, enviam propostas para o orçamento da cidade e votam nas prioridades.",
+      "why": "The current text is vague: it does not say what a person can do there."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "texts.summary: fixed the grammar of \"propõem e votam ideias\""
+    ]
+  }
+}

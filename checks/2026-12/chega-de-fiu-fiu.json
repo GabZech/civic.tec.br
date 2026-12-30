@@ -1,0 +1,95 @@
+{
+  "slug": "chega-de-fiu-fiu",
+  "checked": "2026-12-30",
+  "identity": {
+    "answer": "no",
+    "url": "https://chegadefiufiu.com.br/",
+    "link_kind": "none",
+    "proof": [
+      {
+        "url": "https://chegadefiufiu.com.br/",
+        "seen": "Hoje é um blog de assuntos variados, como \"Quantas páginas tem a Bíblia?\", com links para sites de acompanhantes"
+      },
+      {
+        "url": "https://www.ihu.unisinos.br/noticias/530568-um-mapa-aponta-os-lugares-mais-perigosos-para-as-mulheres-no-brasil",
+        "seen": "\"A iniciativa é o think tank Think Olga\", em abril de 2014"
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "Abri o endereço e a página do mapa no site da Think Olga, e procurei o mapa e a forma de enviar um relato.",
+    "failure": "permanent",
+    "proof": [
+      {
+        "url": "https://chegadefiufiu.com.br/",
+        "seen": "Outro site no mesmo endereço, sem mapa"
+      },
+      {
+        "url": "https://thinkolga.com/ferramentas/mapa-chega-de-fiu-fiu/",
+        "seen": "A página do mapa no site da Think Olga não existe mais (erro 404)"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": "2018-09",
+    "proof": [
+      {
+        "url": "https://npjpuc.wordpress.com/2018/09/13/plataformas-online-ajudam-mulheres-na-luta-contra-o-assedio/",
+        "seen": "13/09/2018: \"plataforma colaborativa que permite mapear os pontos de risco para mulheres de todo o Brasil\", com link para chegadefiufiu.com.br"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2018-09",
+    "what": "reportagem mostra o mapa em uso",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://npjpuc.wordpress.com/2018/09/13/plataformas-online-ajudam-mulheres-na-luta-contra-o-assedio/",
+        "seen": "13/09/2018: \"plataforma colaborativa que permite mapear os pontos de risco para mulheres de todo o Brasil\", com link para chegadefiufiu.com.br"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Think Olga",
+      "why": "O nome da organização não aparecia.",
+      "proof": [
+        {
+          "url": "https://www.ihu.unisinos.br/noticias/530568-um-mapa-aponta-os-lugares-mais-perigosos-para-as-mulheres-no-brasil",
+          "seen": "\"A iniciativa é o think tank Think Olga\", em abril de 2014"
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Organização da sociedade civil",
+      "why": "Estava no campo do nome.",
+      "proof": [
+        {
+          "url": "https://www.ihu.unisinos.br/noticias/530568-um-mapa-aponta-os-lugares-mais-perigosos-para-as-mulheres-no-brasil",
+          "seen": "\"A iniciativa é o think tank Think Olga\", em abril de 2014"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "O mapa saiu do ar. No endereço dele funciona hoje outro site, sem relação com o original.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "freshness e care: de 2019 para 2018-09, porque o artigo que citava 2019 não abre (erro 502) e só foi visto em um trecho de busca",
+      "works: prova trocada pela página do mapa no site da Think Olga, que não existe mais"
+    ]
+  }
+}

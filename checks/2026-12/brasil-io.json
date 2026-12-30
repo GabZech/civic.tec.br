@@ -1,0 +1,123 @@
+{
+  "slug": "brasil-io",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://brasil.io/home/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://brasil.io/home/",
+        "seen": "\"Repositório de dados públicos disponibilizados em formato acessível\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri a lista de bases e uma tabela de cada uma, menos a de nomes. As abertas mostram dados com filtros. Baixar tudo não foi testado.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://brasil.io/dataset/socios-brasil/socios/",
+        "seen": "Tabela com filtros e 27.420.728 registros"
+      },
+      {
+        "url": "https://brasil.io/dataset/gastos-diretos/gastos/",
+        "seen": "Tabela com filtros e 92.126.650 registros"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2022-03-27",
+    "proof": [
+      {
+        "url": "https://brasil.io/dataset/covid19/caso/",
+        "seen": "\"Dados capturados em 27 de Março de 2022\", a base mais recente entre as abertas"
+      },
+      {
+        "url": "https://brasil.io/dataset/socios-brasil/socios/",
+        "seen": "Sócios: dados de 20 de setembro de 2020"
+      },
+      {
+        "url": "https://brasil.io/dataset/gastos-diretos/gastos/",
+        "seen": "Gastos: dados de 26 de fevereiro de 2018"
+      },
+      {
+        "url": "https://brasil.io/dataset/eleicoes-brasil/candidatos/",
+        "seen": "Candidatos: dados de abril de 2018"
+      },
+      {
+        "url": "https://brasil.io/dataset/gastos-deputados/cota_parlamentar/",
+        "seen": "Cota parlamentar: dados de 14 de março de 2020"
+      },
+      {
+        "url": "https://brasil.io/dataset/salarios-magistrados/contracheque/",
+        "seen": "Salários de magistrados: dados de 28 de junho de 2018"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2022-03-28",
+    "what": "Texto no blog sobre o fim do boletim da covid-19",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://blog.brasil.io/",
+        "seen": "\"Hoje encerramos nosso boletim da COVID-19\", 28 de março de 2022, é o texto mais recente"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Álvaro Justen e colaboradores",
+      "why": "O próprio site credita quem mantém o projeto; o mapa dizia \"Autoria a conferir\".",
+      "proof": [
+        {
+          "url": "https://brasil.io/home/",
+          "seen": "\"O Brasil.IO é mantido com muito carinho por Álvaro Justen e contribuidores.\""
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Pessoa e comunidade",
+      "why": "O projeto é mantido por uma pessoa e voluntários.",
+      "proof": [
+        {
+          "url": "https://brasil.io/home/",
+          "seen": "Cita o mantenedor, contribuidores e uma força-tarefa de 40 voluntários"
+        }
+      ]
+    },
+    "maker_group": {
+      "value": "people",
+      "why": "Acompanha a autoria encontrada.",
+      "proof": [
+        {
+          "url": "https://brasil.io/home/",
+          "seen": "Mantido por uma pessoa e contribuidores"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Reúne bases públicas para consultar com filtros, como gastos federais, sócios de empresas e eleições. As mais novas são de 2022.",
+      "why": "O texto atual é vago: não diz que dados há nem que estão parados."
+    },
+    "why_it_matters": null
+  },
+  "notice": "As bases não são atualizadas desde março de 2022, e algumas são de 2018.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Abri as bases que faltavam (nenhuma é mais nova que a de covid-19) e tornei o aviso direto."
+    ]
+  }
+}

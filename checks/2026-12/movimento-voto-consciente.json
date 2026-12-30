@@ -1,0 +1,103 @@
+{
+  "slug": "movimento-voto-consciente",
+  "checked": "2026-12-30",
+  "identity": {
+    "answer": "yes",
+    "link_kind": "organization",
+    "url": "https://votoconsciente.org.br/",
+    "proof": [
+      {
+        "url": "https://votoconsciente.org.br/",
+        "seen": "Site institucional do movimento: quem somos, equipe, estatuto, parceiros e notícias"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "failure": null,
+    "tried": "Abri a página inicial, as publicações, os podcasts, as avaliações de parlamentares e a página do curso on-line. A página de artigos abriu vazia, e o link do curso levou à página inicial do Politize!, e não ao curso.",
+    "proof": [
+      {
+        "url": "https://votoconsciente.org.br/",
+        "seen": "Notícias recentes e livros para baixar"
+      },
+      {
+        "url": "https://votoconsciente.org.br/avaliacao-dos-parlamentos/avaliacao-dos-parlamentares/",
+        "seen": "Avaliações antigas de vereadores e deputados de São Paulo, para baixar"
+      },
+      {
+        "url": "https://votoconsciente.org.br/curso-on-line-de-politica/",
+        "seen": "O botão \"Acesse aqui e confira\" leva à página inicial do Politize!"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-08-17",
+    "proof": [
+      {
+        "url": "https://votoconsciente.org.br/",
+        "seen": "Notícia de 17 de agosto de 2026 sobre o Legis-Ativo-Educa"
+      }
+    ]
+  },
+  "care": {
+    "ended": false,
+    "last_sign": "2026-08-17",
+    "what": "Notícia sobre uma entrevista do Legis-Ativo-Educa",
+    "proof": [
+      {
+        "url": "https://votoconsciente.org.br/",
+        "seen": "\"17 de agosto de 2026: Legis-Ativo-Educa recebe Marcelo Damasceno\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "no",
+    "reason": "É uma organização. Retirado por decisão de quem mantém o mapa.",
+    "repeats": null
+  },
+  "changes": {
+    "second_category": {
+      "value": null,
+      "why": "A avaliação de parlamentares, que justificava a segunda categoria, acabou.",
+      "proof": [
+        {
+          "url": "https://votoconsciente.org.br/avaliacao-dos-parlamentos/avaliacao-dos-parlamentares/",
+          "seen": "\"O trabalho foi descontinuado em tempos recentes\""
+        }
+      ]
+    },
+    "subcategories": {
+      "value": [
+        "how-elections-work"
+      ],
+      "why": "O site não acompanha mais o que fazem os políticos; ficou a educação política.",
+      "proof": [
+        {
+          "url": "https://votoconsciente.org.br/avaliacao-dos-parlamentos/avaliacao-dos-parlamentares/",
+          "seen": "\"O trabalho foi descontinuado em tempos recentes\""
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Reúne livros e podcasts gratuitos de educação política, além de avaliações antigas de vereadores e deputados de São Paulo.",
+      "why": "O texto atual descreve a organização e diz que ela acompanha legislativos, trabalho que foi descontinuado."
+    },
+    "why_it_matters": {
+      "value": "Entender como funcionam o voto e o legislativo ajuda a escolher melhor e a cobrar quem foi eleito.",
+      "why": "O texto atual trata do acompanhamento do legislativo, que o movimento não faz mais."
+    }
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Resumo: tirei \"artigos\", porque a página de artigos abriu vazia",
+      "Pergunta ao mantenedor: agora diz também o que o site ainda oferece"
+    ]
+  }
+}

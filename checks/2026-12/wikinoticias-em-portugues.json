@@ -1,0 +1,76 @@
+{
+  "slug": "wikinoticias-em-portugues",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://pt.wikinews.org/wiki/P%C3%A1gina_principal",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://pt.wikinews.org/wiki/P%C3%A1gina_principal",
+        "seen": "Página principal do Wikinotícias, com 36.989 notícias"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri a página principal e as mudanças recentes. Dá para ler as notícias, mas não para escrever.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://pt.wikinews.org/wiki/P%C3%A1gina_principal",
+        "seen": "As notícias abrem, com aviso de que a wiki foi fechada e só \"Ver código fonte\" no lugar de editar"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-05-04",
+    "proof": [
+      {
+        "url": "https://pt.wikinews.org/wiki/P%C3%A1gina_principal",
+        "seen": "As últimas notícias são do encerramento, no começo de maio de 2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-05-04",
+    "what": "Encerramento do projeto pela Fundação Wikimedia.",
+    "ended": true,
+    "proof": [
+      {
+        "url": "https://pt.wikinews.org/wiki/P%C3%A1gina_principal",
+        "seen": "\"This wiki has been closed\" e \"a partir de amanhã, 4 de maio, seu conteúdo não poderá mais ser editado, apenas consultado\""
+      },
+      {
+        "url": "https://pt.wikinews.org/wiki/Wikinot%C3%ADcias_continua_funcional_ap%C3%B3s_an%C3%BAncio_de_seu_fim",
+        "seen": "Notícia de 4/05/2026: \"o anúncio do fim do projeto foi feito em 30 de março passado\", pela Fundação Wikimedia"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "no",
+    "reason": "Trazia notícias do mundo todo e não trata do Brasil em especial. Retirado por decisão de quem mantém o mapa.",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Site em que voluntários escreviam e revisavam notícias livres. Hoje só dá para consultar o acervo.",
+      "why": "O projeto foi encerrado e não aceita mais edições."
+    },
+    "why_it_matters": {
+      "value": "Qualquer pessoa podia escrever e revisar notícias. Era uma forma de participar da informação, e não só de consumi-la.",
+      "why": "Passa para o passado, porque o projeto foi encerrado."
+    }
+  },
+  "notice": "A Fundação Wikimedia encerrou o projeto em maio de 2026, e o acervo ficou só para consulta.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "care: a página do Meta-Wiki não abriu para conferência (erro 429); prova trocada por uma notícia do próprio site",
+      "texts.summary: ordem das palavras corrigida"
+    ]
+  }
+}

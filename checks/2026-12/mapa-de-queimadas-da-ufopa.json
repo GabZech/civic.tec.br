@@ -1,0 +1,104 @@
+{
+  "slug": "mapa-de-queimadas-da-ufopa",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "no",
+    "url": "https://amaview.org/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.ecycle.com.br/laboratorio-da-ufopa-apresenta-mapa-gratuito-para-acompanhar-e-denunciar-queimadas-na-amazonia/",
+        "seen": "O endereço atual é uma reportagem, que leva à plataforma em amaview.org"
+      },
+      {
+        "url": "https://amaview.org/",
+        "seen": "A própria plataforma, chamada AmaView"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abertura do mapa e busca por Santarém. O envio de denúncia ao MPF não foi testado, para não gerar um registro falso.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://amaview.org/",
+        "seen": "Mapa com imagem de satélite, focos de fogo e qualidade do ar em Santarém"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "live",
+    "until": "2026-12-28",
+    "proof": [
+      {
+        "url": "https://amaview.org/",
+        "seen": "'Imagem das 11:25 · há 22 min' na visita de 28/12/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-15",
+    "what": "Lançamento noticiado pela universidade",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://ufopa.edu.br/ufopa/comunica/noticias/laboratorio-da-ufopa-apresenta-mapa-gratuito-para-acompanhar-e-denunciar-queimadas-na-amazonia/",
+        "seen": "Notícia de 15 de dezembro de 2026 apresenta a plataforma"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "name": {
+      "value": "AmaView",
+      "why": "É o nome da plataforma",
+      "proof": [
+        {
+          "url": "https://ufopa.edu.br/ufopa/comunica/noticias/laboratorio-da-ufopa-apresenta-mapa-gratuito-para-acompanhar-e-denunciar-queimadas-na-amazonia/",
+          "seen": "'A plataforma, chamada AmaView'"
+        }
+      ]
+    },
+    "place": {
+      "value": "Amazônia",
+      "why": "O mapa não se limita ao Pará",
+      "proof": [
+        {
+          "url": "https://ufopa.edu.br/ufopa/comunica/noticias/laboratorio-da-ufopa-apresenta-mapa-gratuito-para-acompanhar-e-denunciar-queimadas-na-amazonia/",
+          "seen": "'O mapa cobre toda a Amazônia, com atenção especial para Santarém e municípios do Oeste do Pará'"
+        }
+      ]
+    },
+    "places": {
+      "value": [
+        "region:Amazônia",
+        "state:Pará"
+      ],
+      "why": "Cobre toda a Amazônia, com foco no oeste do Pará",
+      "proof": [
+        {
+          "url": "https://ufopa.edu.br/ufopa/comunica/noticias/laboratorio-da-ufopa-apresenta-mapa-gratuito-para-acompanhar-e-denunciar-queimadas-na-amazonia/",
+          "seen": "'O mapa cobre toda a Amazônia, com atenção especial para Santarém e municípios do Oeste do Pará'"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Mapa da Amazônia com queimadas, fumaça, chuva e nível dos rios. Também ajuda a denunciar focos de fogo ao MPF.",
+      "why": "Diz qual área o mapa cobre, que é a Amazônia, e não só o Pará"
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

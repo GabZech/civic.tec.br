@@ -1,0 +1,72 @@
+{
+  "slug": "gov-br",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.gov.br/pt-br",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.gov.br/pt-br",
+        "seen": "Página inicial do portal, com serviços por perfil e por categoria"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Buscou “carteira de identidade” e abriu a página do serviço “Obter a Carteira de Trabalho”. Não entrou com conta.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.gov.br/pt-br/search?origem=termos&SearchableText=carteira%20de%20identidade",
+        "seen": "63198 resultados: 20 serviços federais e 55 estaduais"
+      },
+      {
+        "url": "https://www.gov.br/pt-br/servicos/obter-a-carteira-de-trabalho",
+        "seen": "Página do serviço com botão “Iniciar” e etapas"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": "2026-12",
+    "proof": [
+      {
+        "url": "https://agenciagov.ebc.com.br/",
+        "seen": "Notícias de dezembro de 2026, as mesmas em destaque na página inicial do GOV.BR"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12",
+    "what": "notícias novas em destaque na página inicial",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.gov.br/pt-br",
+        "seen": "Destaques sobre temas que a Agência Gov publicou em dezembro de 2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Reúne serviços públicos federais e estaduais, como tirar documentos, com busca por tema e por perfil.",
+      "why": "O texto atual não diz o que se faz ali e fala só de serviços federais; a busca também mostra serviços estaduais."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Resumo: “perfil” no lugar de “público”, que confundia, e “tirar documentos”, mais comum que “pedir”."
+    ]
+  }
+}

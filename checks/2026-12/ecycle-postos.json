@@ -1,0 +1,58 @@
+{
+  "slug": "ecycle-postos",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.ecycle.com.br/postos/reciclagem",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.ecycle.com.br/postos/reciclagem",
+        "seen": "\"Busca de postos de coleta. Saiba onde descartar cada coisa.\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Busquei onde descartar medicamentos perto do CEP 01310-100.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.ecycle.com.br/postos?item=33&lat=-23.5628302&lng=-46.6546177&endereco=01310-100",
+        "seen": "449 postos em um raio de 10 km, com endereço, distância e mapa"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": null,
+    "what": "O site diz que os postos são atualizados toda semana, mas não mostra a data.",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.ecycle.com.br/postos?item=33&lat=-23.5628302&lng=-46.6546177&endereco=01310-100",
+        "seen": "\"Dados de postos atualizados semanalmente\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "slug": "eleicoes-dev",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "link_kind": "site",
+    "url": "https://eleicoes.dev/",
+    "proof": [
+      {
+        "url": "https://eleicoes.dev/",
+        "seen": "\"O Eleições.dev é uma API para dados públicos eleitorais\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "failure": null,
+    "tried": "Abri o ranking público de patrimônio, li a documentação e consultei o endereço que informa se a API está no ar. Não fiz consultas pela API, porque exigem conta.",
+    "proof": [
+      {
+        "url": "https://api.eleicoes.dev/health",
+        "seen": "Resposta {\"status\":\"ok\"}"
+      },
+      {
+        "url": "https://eleicoes.dev/patrimonio",
+        "seen": "Ranking com nome, cargo, partido e patrimônio de candidatos de 2026"
+      },
+      {
+        "url": "https://eleicoes.dev/candidates",
+        "seen": "Sem chave, responde \"Missing or invalid Authorization Bearer token\""
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "election",
+    "until": "2026",
+    "proof": [
+      {
+        "url": "https://eleicoes.dev/",
+        "seen": "\"mais de 10 mil candidatos das eleições de 2026\""
+      },
+      {
+        "url": "https://eleicoes.dev/llms.txt",
+        "seen": "\"candidatos, partidos, eleições e bens declarados (ciclo 2026)\""
+      }
+    ]
+  },
+  "care": {
+    "ended": false,
+    "last_sign": "2026-10-05",
+    "what": "Reportagem sobre o lançamento da plataforma, com o criador",
+    "proof": [
+      {
+        "url": "https://startupi.com.br/desenvolvedor-cria-plataforma-dados-eleitorais-tse/",
+        "seen": "Reportagem de 5 de outubro de 2026: projeto iniciado em agosto de 2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Pedro Stanzani",
+      "why": "A autoria estava a conferir; a imprensa identifica o criador e o site leva ao perfil dele.",
+      "proof": [
+        {
+          "url": "https://startupi.com.br/desenvolvedor-cria-plataforma-dados-eleitorais-tse/",
+          "seen": "Engenheiro de software Pedro Stanzani criou o Eleições.dev"
+        },
+        {
+          "url": "https://eleicoes.dev/",
+          "seen": "Rodapé leva a x.com/pedrostanzani"
+        }
+      ]
+    },
+    "maker_group": {
+      "value": "people",
+      "why": "Foi criado por uma pessoa.",
+      "proof": [
+        {
+          "url": "https://startupi.com.br/desenvolvedor-cria-plataforma-dados-eleitorais-tse/",
+          "seen": "Primeira versão feita por ele, de forma independente"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Oferece dados do TSE sobre candidatos, partidos e bens declarados para uso em programas e assistentes de IA. Exige criar uma conta.",
+      "why": "O texto atual usa \"API\" e \"servidor MCP\" sem explicar, e não avisa que é preciso ter uma conta."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "works: de unknown para yes, porque o ranking público de patrimônio usa os dados e a API responde que está no ar",
+      "Resumo: troquei \"chave de acesso\" por \"conta\", porque o Claude.ai se conecta sem chave, mas com login"
+    ]
+  }
+}

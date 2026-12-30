@@ -1,0 +1,70 @@
+{
+  "slug": "agencia-lupa",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "link_kind": "site",
+    "url": "https://www.agencialupa.org/",
+    "proof": [
+      {
+        "url": "https://www.agencialupa.org/",
+        "seen": "Site da Lupa, com verificações, reportagens e a Academia"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "failure": null,
+    "tried": "Abri a página inicial, a lista de últimas publicações e a Academia, com cursos e materiais.",
+    "proof": [
+      {
+        "url": "https://www.agencialupa.org/ultimas/",
+        "seen": "Verificações e reportagens de dezembro de 2026"
+      },
+      {
+        "url": "https://www.agencialupa.org/academia/",
+        "seen": "Cursos e materiais para aprender e ensinar educação midiática"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-28",
+    "proof": [
+      {
+        "url": "https://www.agencialupa.org/jornalismo/2026/12/28/gastos-de-campanhas-com-inteligencia-artificial-disparam-mas-transparencia-nao-acompanha/",
+        "seen": "Reportagem com data de 28/12/2026 no endereço"
+      }
+    ]
+  },
+  "care": {
+    "ended": false,
+    "last_sign": "2026-12-28",
+    "what": "Reportagem sobre gastos de campanha com inteligência artificial",
+    "proof": [
+      {
+        "url": "https://www.agencialupa.org/ultimas/",
+        "seen": "Reportagem de 28/12/2026 na lista de últimas publicações"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Publica checagens de vídeos, mensagens e golpes que circulam nas redes, além de cursos e materiais de educação midiática.",
+      "why": "O texto atual é vago: não diz o que a pessoa encontra no site."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

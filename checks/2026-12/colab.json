@@ -1,0 +1,67 @@
+{
+  "slug": "colab",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.colab.com.br/sou-cidadao/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.colab.com.br/sou-cidadao/",
+        "seen": "Page for citizens, with links to Google Play, App Store and the web version"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the web version without an account: the public feed shows reports with photo, address and category. Sending a report, which needs an account, was not tried.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://app.colab.re/",
+        "seen": "Reports from Niterói, Rio das Ostras and Diadema sent 3 to 16 minutes before the visit"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": "2026-12-28",
+    "proof": [
+      {
+        "url": "https://app.colab.re/",
+        "seen": "Newest report: \"Esgoto a céu aberto\", Niterói-RJ, \"há 3 minutos\""
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-16",
+    "what": "Nova versão do aplicativo (7.9.10) na App Store",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://apps.apple.com/br/app/colab/id609666061",
+        "seen": "Versão 7.9.10, 16 de dez."
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=thirtyideas.colab_android&hl=pt_BR",
+        "seen": "Atualizado em 15 de dez. de 2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

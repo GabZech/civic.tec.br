@@ -1,0 +1,72 @@
+{
+  "slug": "lexml",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.lexml.gov.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.lexml.gov.br/",
+        "seen": "LexML Brasil: Rede de Informação Legislativa e Jurídica, com campo de busca"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Buscou “proteção de dados” e ordenou por data. Às vezes a busca demora numa verificação automática de conexão ou responde erro 503; repetida, funcionou.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.lexml.gov.br/busca/search?keyword=prote%C3%A7%C3%A3o+de+dados",
+        "seen": "12644 itens, separados em legislação, jurisprudência, proposições e doutrina"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-10-22",
+    "proof": [
+      {
+        "url": "https://www.lexml.gov.br/busca/search?keyword=prote%C3%A7%C3%A3o+de+dados;sort=reverse-year",
+        "seen": "Acórdão do TRT da 3ª Região com data de 22/10/2026"
+      },
+      {
+        "url": "https://www.lexml.gov.br/busca/search?keyword=lei;f1-tipoDocumento=Legisla%C3%A7%C3%A3o;sort=reverse-year",
+        "seen": "Entre as leis, há normas municipais de agosto de 2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-10-22",
+    "what": "acervo com documento dessa data",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.lexml.gov.br/busca/search?keyword=prote%C3%A7%C3%A3o+de+dados;sort=reverse-year",
+        "seen": "Acórdão de 22/10/2026 já aparece na busca"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Busca leis, projetos de lei e decisões da Justiça em um só lugar.",
+      "why": "“Busca unificada” e “jurisprudência” são termos técnicos, e faltavam os projetos de lei."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Acrescentada prova de que as leis, e não só as decisões, estão atualizadas."
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "vlibras",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/vlibras/vlibras",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/vlibras/vlibras",
+        "seen": "Página da Suíte VLibras, com extensões, programas e aplicativos para baixar"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abriu o VLibras na própria página e clicou em um texto: o avatar o traduziu para Libras. Conferiu o aplicativo na loja.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/vlibras/vlibras",
+        "seen": "Avatar fazendo os sinais, com a legenda “TORNAR”, do texto clicado"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.lavid.vlibrasdroid&hl=pt_BR",
+        "seen": "Aplicativo disponível, com mais de 100 mil downloads"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2026-08",
+    "what": "atualização do aplicativo no Google Play e na App Store",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.lavid.vlibrasdroid&hl=pt_BR",
+        "seen": "Atualizado em agosto de 2026"
+      },
+      {
+        "url": "https://apps.apple.com/br/app/vlibras/id1039641615",
+        "seen": "Versão 4.1.2, de 06/08/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Governo Federal e UFPB",
+      "why": "A Universidade Federal da Paraíba desenvolve a ferramenta com o governo.",
+      "proof": [
+        {
+          "url": "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/vlibras/vlibras",
+          "seen": "“parceria entre o Ministério da Gestão […] e a Universidade Federal da Paraíba (UFPB)”"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

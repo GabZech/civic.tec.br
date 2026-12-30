@@ -1,0 +1,63 @@
+{
+  "slug": "mapbiomas-alerta",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://alerta.mapbiomas.org/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://alerta.mapbiomas.org/",
+        "seen": "Site do próprio MapBiomas Alerta, com link para a plataforma de mapas"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abertura da plataforma e do filtro de novos alertas, com pontos no mapa e estatísticas. Um laudo individual não foi aberto.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://plataforma.alerta.mapbiomas.org/mapa",
+        "seen": "1.853 novos alertas no mapa, com 33.793 hectares, por bioma e estado"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "live",
+    "until": "2026-12-19",
+    "proof": [
+      {
+        "url": "https://plataforma.alerta.mapbiomas.org/mapa",
+        "seen": "Novos alertas com a etiqueta 'Publicado em 19/12/2026'. São desmatamentos detectados até setembro de 2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-19",
+    "what": "Publicação de 1.853 alertas validados",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://plataforma.alerta.mapbiomas.org/mapa",
+        "seen": "'Publicado em 19/12/2026'"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

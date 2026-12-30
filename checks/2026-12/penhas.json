@@ -1,0 +1,77 @@
+{
+  "slug": "penhas",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://azmina.com.br/projetos/penhas/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://azmina.com.br/projetos/penhas/",
+        "seen": "Página do PenhaS, com ferramentas e links para as lojas"
+      }
+    ]
+  },
+  "works": {
+    "answer": "unknown",
+    "tried": "Abriu a página do projeto e as duas lojas. O uso exige cadastro e não foi testado. Não há prova de uso nos últimos 90 dias: os números mais novos vão até agosto de 2026.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://play.google.com/store/apps/details?id=penhas.com.br&hl=pt_BR",
+        "seen": "Disponível, com mais de 10 mil downloads"
+      },
+      {
+        "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/91a4e2f8-d039-4441-ad66-0bb63240d7cd",
+        "seen": "Apresentação da AzMina ao Senado: mais de 190 atendimentos entre janeiro e agosto de 2026"
+      },
+      {
+        "url": "https://azmina.com.br/reportagens/violencia-mulher-ajudar-seguranca/",
+        "seen": "Em 23/11/2026 a AzMina ainda indica o aplicativo, sem dados de uso"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2026-11-23",
+    "what": "reportagem da AzMina que indica o aplicativo",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://azmina.com.br/reportagens/violencia-mulher-ajudar-seguranca/",
+        "seen": "“Conheça também o PenhaS, aplicativo de enfrentamento à violência doméstica”, 23/11/2026"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=penhas.com.br&hl=pt_BR",
+        "seen": "Atualizado em 28 de ago. de 2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Aplicativo para mulheres em situação de violência avisarem pessoas de confiança, acharem serviços públicos e pedirem orientação.",
+      "why": "O texto atual não diz o que a pessoa pode fazer no aplicativo."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Funcionamento: de sim para desconhecido. Exige cadastro, e a prova de uso mais nova é de agosto de 2026, além dos 90 dias.",
+      "Último sinal: reportagem de 23/11/2026 no lugar da atualização de agosto.",
+      "Resumo diz a quem o pedido de ajuda chega; “botão de pânico” podia sugerir que chamava a polícia."
+    ]
+  }
+}

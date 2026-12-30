@@ -1,6 +1,9 @@
 // Opens categories, filters and projects on the home page. The address always says what is open:
-// /categorias/<category>/<subcategory>?lugar=…&formato=…&quem=…&ativos=1&mostrar=24, or /projetos/<slug> over the list.
+// /categorias/<category>/<subcategory>?lugar=…&formato=…&quem=…&ativos=1&mostrar=24, or /ferramentas/<slug> over the list.
+import { statusName } from '../data/categories.ts';
+import { nearness, type Location } from '../lib/nearby.ts';
 import { pageTitle, WHOLE_CATEGORY } from '../lib/titles.ts';
+import { playScene, reveal, stopMotion } from './motion.ts';
 
 const PAGE_SIZE = 12;
 const find = <T extends HTMLElement>(selector: string) => document.querySelector<T>(selector)!;
@@ -30,7 +33,7 @@ let wantedProject = ''; // the answer for a project closed in the meantime is ig
 const list = (card: HTMLElement, name: string) => card.dataset[name]!.split('|');
 const valuesOf = (card: HTMLElement, select: HTMLSelectElement) => list(card, { place: 'places', format: 'formats', maker: 'maker' }[select.id]!);
 const isActive = (card: HTMLElement) => card.dataset.status === 'active';
-const isProject = (path: string) => path.startsWith('/projetos/');
+const isProject = (path: string) => path.startsWith('/ferramentas/');
 
 /** Whether a card fits the subcategory and every filter in use, leaving one filter out if asked. */
 const matches = (card: HTMLElement, except?: HTMLSelectElement) =>
@@ -92,6 +95,29 @@ function draw() {
   find('#total').textContent = String(found.length);
   clearButton.hidden = !subcategory && !activeOnly.checked && selects.every(select => !select.value);
   moreButton.hidden = found.length <= limit;
+  showNearby(found[0]);
+}
+
+let here: Location | null = null;
+const placesOf = (card: HTMLElement) => list(card, 'places');
+
+/** Says why a project from the visitor's city or state opens the list. */
+function showNearby(first?: HTMLElement) {
+  const distance = here && first && !placeSelect!.value ? nearness(placesOf(first), here) : 3;
+  const line = find('#near');
+  line.hidden = distance > 1;
+  if (!line.hidden) line.textContent = `Primeiro, as ferramentas perto de você: ${distance === 0 ? here!.city : here!.state}, segundo a sua conexão.`;
+}
+
+/** Brings the nearest projects to the front of each status. Without a location, the order stays as it came. */
+async function sortByNearness() {
+  here = await fetch('/perto.json').then(answer => answer.ok ? answer.json() as Promise<Location | null> : null).catch(() => null);
+  if (!here) return;
+  const statuses = Object.keys(statusName);
+  const rank = new Map(cards.map(card => [card, statuses.indexOf(card.dataset.status!) * 10 + nearness(placesOf(card), here!)]));
+  cards.sort((a, b) => rank.get(a)! - rank.get(b)!);
+  find('.cards').append(...cards);
+  if (category) draw();
 }
 
 const nameOf = (link?: HTMLAnchorElement) => link?.querySelector('.name, strong')!.textContent;
@@ -108,19 +134,31 @@ function saveToAddress() {
   setTitle();
 }
 
+const visibleCards = () => cards.filter(card => !card.hidden);
+
 function update() {
+  stopMotion();
   limit = PAGE_SIZE;
   draw();
   saveToAddress();
+  reveal(visibleCards());
 }
 
 /** Draws what the address asks for. */
 function openFromAddress() {
   const { pathname, search } = location;
+  stopMotion();
   if (isProject(pathname)) { void showProject(pathname); return; }
   closePanel();
   if (pathname + search === listAddress) { setTitle(); return; } // the list behind the panel stays as it is
   const isFirst = listAddress === undefined;
+  const previous = category;
+  drawFromAddress();
+  if (category && category !== previous && !(isFirst && scrollY)) find('#categories').scrollIntoView();
+}
+
+function drawFromAddress() {
+  const { pathname, search } = location;
   listAddress = pathname + search;
   const previous = category;
   category = categories.find(link => `${pathname}/`.startsWith(`${link.pathname}/`));
@@ -148,7 +186,6 @@ function openFromAddress() {
     limit = Math.max(PAGE_SIZE, Number(state.get('mostrar')) || 0);
     draw();
     find('.filters').hidden = false;
-    if (category !== previous && !(isFirst && scrollY)) find('#categories').scrollIntoView();
   } else {
     previous?.focus({ preventScroll: true });
   }
@@ -157,6 +194,39 @@ function openFromAddress() {
 function goTo(address: string) {
   history.pushState({ fromList: true }, '', address);
   openFromAddress();
+}
+
+/** What stays above the categories. */
+const surroundings = findAll('.header, .intro, .map');
+
+/** The other categories leave, the chosen one grows into a title while the page scrolls to it, and what it holds appears. */
+function openCategory(link: HTMLAnchorElement) {
+  if (link === category || link.pathname === location.pathname) return;
+  history.pushState({ fromList: true }, '', link.pathname);
+  void playScene({
+    leaving: [...categories.filter(other => other !== link), find('.search')],
+    moving: [...surroundings, ...link.children],
+    change: drawFromAddress,
+    arriving: () => [
+      find('.back'), ...findAll(`.subcategories[data-category="${link.dataset.category}"] :is(.question, li)`),
+      find('.filters'), find('.results-header'), ...visibleCards().slice(0, 4),
+    ],
+    scrollTo: find('#categories'),
+    leave: 300, move: 700, step: 45,
+  });
+}
+
+function closeCategory() {
+  const link = category!;
+  history.pushState({ fromList: true }, '', '/');
+  void playScene({
+    leaving: [find('.back'), ...findAll('.subcategories:not([hidden])'), find('#results')],
+    moving: [...surroundings, ...link.children],
+    frame: link,
+    change: drawFromAddress,
+    arriving: () => [...categories.filter(other => other !== link), find('.search')],
+    leave: 200, move: 450, step: 25,
+  });
 }
 
 /** The panel shows the project's own page, which also works alone. */
@@ -188,8 +258,8 @@ function onPlainClick(link: HTMLAnchorElement, action: () => void) {
   });
 }
 
-for (const link of categories) onPlainClick(link, () => { if (link !== category) goTo(link.pathname); });
-onPlainClick(find<HTMLAnchorElement>('.back'), () => goTo('/'));
+for (const link of categories) onPlainClick(link, () => openCategory(link));
+onPlainClick(find<HTMLAnchorElement>('.back'), closeCategory);
 for (const link of subcategories) {
   onPlainClick(link, () => {
     const wanted = selects.map(select => select.value);
@@ -210,11 +280,13 @@ clearButton.addEventListener('click', () => {
 });
 
 moreButton.addEventListener('click', () => {
+  const shown = visibleCards();
   const next = cards.filter(card => matches(card))[limit]!;
   limit += PAGE_SIZE;
   draw();
   saveToAddress();
   next.querySelector('a')!.focus({ preventScroll: true });
+  reveal(visibleCards().filter(card => !shown.includes(card)));
 });
 
 panel.querySelector('.close')!.addEventListener('click', () => panel.close());
@@ -224,3 +296,4 @@ panel.addEventListener('close', () => { if (isProject(location.pathname)) histor
 
 addEventListener('popstate', openFromAddress);
 openFromAddress();
+void sortByNearness();

@@ -1,0 +1,77 @@
+{
+  "slug": "dadosabertos-social",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://dadosabertos.social/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://dadosabertos.social/",
+        "seen": "'O local para se pesquisar, encontrar, aprender, compartilhar e discutir tudo sobre dados abertos'"
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "Read topics and searched for 'cnpj', which work. Taking part does not: the forum is closed to new messages, sign-ups and logins until the regulator clarifies a law, and the notice is still up.",
+    "failure": "temporary",
+    "proof": [
+      {
+        "url": "https://dadosabertos.social/t/este-forum-esta-em-modo-somente-para-leitura/2096",
+        "seen": "'decidi fechar o fórum para novas contribuições... não será possível fazer login'"
+      },
+      {
+        "url": "https://dadosabertos.social/",
+        "seen": "'This site is in staff only mode'"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": "2026-03-16",
+    "proof": [
+      {
+        "url": "https://dadosabertos.social/",
+        "seen": "newest topic, 16 mar: 'Este fórum está em modo somente para leitura'"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-03-16",
+    "what": "Aviso de que o fórum passou a ser só para leitura",
+    "ended": true,
+    "proof": [
+      {
+        "url": "https://dadosabertos.social/t/este-forum-esta-em-modo-somente-para-leitura/2096",
+        "seen": "'novas mensagens, curtidas ou qualquer ação por parte dos usuários do fórum estão suspensas', by the person who runs it"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Fórum brasileiro sobre dados abertos. Dá para ler e pesquisar as conversas, mas não aceita novas mensagens desde março de 2026.",
+      "why": "It no longer accepts messages, sign-ups or logins."
+    },
+    "why_it_matters": {
+      "value": "As perguntas e os guias já publicados ajudam quem tenta encontrar ou usar dados públicos no Brasil.",
+      "why": "The old text spoke of an active community, and nobody can post now."
+    }
+  },
+  "notice": "O responsável suspendeu novas mensagens e logins em março de 2026, por causa da lei que exige verificar a idade dos usuários.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "A forum suspended by its maker counts as ended (rule now in collect.md), so care.ended is true.",
+      "The notice now says who closed it and why.",
+      "Removed the question to the maintainer, which the rule answers."
+    ]
+  }
+}

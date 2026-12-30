@@ -1,0 +1,107 @@
+{
+  "slug": "mapa-da-desigualdade",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.mapadadesigualdade.org.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.mapadadesigualdade.org.br/",
+        "seen": "Leva direto ao mapa interativo, edição 2025"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abertura do mapa por indicador e do ranking geral dos 96 distritos.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://institutocidadessustentaveis.shinyapps.io/mapadesigualdadesaopaulo2025/",
+        "seen": "Mapa de gravidez na adolescência por distrito e ranking com Consolação em primeiro lugar"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "yearly",
+    "until": "2024",
+    "proof": [
+      {
+        "url": "https://institutocidadessustentaveis.shinyapps.io/mapadesigualdadesaopaulo2025/",
+        "seen": "Indicador com 'ANO-BASE: 2024', na edição 2025"
+      },
+      {
+        "url": "https://institutocidadessustentaveis.shinyapps.io/mapadesigualdadesaopaulo2026/",
+        "seen": "A edição 2026 existe, mas pede usuário e senha: 'ACESSO RESTRITO'"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-06-23",
+    "what": "divulgação da edição 2026",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.bnewssaopaulo.com.br/noticias/politica/mapa-da-desigualdade-revela-extremos-em-sao-paulo-veja-os-distritos.html",
+        "seen": "'Mapa da Desigualdade 2026, divulgado nesta terça-feira (23) pela Rede Nossa São Paulo'"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Rede Nossa São Paulo e Instituto Cidades Sustentáveis",
+      "why": "A Rede Nossa São Paulo também faz o mapa",
+      "proof": [
+        {
+          "url": "https://institutocidadessustentaveis.shinyapps.io/mapadesigualdadesaopaulo2025/",
+          "seen": "Os dois aparecem em 'Realização' na capa, e os indicadores trazem 'COLETA/ELABORAÇÃO: RNSP'"
+        }
+      ]
+    },
+    "format": {
+      "value": "Mapa e painel",
+      "why": "A tela principal é um mapa interativo",
+      "proof": [
+        {
+          "url": "https://institutocidadessustentaveis.shinyapps.io/mapadesigualdadesaopaulo2025/",
+          "seen": "Mapa dos distritos por indicador"
+        }
+      ]
+    },
+    "formats": {
+      "value": [
+        "map",
+        "dashboard"
+      ],
+      "why": "A tela principal é um mapa interativo",
+      "proof": [
+        {
+          "url": "https://institutocidadessustentaveis.shinyapps.io/mapadesigualdadesaopaulo2025/",
+          "seen": "Mapa dos distritos por indicador"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Compara os 96 distritos de São Paulo em temas como saúde, educação e moradia, com mapas, tabelas e um ranking geral.",
+      "why": "O texto não dizia que temas são comparados nem o que se vê"
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "freshness: a edição 2026 foi encontrada, mas com acesso restrito; a aberta ao público é a de 2025",
+      "texts.summary: citava só a saúde; o índice do mapa traz também educação e habitação"
+    ]
+  }
+}

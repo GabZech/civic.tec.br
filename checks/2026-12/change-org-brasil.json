@@ -1,0 +1,64 @@
+{
+  "slug": "change-org-brasil",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.change.org/pt-BR",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.change.org/pt-BR",
+        "seen": "Home page in Portuguese: \"Crie um abaixo-assinado\" and themes such as São Paulo and Rio de Janeiro"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the home page, searched for \"brasil\" and opened the petitions about health. Did not sign or create a petition.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.change.org/topic/sa%C3%BAde",
+        "seen": "234 petitions with number of signatures, most from Brazilian cities"
+      },
+      {
+        "url": "https://www.change.org/search?q=brasil",
+        "seen": "141 results"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": "2026-12-21",
+    "proof": [
+      {
+        "url": "https://www.change.org/topic/sa%C3%BAde",
+        "seen": "Newest update by a petition author: 21 de dezembro de 2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": null,
+    "what": "",
+    "ended": false,
+    "proof": []
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "care: emptied, because an update written by a petition author is not work by the makers"
+    ]
+  }
+}

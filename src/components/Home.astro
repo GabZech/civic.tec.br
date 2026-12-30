@@ -1,5 +1,5 @@
 ---
-import { categories, formatName, makerName, type Category, type Subcategory } from '../data/categories.ts';
+import { categories, formatName, makerName, statusName, type Category, type Subcategory } from '../data/categories.ts';
 import { listProjects } from '../db/projects.ts';
 import Page from '../layouts/Page.astro';
 import { categoryPath, slugOf } from '../lib/addresses.ts';
@@ -14,12 +14,14 @@ interface Props {
 }
 const { category: open, subcategory: chosen } = Astro.props;
 
-const description = 'Um mapa aberto da tecnologia cívica no Brasil: ferramentas feitas para cidadãos, reunidas em um só lugar.';
-// "participar" comes first because it also reads well when the words do not change.
+const [before, strong, after] = ['Um ', 'mapa aberto da tecnologia cívica', ' no Brasil: ferramentas feitas para cidadãos, reunidas em um só lugar.'] as const;
+const description = before + strong + after;
+// "participar" comes first because it also reads well where scripts do not run.
 const verbs = [...categories].sort((a, b) => Number(b.verb === 'participar') - Number(a.verb === 'participar'));
 
-const order = { active: 0, unverified: 1, inactive: 2 };
-const projects = (await listProjects()).sort((a, b) => order[a.status] - order[b.status] || a.name.localeCompare(b.name, 'pt-BR'));
+const order = Object.keys(statusName);
+// scripts/explore.ts then brings those near the visitor to the front of each status.
+const projects = (await listProjects()).sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status) || a.name.localeCompare(b.name, 'pt-BR'));
 const count = (subcategory: Subcategory) => projects.filter(project => project.subcategories.includes(subcategory.id)).length;
 const shown = new Set(projects.filter(project => open
   && [project.category, project.second_category].includes(open.id)
@@ -34,10 +36,10 @@ const filters = [
 <Page title={pageTitle(open?.name, chosen?.name)} description={open ? `Projetos de tecnologia cívica no Brasil: ${chosen ? `${chosen.name}, em ` : ''}${open.name}.` : description}>
   <main class:list={['home', { open }]} id="content" tabindex="-1">
     <div class="intro">
-      <h1>Encontre projetos que te ajudam a <button type="button" class="verbs" id="verbs" aria-label="participar" title="Pausar a troca de palavras" disabled>{verbs.map(({ id, verb }, index) => <span data-category={id} class:list={{ shown: index === 0 }}>{verb}</span>)}</button></h1>
-      <p>{description}</p>
+      <h1>Encontre ferramentas que te ajudam a <span class="unseen">participar</span><span class="verbs" id="verbs" aria-hidden="true">{verbs.map(({ id, verb }, index) => <span data-category={id} class:list={{ shown: index === 0 }}>{verb}</span>)}</span></h1>
+      <p>{before}<strong>{strong}</strong>{after}</p>
     </div>
-    <img class="map" src="/img/map.svg" width="360" height="352" fetchpriority="high" alt="Mapa do Brasil em pixels com projetos marcados">
+    <img class="map" src="/img/map.svg" width="360" height="352" fetchpriority="high" alt="Mapa do Brasil em pixels com ferramentas marcadas">
     <section id="categories" aria-label="Categorias">
       <BackLink hidden={!open} />
       <ul class="categories">
@@ -55,7 +57,7 @@ const filters = [
             <li>
               <a class="subcategory" href={`${categoryPath(category)}/${slugOf(subcategory.name)}`} data-subcategory={subcategory.id} aria-current={subcategory === chosen ? 'true' : undefined}>
                 <span><strong>{subcategory.name}</strong><span class="hint">{subcategory.hint}</span></span>
-                <span class="count">{count(subcategory)}<span class="unseen"> projetos</span></span>
+                <span class="count">{count(subcategory)}<span class="unseen"> ferramentas</span></span>
               </a>
             </li>
           ))}
@@ -63,7 +65,7 @@ const filters = [
       </nav>
     ))}
     <form class="search" role="search" data-not-built hidden={Boolean(open)}>
-      <input type="search" name="q" autocomplete="off" enterkeyhint="search" aria-label="Buscar projetos por cidade, tema ou nome" placeholder="Ex.: dengue, Curitiba…">
+      <input type="search" name="q" autocomplete="off" enterkeyhint="search" aria-label="Buscar ferramentas por cidade, tema ou nome" placeholder="Ex.: dengue, Curitiba…">
       <button type="submit">Buscar</button>
     </form>
     <section id="results" aria-labelledby="results-title" hidden={!open}>
@@ -75,13 +77,14 @@ const filters = [
             {Object.entries(options).map(([value, text]) => <option value={value}>{text}</option>)}
           </select></label>
         ))}
-        <label class="check"><input type="checkbox" id="active-only" name="ativos" autocomplete="off"> Só projetos ativos</label>
+        <label class="check"><input type="checkbox" id="active-only" name="ativos" autocomplete="off"> Só ferramentas ativas</label>
       </div>
       <div class="results-header">
         <h2 id="results-title" tabindex="-1">{chosen?.name ?? WHOLE_CATEGORY}</h2>
         <button type="button" class="link" id="clear" hidden>Remover filtros</button>
-        <span class="count" role="status"><span id="total">{shown.size}</span><span class="unseen"> projetos</span></span>
+        <span class="count" role="status"><span id="total">{shown.size}</span><span class="unseen"> ferramentas</span></span>
       </div>
+      <p class="near" id="near" hidden></p>
       <ul class="cards">{projects.map(project => <ProjectCard project={project} hidden={!shown.has(project)} />)}</ul>
       <button type="button" class="button" id="more" hidden>Mostrar mais</button>
     </section>
@@ -95,28 +98,19 @@ const filters = [
   import '../scripts/explore.ts';
 </script>
 <script>
-  const button = document.querySelector<HTMLButtonElement>('#verbs')!;
-  const verbs = [...button.children];
-  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  // Starts at any word, so that short visits do not always see the same one.
+  const box = document.querySelector('#verbs')!;
+  const verbs = [...box.children];
   let current = 0;
-  let paused = false;
 
   function show(next: number) {
     verbs[current]!.classList.remove('shown');
     current = next;
     verbs[current]!.classList.add('shown');
   }
-  function followPreference() {
-    button.disabled = calm.matches;
-    if (calm.matches) show(0);
-  }
+  show(Math.floor(Math.random() * verbs.length));
+  box.classList.add('ready');
   setInterval(() => {
-    if (!paused && !calm.matches && !document.hidden && !document.querySelector('dialog[open]')) show((current + 1) % verbs.length);
+    if (!document.hidden && !document.querySelector('dialog[open]')) show((current + 1) % verbs.length);
   }, 3000);
-  calm.addEventListener('change', followPreference);
-  followPreference();
-  button.addEventListener('click', () => {
-    paused = !paused;
-    button.title = paused ? 'Continuar a troca de palavras' : 'Pausar a troca de palavras';
-  });
 </script>

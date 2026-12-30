@@ -1,0 +1,66 @@
+{
+  "slug": "radar-aos-fatos",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.aosfatos.org/radar/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.aosfatos.org/radar/",
+        "seen": "'Acompanhe como conteúdos de baixa qualidade se espalham nas redes sociais'"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the panel on the topic 'eleições 2026': weekly numbers, frequent words and lists of posts load.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.aosfatos.org/radar/",
+        "seen": "'Nos últimos 7 dias, encontramos 832 publicações de baixa qualidade sobre o tema'"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "live",
+    "until": "2026-12-28",
+    "proof": [
+      {
+        "url": "https://radar.aosfatos.org/#!/",
+        "seen": "Newest YouTube post collected is from 28/12/2026; totals calculated on 27/12/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-08-11",
+    "what": "Atualização de um dos temas acompanhados",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://radar-api.aosfatos.org/api/report/interest-topic/",
+        "seen": "Topic 'democracia' has 'updated_at' 2026-08-11"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Mostra quanto conteúdo de baixa qualidade sobre política e eleições circula no WhatsApp, no Telegram e no YouTube.",
+      "why": "The current text is vague: it does not say what a person finds there or which networks are covered."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

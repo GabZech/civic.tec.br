@@ -1,0 +1,110 @@
+{
+  "slug": "ops-operacao-politica-supervisionada",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://ops.org.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://ops.org.br/#/sobre",
+        "seen": "\"Conheça a Operação Política Supervisionada\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri as listas de gastos de deputados federais, senadores e deputados estaduais, a ficha de um deputado e a busca por recibo.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://ops.org.br/#/deputado-federal/ceap",
+        "seen": "664 parlamentares com valores, e 735.649 recibos ao agrupar por recibo"
+      },
+      {
+        "url": "https://ops.org.br/#/deputado-federal/73486",
+        "seen": "Ficha com custos por ano, fornecedores e maiores notas"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-11-13",
+    "proof": [
+      {
+        "url": "https://ops.org.br/#/sobre",
+        "seen": "Tabela de fontes: última despesa do Pará em 13/11/2026, do Senado em 24/07/2026 e da Câmara em 26/06/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-11-18",
+    "what": "nova importação dos gastos de parlamentares",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://ops.org.br/#/sobre",
+        "seen": "Tabela de fontes: última importação em 17/11/2026 para quase todas e em 18/11/2026 para o Maranhão"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Instituto OPS",
+      "why": "O instituto diz que a OPS é um de seus projetos",
+      "proof": [
+        {
+          "url": "https://institutoops.org.br/quem-somos/",
+          "seen": "\"Tem sob seu guarda-chuvas dois projetos\", um deles a Operação Política Supervisionada"
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Organização sem fins lucrativos",
+      "why": "O trabalho é feito por um instituto mantido por doações",
+      "proof": [
+        {
+          "url": "https://ops.org.br/#/sobre",
+          "seen": "Suporte financeiro \"feito por doações voluntárias\""
+        },
+        {
+          "url": "https://institutoops.org.br/quem-somos/",
+          "seen": "Instituto criado em 2018 para ajudar a sociedade civil a fiscalizar gastos públicos"
+        }
+      ]
+    },
+    "maker_group": {
+      "value": "organization",
+      "why": "O trabalho é feito por um instituto mantido por doações",
+      "proof": [
+        {
+          "url": "https://institutoops.org.br/quem-somos/",
+          "seen": "Instituto criado em 2018 para ajudar a sociedade civil a fiscalizar gastos públicos"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Permite pesquisar os gastos da cota de deputados federais, estaduais e senadores, por político, partido ou fornecedor.",
+      "why": "\"Indexa os dados\" é vago e técnico, e o texto não diz que há também deputados estaduais."
+    },
+    "why_it_matters": null
+  },
+  "notice": "Os gastos da Câmara vão até junho de 2026 e os do Senado, até julho.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "freshness: há gastos de assembleias até 13/11/2026",
+      "care: importação de dados do próprio projeto no lugar de um texto do instituto",
+      "texts.summary: inclui os deputados estaduais",
+      "notice: avisa até quando vão os gastos da Câmara e do Senado"
+    ]
+  }
+}

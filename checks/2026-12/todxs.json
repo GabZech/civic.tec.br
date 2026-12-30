@@ -1,0 +1,91 @@
+{
+  "slug": "todxs",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://todxs.org/",
+    "link_kind": "none",
+    "proof": [
+      {
+        "url": "https://www.jornalopcao.com.br/ultimas-noticias/discriminacao-e-agressao-a-comunidade-lgbti-podem-ser-denunciados-por-aplicativo-112840/",
+        "seen": "18/12/2017: a CGU passa a receber denúncias feitas pelo aplicativo TODXS, que também permite achar organizações de apoio"
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "Procurei o aplicativo no site da organização e na Google Play.",
+    "failure": "permanent",
+    "proof": [
+      {
+        "url": "https://todxs.org/",
+        "seen": "Menu e página sem nenhum link para o aplicativo"
+      },
+      {
+        "url": "https://play.google.com/store/search?q=todxs&c=apps&hl=pt_BR",
+        "seen": "A busca por \"todxs\" não mostra nenhum aplicativo da organização"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2017-12-18",
+    "what": "denúncias passam a chegar à CGU",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.jornalopcao.com.br/ultimas-noticias/discriminacao-e-agressao-a-comunidade-lgbti-podem-ser-denunciados-por-aplicativo-112840/",
+        "seen": "18/12/2017: a CGU passa a receber denúncias feitas pelo aplicativo TODXS, que também permite achar organizações de apoio"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "format": {
+      "value": "Aplicativo",
+      "why": "A página é do aplicativo, e não da organização.",
+      "proof": [
+        {
+          "url": "https://www.jornalopcao.com.br/ultimas-noticias/discriminacao-e-agressao-a-comunidade-lgbti-podem-ser-denunciados-por-aplicativo-112840/",
+          "seen": "18/12/2017: a CGU passa a receber denúncias feitas pelo aplicativo TODXS, que também permite achar organizações de apoio"
+        }
+      ]
+    },
+    "formats": {
+      "value": [
+        "app"
+      ],
+      "why": "Acompanha o formato.",
+      "proof": [
+        {
+          "url": "https://www.jornalopcao.com.br/ultimas-noticias/discriminacao-e-agressao-a-comunidade-lgbti-podem-ser-denunciados-por-aplicativo-112840/",
+          "seen": "18/12/2017: a CGU passa a receber denúncias feitas pelo aplicativo TODXS, que também permite achar organizações de apoio"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Aplicativo em que pessoas LGBTI+ denunciavam agressões e discriminação e encontravam organizações de apoio.",
+      "why": "A página passa a tratar do aplicativo, que era a ferramenta."
+    },
+    "why_it_matters": null
+  },
+  "notice": "O aplicativo não está mais no site da organização nem na Google Play.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Achado um projeto concreto da organização, o site TODXS na Luta, e a pergunta ao mantenedor agora o oferece como opção.",
+      "Registrado que baixar os materiais pede nome e e-mail."
+    ]
+  }
+}

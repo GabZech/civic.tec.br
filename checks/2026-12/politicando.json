@@ -1,0 +1,102 @@
+{
+  "slug": "politicando",
+  "checked": "2026-12-30",
+  "identity": {
+    "answer": "yes",
+    "link_kind": "site",
+    "url": "https://www.politicando.site/",
+    "proof": [
+      {
+        "url": "https://www.politicando.site/",
+        "seen": "\"Politicando: acompanhe o 2º turno ao vivo\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "failure": null,
+    "tried": "Abri a lista de candidatos e a apuração. Nas primeiras tentativas a apuração veio vazia ou bloqueada; depois mostrou o resultado final. O mapa e os resultados por estado pedem conta, e não os abri.",
+    "proof": [
+      {
+        "url": "https://www.politicando.site/apuracao?turno=2",
+        "seen": "100% apurado, com votos e porcentagens dos dois candidatos a presidente"
+      },
+      {
+        "url": "https://www.politicando.site/candidatos",
+        "seen": "Candidatos com a votação do 1º turno"
+      },
+      {
+        "url": "https://www.politicando.site/",
+        "seen": "\"Analise o perfil de cada candidato por tema e descubra com quem você se identifica\""
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "election",
+    "until": "2026",
+    "proof": [
+      {
+        "url": "https://politicando.infinitybit.com.br/",
+        "seen": "\"Match eleitoral para as Eleições 2026\""
+      }
+    ]
+  },
+  "care": {
+    "ended": false,
+    "last_sign": "2026-10",
+    "what": "Resultado final do 2º turno publicado",
+    "proof": [
+      {
+        "url": "https://www.politicando.site/apuracao?turno=2",
+        "seen": "Resultado final do 2º turno, com 100% apurado"
+      },
+      {
+        "url": "https://votae.org/eleicoes-2026",
+        "seen": "2º turno em 25 de outubro de 2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "subcategories": {
+      "value": [
+        "affinity",
+        "candidates"
+      ],
+      "why": "Também tem lista e comparação de candidatos por tema.",
+      "proof": [
+        {
+          "url": "https://politicando.infinitybit.com.br/candidatos",
+          "seen": "\"Explore e compare candidatos brasileiros\""
+        }
+      ]
+    },
+    "format": {
+      "value": "Site",
+      "why": "O quiz não está no menu do endereço oficial.",
+      "proof": [
+        {
+          "url": "https://www.politicando.site/",
+          "seen": "O menu leva a candidatos, comparação e apuração, e não ao quiz"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Compara candidatos de 2026 por tema e mostra o resultado da eleição, com dados do TSE. Parte dos resultados exige conta.",
+      "why": "Junta as duas páginas do mesmo projeto."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

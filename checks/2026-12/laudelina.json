@@ -1,0 +1,89 @@
+{
+  "slug": "laudelina",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "no",
+    "url": "https://laudelina.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://themis.org.br/laudelina-conheca-a-calculadora-de-direitos/",
+        "seen": "É uma notícia de 20/07/2023 da Themis, que manda acessar www.laudelina.com.br"
+      },
+      {
+        "url": "https://laudelina.com.br/",
+        "seen": "Versão web do próprio Laudelina"
+      }
+    ]
+  },
+  "works": {
+    "answer": "unknown",
+    "tried": "Abriu a versão web e avançou nas telas de apresentação até o pedido de conta. A calculadora e a busca de sindicatos exigem cadastro e não foram testadas. Conferiu também o aplicativo nas lojas.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://laudelina.com.br/",
+        "seen": "Telas “Bem-vinda” e “Rede de contatos” abrem e avançam"
+      },
+      {
+        "url": "https://laudelina.com.br/start/login",
+        "seen": "Pede e-mail e senha e oferece criar cadastro"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=br.org.laudelina",
+        "seen": "Disponível, com mais de 10 mil downloads"
+      },
+      {
+        "url": "https://themis.org.br/na-palma-da-mao-aplicativo-conecta-trabalhadoras-domesticas-aos-seus-direitos-e-amplia-o-acesso-a-informacao/",
+        "seen": "Em 10/11/2025 a Themis descreve o uso: calcular salário, achar o sindicato e denunciar"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2026-04-20",
+    "what": "atualização do aplicativo no Google Play",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://play.google.com/store/apps/details?id=br.org.laudelina",
+        "seen": "Atualizado em 20 de abr. de 2026"
+      },
+      {
+        "url": "https://themis.org.br/themis-abre-selecao-para-consultoria-de-monitoramento-e-avaliacao-do-aplicativo-laudelina/",
+        "seen": "Em 21/01/2026 a Themis abriu seleção para acompanhar as métricas do aplicativo"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Themis e Fenatrad",
+      "why": "A federação das trabalhadoras domésticas também é responsável.",
+      "proof": [
+        {
+          "url": "https://themis.org.br/na-palma-da-mao-aplicativo-conecta-trabalhadoras-domesticas-aos-seus-direitos-e-amplia-o-acesso-a-informacao/",
+          "seen": "A Themis e a Fenatrad “desenvolveram o aplicativo Laudelina”"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

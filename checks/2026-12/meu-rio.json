@@ -1,0 +1,81 @@
+{
+  "slug": "meu-rio",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.meurio.org.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.meurio.org.br/",
+        "seen": "\"O Meu Rio é uma rede de ação que atua por um Rio de Janeiro mais democrático\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the home page and the six campaigns it links to. All open; five tell of finished campaigns and the one on plastic straws stopped in 2018. The button to receive alerts goes to WhatsApp and was not used.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://respeitapaqueta.meurio.org.br/",
+        "seen": "Campaign page opens and tells of its victory"
+      },
+      {
+        "url": "https://www.naovaitermesada.meurio.org.br/",
+        "seen": "Campaign page with a sign-up form"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": "2020-02-21",
+    "proof": [
+      {
+        "url": "https://respeitapaqueta.meurio.org.br/",
+        "seen": "Newest date in the campaigns of the site: 21/02/2020"
+      },
+      {
+        "url": "https://www.meurio.org.br/",
+        "seen": "No newer campaign on the home page"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-14",
+    "what": "campanha por tarifa zero no Enem",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://diariodorio.com/educacao/2026/12/14/camara-do-rio-aprova-lei-que-institui-tarifa-zero-nos-transportes-em-dias-de-provas-do-enem.html",
+        "seen": "Campaign \"em parceria com movimentos sociais e a organização social Meu Rio\""
+      },
+      {
+        "url": "https://www.brasildefato.com.br/2026/09/04/projecao-na-central-do-brasil-pressiona-prefeitura-do-rio-por-tarifa-zero-no-enem/",
+        "seen": "September 2026: \"ONG Meu Rio\" among the organisers of a street action"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "no",
+    "reason": "É uma organização. Retirado por decisão de quem mantém o mapa.",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Rede que faz campanhas sobre o Rio de Janeiro. O site conta campanhas passadas e convida a receber alertas por WhatsApp.",
+      "why": "The current text suggests there are current campaigns to join on the site, but those shown are from 2020 or before."
+    },
+    "why_it_matters": null
+  },
+  "notice": "O site não mostra campanhas novas desde 2020, mas a rede continua atuando na cidade.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "texts.summary: says how the alerts arrive, which is the one thing a visitor can still do there",
+      "notice and for_maintainer: clearer wording"
+    ]
+  }
+}

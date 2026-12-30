@@ -1,0 +1,77 @@
+{
+  "slug": "observatorio-privacidade",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://observatorioprivacidade.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://observatorioprivacidade.com.br/",
+        "seen": "Observatório, por Data Privacy: \"Privacidade e Proteção de Dados no Congresso Nacional\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri os boletins, o blog e o estudo sobre propostas no Congresso, que podem ser lidos. O banco de dados do estudo não mostra nenhuma proposta.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://observatorioprivacidade.com.br/projetos-em-numeros/",
+        "seen": "Estudo com 684 propostas de 1980 a 2021; a aba Banco de Dados diz \"Não foram encontradas propostas\""
+      },
+      {
+        "url": "https://observatorioprivacidade.com.br/boletim/boletim-70/",
+        "seen": "Boletim abre completo"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2022-10-13",
+    "proof": [
+      {
+        "url": "https://observatorioprivacidade.com.br/boletim/boletim-70/",
+        "seen": "Boletim mais recente, de 13/10/2022"
+      },
+      {
+        "url": "https://observatorioprivacidade.com.br/",
+        "seen": "Post mais recente do blog, de 05/05/2022"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2022-10-13",
+    "what": "publicação do último boletim",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://observatorioprivacidade.com.br/boletim/boletim-70/",
+        "seen": "Publicado em 13/10/2022"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Reúne um estudo sobre propostas de privacidade e proteção de dados no Congresso, de 1980 a 2021, e boletins até 2022.",
+      "why": "O texto atual diz que o site acompanha o Congresso, mas ele não é atualizado desde 2022."
+    },
+    "why_it_matters": {
+      "value": "Regras sobre dados pessoais afetam todo mundo, mas o debate é técnico. Conhecer o que já foi proposto ajuda a avaliar novas leis.",
+      "why": "O texto atual fala em opinar antes da aprovação das leis, o que o site não permite mais."
+    }
+  },
+  "notice": "Os boletins param em outubro de 2022, e o banco de propostas aparece vazio.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

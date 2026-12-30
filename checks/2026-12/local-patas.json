@@ -1,0 +1,67 @@
+{
+  "slug": "local-patas",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://localpatas.com/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://localpatas.com/",
+        "seen": "\"Local Patas, Animais Perdidos e Cuidados Pet no Pará\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the map of Belém, the list of animals, one notice and the campaigns page. All loaded without an account. No notice was published.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://localpatas.com/mapa?municipio=Bel%C3%A9m",
+        "seen": "Map with 179 results: lost and found animals, clinics and campaigns"
+      },
+      {
+        "url": "https://localpatas.com/acoes",
+        "seen": "Free cat neutering and rabies vaccination in Belém"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": "2026-12-27",
+    "proof": [
+      {
+        "url": "https://localpatas.com/animais/1b03db2d-7fca-45ff-8cba-0c416f6b9121",
+        "seen": "Dog seen in Batista Campos: \"27/12/2026, Publicação criada\""
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-02",
+    "what": "Reportagem de O Liberal com o criador sobre a plataforma",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.oliberal.com/pets/plataforma-gratuita-conecta-tutores-e-protetores-de-animais-em-belem-saiba-mais-1.1200383",
+        "seen": "Story of 2 December 2026 on the platform created by Lauro Garcia"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

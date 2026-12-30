@@ -1,0 +1,75 @@
+{
+  "slug": "fala-br",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://falabr.cgu.gov.br/web/home",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://falabr.cgu.gov.br/web/home",
+        "seen": "'Plataforma Integrada de Ouvidoria e Acesso à Informação'"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Opened the form to register a complaint, without filling it in, and the list of public bodies. Information requests now lead to another platform, Informa.BR.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://falabr.cgu.gov.br/v2/manifestacoes/registrar",
+        "seen": "Form opens at the step 'Relato'"
+      },
+      {
+        "url": "https://falabr.cgu.gov.br/web/orgao",
+        "seen": "List of 349 public bodies"
+      },
+      {
+        "url": "https://falabr.cgu.gov.br/web/cidadao/novo-informa-br",
+        "seen": "'Acesso à informação agora é no Informa.BR!'. The Fala.BR home page still shows the old button, which leads here"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2026-06-30",
+    "what": "pedidos de informação passam para o Informa.BR",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-06/nova-plataforma-usa-ia-para-facilitar-acesso-dados-publicos/",
+        "seen": "30/06/2026: 'Somente os pedidos LAI passarão a ser realizados e acompanhados pelo Informa.BR'"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Recebe denúncias, reclamações, sugestões e elogios sobre órgãos e serviços públicos.",
+      "why": "Information requests moved to Informa.BR in 2026: 'Os pedidos de acesso à informação passam a ser registrados no Informa.BR'."
+    },
+    "why_it_matters": {
+      "value": "Quem usa um serviço público pode apontar o que não funciona. Um canal único atende vários órgãos e permite acompanhar a resposta.",
+      "why": "The current text says a person can ask for information there, which is no longer the case."
+    }
+  },
+  "notice": "Os pedidos de acesso à informação passaram para outra plataforma, o Informa.BR.",
+  "for_maintainer": "Os pedidos de informação agora são feitos no Informa.BR (informabr.cgu.gov.br). Quer incluir o Informa.BR como um projeto novo no mapa?",
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Why it matters: the proposed text said people need not find out which body to contact, but the form asks them to name it. Rewritten.",
+      "Works: added the page that confirms the move to Informa.BR."
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "mapa-do-acolhimento",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.mapadoacolhimento.org/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.mapadoacolhimento.org/",
+        "seen": "Site do Mapa do Acolhimento, com pedido de ajuda e mapa de serviços públicos"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abriu o mapa de serviços públicos, que funciona, e a página de pedido de atendimento, que está no ar mas não aceita novos pedidos por enquanto. Nada foi enviado.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.mapadoacolhimento.org/servicos-publicos/",
+        "seen": "Página com filtros por tipo de ajuda e mapa incorporado"
+      },
+      {
+        "url": "https://www.google.com/maps/d/viewer?mid=14r7iFNNFtXVNN5wz3TTP6BVvcBwgu-I",
+        "seen": "Mapa com delegacias, defensorias, casas-abrigo e outros serviços em todo o país"
+      },
+      {
+        "url": "https://atendimento.mapadoacolhimento.org/",
+        "seen": "“Neste momento, não estamos aceitando novos pedidos de atendimento”; sem prazo para reabrir; indica o Ligue 180 e o mapa"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": "2025-06-05",
+    "proof": [
+      {
+        "url": "https://www.google.com/maps/d/viewer?mid=14r7iFNNFtXVNN5wz3TTP6BVvcBwgu-I",
+        "seen": "Mapa publicado em 5 de junho de 2025"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-11-19",
+    "what": "mudança na página “Como atuamos”",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.mapadoacolhimento.org/wp-json/wp/v2/pages?per_page=8&orderby=modified&_fields=modified,link",
+        "seen": "Página como-atuamos modificada em 19/11/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Mapa do Acolhimento",
+      "why": "O campo atual descreve um tipo de organização, e não quem faz.",
+      "proof": [
+        {
+          "url": "https://www.mapadoacolhimento.org/",
+          "seen": "“Somos uma organização feita por mulheres e para mulheres”"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Mapa de serviços públicos para mulheres que sofreram violência. O atendimento com voluntárias não aceita novos pedidos por enquanto.",
+      "why": "O texto atual promete um atendimento que está fechado a novos pedidos e omite o mapa, que funciona."
+    },
+    "why_it_matters": {
+      "value": "Quem sofre violência nem sempre sabe a que serviço recorrer. Reunir endereços e tipos de ajuda em um só lugar encurta esse caminho.",
+      "why": "O texto atual fala só da ligação com voluntárias, que está fechada a novos pedidos."
+    }
+  },
+  "notice": "O atendimento com voluntárias não aceita novos pedidos por enquanto. O mapa de serviços públicos continua funcionando.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Resumo e aviso dizem que os novos pedidos estão fechados: “quando há vagas” dava a entender que ainda dava para pedir.",
+      "“Por que importa” passa a tratar do mapa, que é o que funciona.",
+      "Retirada a pergunta ao mantenedor: a regra já decide, porque só uma parte foi suspensa."
+    ]
+  }
+}

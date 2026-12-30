@@ -1,0 +1,78 @@
+{
+  "slug": "como-votam",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://comovotam.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://observatorio3setor.org.br/projeto-voluntario-torna-votos-de-deputados-e-senadores-mais-acessiveis-a-populacao/",
+        "seen": "O texto de divulgação da equipe dá comovotam.com.br como endereço da plataforma"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "O site nos bloqueia com a verificação da Cloudflare, e não a contornamos. Um buscador indexou perfis de parlamentares com votos de 23/11/2026, o que mostra que eles eram publicados depois dessa data. O quiz não foi testado.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://comovotam.com.br/parlamentares/iza-arruda-pe",
+        "seen": "Cópia no índice de busca, não aberta por nós: PLP 299/2026, 23 de novembro de 2026, votação oficial"
+      },
+      {
+        "url": "https://comovotam.com.br/parlamentares/daniel-freitas-sc",
+        "seen": "Cópia no índice de busca: REQ 4504/2026, 23 de novembro de 2026, aprovado"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-11-23",
+    "proof": [
+      {
+        "url": "https://comovotam.com.br/parlamentares/iza-arruda-pe",
+        "seen": "Cópia no índice de busca, não aberta por nós: PLP 299/2026, 23 de novembro de 2026, votação oficial"
+      },
+      {
+        "url": "https://comovotam.com.br/parlamentares/daniel-freitas-sc",
+        "seen": "Cópia no índice de busca: REQ 4504/2026, 23 de novembro de 2026, aprovado"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-26",
+    "what": "Texto de divulgação da própria equipe",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://observatorio3setor.org.br/projeto-voluntario-torna-votos-de-deputados-e-senadores-mais-acessiveis-a-populacao/",
+        "seen": "Publicado em 26/12/2026, apresenta a plataforma como em funcionamento"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Mostra como deputados e senadores votaram e, em um quiz, quais deles votaram de modo mais próximo das suas respostas.",
+      "why": "O texto atual não cita o quiz de afinidade, uma das ferramentas principais, segundo a equipe."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "works: de unknown para yes, porque o índice de um buscador guarda perfis com votos de 23/11/2026, dentro dos 90 dias. O texto de 26/12 é da própria equipe e não conta como prova de terceiros.",
+      "freshness.until: preenchido com 2026-11-23.",
+      "for_maintainer: retirado, porque a dúvida foi resolvida."
+    ]
+  }
+}

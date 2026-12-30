@@ -1,0 +1,70 @@
+{
+  "slug": "mudamos",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.mudamos.org/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.mudamos.org/",
+        "seen": "Official site, with the history of the app and a link to its code"
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "Read the whole site: there is no way to sign or propose a bill, only the history of the app, the announcement that it was suspended and a link to the code, which opens.",
+    "failure": "permanent",
+    "proof": [
+      {
+        "url": "https://www.mudamos.org/",
+        "seen": "\"o uso do aplicativo Mudamos direto das lojas será suspenso a partir de setembro de 2023\""
+      },
+      {
+        "url": "https://github.com/Mudamos",
+        "seen": "Eight public repositories with the code"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": "2023",
+    "proof": [
+      {
+        "url": "https://www.mudamos.org/",
+        "seen": "Newest entry of the history: 2023, the opening of the code"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2023",
+    "what": "Anúncio da abertura do código e da suspensão do aplicativo",
+    "ended": true,
+    "proof": [
+      {
+        "url": "https://www.mudamos.org/",
+        "seen": "\"o uso do aplicativo Mudamos direto das lojas será suspenso a partir de setembro de 2023\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Aplicativo que coletava assinaturas digitais para projetos de lei de iniciativa popular. O código continua aberto para novas versões.",
+      "why": "The app was suspended in September 2023, so the text goes to the past tense."
+    },
+    "why_it_matters": null
+  },
+  "notice": "O aplicativo foi suspenso em setembro de 2023. O código continua aberto para quem quiser criar outra versão.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

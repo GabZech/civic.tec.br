@@ -1,0 +1,67 @@
+{
+  "slug": "boatos-org",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "link_kind": "site",
+    "url": "https://www.boatos.org/",
+    "proof": [
+      {
+        "url": "https://www.boatos.org/",
+        "seen": "Página inicial com as checagens mais recentes"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "failure": null,
+    "tried": "Abri uma checagem e busquei por \"pix\": apareceram checagens com data e autor.",
+    "proof": [
+      {
+        "url": "https://www.boatos.org/?s=pix",
+        "seen": "Resultados da pesquisa, com checagens de dezembro de 2026"
+      },
+      {
+        "url": "https://www.boatos.org/brasil/marido-deixa-esposa-e-filha-em-casa-para-passar-ceia-de-natal-com-a-amante.html",
+        "seen": "Checagem completa, com análise do vídeo"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-27",
+    "proof": [
+      {
+        "url": "https://www.boatos.org/",
+        "seen": "Duas checagens de 27/12/2026"
+      }
+    ]
+  },
+  "care": {
+    "ended": false,
+    "last_sign": "2026-12-27",
+    "what": "Checagem de um vídeo sobre a ceia de Natal",
+    "proof": [
+      {
+        "url": "https://www.boatos.org/",
+        "seen": "Checagem de 27/12/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "slug": "idsc-br",
+  "checked": "2026-12-30",
+  "identity": {
+    "answer": "no",
+    "url": "https://idsc.cidadessustentaveis.org.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.cidadessustentaveis.org.br/",
+        "seen": "O endereço atual leva ao portal do programa: \"ferramentas e metodologias de apoio à gestão e ao planejamento municipal\""
+      },
+      {
+        "url": "https://idsc.cidadessustentaveis.org.br/",
+        "seen": "Índice com o perfil dos 5.570 municípios em 100 indicadores, do mesmo instituto"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "No índice, busquei Curitiba e abri o ranking e a evolução. No portal atual, abri os indicadores de saúde de São Paulo, Aracaju e Belo Horizonte: de 2021 em diante, estão vazios.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://idsc.cidadessustentaveis.org.br/#/cidade/4106902",
+        "seen": "Curitiba: 58,15 pontos, 580º lugar entre 5.570, com nota em cada objetivo"
+      },
+      {
+        "url": "https://www.cidadessustentaveis.org.br/painel-cidade/detalhes/3830",
+        "seen": "No portal, os indicadores de saúde de São Paulo têm valores em 2017–2020 e nenhum a partir de 2021"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "yearly",
+    "until": "2026",
+    "proof": [
+      {
+        "url": "https://idsc.cidadessustentaveis.org.br/#/evolucao",
+        "seen": "Média do índice por edição: 2015 e 2022 a 2026 (51,22 em 2026)"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026",
+    "what": "Edição de 2026 do índice",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://idsc.cidadessustentaveis.org.br/#/evolucao",
+        "seen": "Edição de 2026 publicada"
+      },
+      {
+        "url": "https://www.cidadessustentaveis.org.br/noticias",
+        "seen": "No portal, a notícia mais recente é de 22/01/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "name": {
+      "value": "Índice de Desenvolvimento Sustentável das Cidades (IDSC-BR)",
+      "why": "O endereço e o nome atuais levam ao portal de apoio a prefeituras. O índice é a parte feita para qualquer pessoa consultar.",
+      "proof": [
+        {
+          "url": "https://idsc.cidadessustentaveis.org.br/",
+          "seen": "Título do site: \"IDSC-BR · Índice de Desenvolvimento Sustentável das Cidades — Brasil\""
+        }
+      ]
+    },
+    "maker": {
+      "value": "Instituto Cidades Sustentáveis",
+      "why": "É quem assina o índice; o programa é uma iniciativa do instituto.",
+      "proof": [
+        {
+          "url": "https://idsc.cidadessustentaveis.org.br/",
+          "seen": "\"é uma iniciativa do Instituto Cidades Sustentáveis, em parceria com o Sustainable Development Solutions Network\""
+        }
+      ]
+    },
+    "format": {
+      "value": "Painel e mapa",
+      "why": "O índice tem ranking, perfil de cada cidade e mapa interativo.",
+      "proof": [
+        {
+          "url": "https://idsc.cidadessustentaveis.org.br/",
+          "seen": "Menu: Cidades, Ranking, Mapa interativo, Evolução"
+        }
+      ]
+    },
+    "formats": {
+      "value": [
+        "dashboard",
+        "map"
+      ],
+      "why": "Acompanha o formato.",
+      "proof": [
+        {
+          "url": "https://idsc.cidadessustentaveis.org.br/",
+          "seen": "\"Os 5.570 municípios no mapa do Brasil\""
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Dá uma nota a cada um dos 5.570 municípios em áreas como saúde, educação e saneamento, com ranking, mapa e evolução.",
+      "why": "O texto atual é vago e descreve o portal do programa, não a ferramenta que a pessoa pode usar."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

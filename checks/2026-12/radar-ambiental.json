@@ -1,0 +1,113 @@
+{
+  "slug": "radar-ambiental",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "no",
+    "url": "https://play.google.com/store/apps/details?id=br.mp.mpap.radarambiental&hl=pt_BR",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://cnmp.mp.br/portal/institucional/3-noticias/todas-as-noticias/18511-radar-ambiental-e-apresentado-a-coordenadores-ambientais-dos-ministerios-publicos-estaduais-e-dos-ramos-do-ministerio-publico-da-uniao",
+        "seen": "A news item on the CNMP site, which blocks this machine"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=br.mp.mpap.radarambiental&hl=pt_BR",
+        "seen": "\"aplicativo oficial do Conselho Nacional do Ministério Público, criado para mapear e acompanhar denúncias de crimes ambientais em todo o Brasil\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "unknown",
+    "tried": "The app was not opened: this machine has no phone and a report would be real. Both stores offer it. The newest sign of use by others is a review of April 2026, and no dated use was found since 29/09/2026.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://play.google.com/store/apps/details?id=br.mp.mpap.radarambiental&hl=pt_BR",
+        "seen": "App available, 10 mil+ downloads"
+      },
+      {
+        "url": "https://apps.apple.com/br/app/radar-ambiental/id1614229801",
+        "seen": "Review of 12 April 2026: \"Serve quase que apenas como um cadastro de denúncias\"; one of 01/10/2025 says the person had sent a report 3 months before"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2026-06-19",
+    "what": "Versão 3.1.5 do aplicativo, com correção de erros",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://apps.apple.com/br/app/radar-ambiental/id1614229801",
+        "seen": "\"Correção de bugs. Versão 3.1.5, 19 de jun.\""
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=br.mp.mpap.radarambiental&hl=pt_BR",
+        "seen": "Atualizado em 17 de jun. de 2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "place": {
+      "value": "Todo o Brasil",
+      "why": "O aplicativo começou no Amapá e desde 2024 atende o país todo.",
+      "proof": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=br.mp.mpap.radarambiental&hl=pt_BR",
+          "seen": "\"aplicativo oficial do Conselho Nacional do Ministério Público, criado para mapear e acompanhar denúncias de crimes ambientais em todo o Brasil\""
+        }
+      ]
+    },
+    "places": {
+      "value": [
+        "br"
+      ],
+      "why": "O aplicativo começou no Amapá e desde 2024 atende o país todo.",
+      "proof": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=br.mp.mpap.radarambiental&hl=pt_BR",
+          "seen": "\"aplicativo oficial do Conselho Nacional do Ministério Público, criado para mapear e acompanhar denúncias de crimes ambientais em todo o Brasil\""
+        }
+      ]
+    },
+    "maker": {
+      "value": "CNMP e MPAP",
+      "why": "O Conselho Nacional do Ministério Público lançou o aplicativo nacional, desenvolvido no Amapá.",
+      "proof": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=br.mp.mpap.radarambiental&hl=pt_BR",
+          "seen": "\"aplicativo oficial do Conselho Nacional do Ministério Público, criado para mapear e acompanhar denúncias de crimes ambientais em todo o Brasil\""
+        },
+        {
+          "url": "https://portalamazonia.com/amapa/aplicativo-amapa-premiacao-nacional/",
+          "seen": "\"criado pelo Conselho Nacional do Ministério Público (CNMP) e desenvolvido no Amapá\""
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Aplicativo para denunciar crimes ambientais com localização e acompanhar o andamento da denúncia.",
+      "why": "Faltava dizer que dá para acompanhar a denúncia."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "Works: from \"yes\" to \"unknown\". The newest proof of use is from April 2026, and the rule asks for the last 90 days.",
+      "Freshness: from \"timeless\" to \"community\", because the app also shows the reports people send."
+    ]
+  }
+}

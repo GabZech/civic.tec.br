@@ -1,0 +1,101 @@
+{
+  "slug": "fogo-cruzado",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://fogocruzado.org.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://play.google.com/store/apps/details?id=br.org.fogocruzado.app&hl=pt_BR",
+        "seen": "A loja do Google indica fogocruzado.org.br como site oficial do aplicativo do Instituto Fogo Cruzado"
+      },
+      {
+        "url": "https://api.fogocruzado.org.br/search",
+        "seen": "A página de dados do instituto também aponta para fogocruzado.org.br"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Busca pública de ocorrências, sem cadastro: Rio de Janeiro, 20 a 28/12/2026, com vítimas. Na segunda checagem, a busca não pôde ser repetida: parte da página foi recusada. O site principal mostrou uma verificação contra robôs, que não foi contornada, então o mapa não foi visto. O aplicativo não foi instalado; avaliações de 2024 e 2025 na loja relatam falha no cadastro.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://api.fogocruzado.org.br/search",
+        "seen": "17 ocorrências encontradas, com endereço, data e motivo"
+      },
+      {
+        "url": "https://www.bahianoticias.com.br/noticia/324861-acoes-policiais-deixam-467-mortos-e-concentram-92-das-chacinas-em-salvador-e-rms-em-2026",
+        "seen": "Notícia de 18/12/2026 usa os tiroteios registrados pelo Fogo Cruzado em Salvador e região até 17 de dezembro"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=br.org.fogocruzado.app&hl=pt_BR",
+        "seen": "Aplicativo disponível para instalar"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "live",
+    "until": "2026-12-26",
+    "proof": [
+      {
+        "url": "https://api.fogocruzado.org.br/search",
+        "seen": "Ocorrência em Brás de Pina, Rio de Janeiro, em 26/12/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-18",
+    "what": "Balanço sobre Salvador e região divulgado à imprensa",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.bahianoticias.com.br/noticia/324861-acoes-policiais-deixam-467-mortos-e-concentram-92-das-chacinas-em-salvador-e-rms-em-2026",
+        "seen": "Dados divulgados pelo Fogo Cruzado na sexta-feira (18), contabilizados até 17 de dezembro"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "second_category": {
+      "value": "care",
+      "why": "Além de consultar, a pessoa pode avisar sobre tiroteios pelo aplicativo",
+      "proof": [
+        {
+          "url": "https://www.cnnbrasil.com.br/nacional/brasil/participacao-policial-em-tiroteios-bate-recorde-no-1-semestre-de-2026/",
+          "seen": "'Por meio de um aplicativo de celular, o Fogo Cruzado recebeu e disponibilizou informações sobre tiroteios'"
+        }
+      ]
+    },
+    "subcategories": {
+      "value": [
+        "safety",
+        "risk-alerts"
+      ],
+      "why": "Acrescenta o envio de avisos sobre tiroteios",
+      "proof": [
+        {
+          "url": "https://www.cnnbrasil.com.br/nacional/brasil/participacao-policial-em-tiroteios-bate-recorde-no-1-semestre-de-2026/",
+          "seen": "O instituto recebe informações sobre tiroteios pelo aplicativo"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "works: acrescentada prova independente, de 18/12/2026, e dito que a busca não pôde ser repetida"
+    ]
+  }
+}

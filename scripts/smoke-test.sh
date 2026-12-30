@@ -14,7 +14,7 @@ curl -sS --fail --max-time 60 --retry 5 --retry-delay 5 --retry-all-errors "$sit
 curl -sS --max-time 60 "$site/entrar" | grep -q 'O mapa ainda não abriu' || fail "the login page does not say that the site is closed"
 [ "$(status /)" = 302 ] || fail "the home page is not closed to the public"
 [ "$(status /revisao)" = 302 ] || fail "the review area is not protected"
-[ "$(status /projetos.json)" = 401 ] || fail "the data is not closed to the public"
+[ "$(status /ferramentas.json)" = 401 ] || fail "the data is not closed to the public"
 # Vercel lists where the visit arrived and then where the site ran.
 region=$(curl -sS --max-time 60 -D - -o /dev/null "$site/saude" | tr -d '\r' | sed -n 's/^x-vercel-id: *[^:]*::\([a-z0-9]*\)::.*/\1/Ip')
 [ -z "$region" ] || [ "$region" = gru1 ] || fail "the site runs in $region, not in São Paulo"

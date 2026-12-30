@@ -1,0 +1,67 @@
+{
+  "slug": "praialimpa-net",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://praialimpa.net/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://praialimpa.net/",
+        "seen": "\"PraiaLimpa.net: praias próprias para banho no Brasil\", com busca e lista de 13 estados e o Distrito Federal"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri a página do Rio de Janeiro e a da praia de Copacabana.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://praialimpa.net/rio-de-janeiro/rio-de-janeiro/copacabana/",
+        "seen": "Quatro pontos de coleta de Copacabana como \"Própria\" ou \"Imprópria\", com a fonte INEA"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "live",
+    "until": "2026-12-25",
+    "proof": [
+      {
+        "url": "https://praialimpa.net/bahia/",
+        "seen": "33 trechos atualizados em 25/12/2026"
+      },
+      {
+        "url": "https://praialimpa.net/rio-de-janeiro/rio-de-janeiro/copacabana/",
+        "seen": "\"Atualizado em 21/12/2026\""
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-25",
+    "what": "Atualização dos dados das praias.",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://praialimpa.net/bahia/",
+        "seen": "Dados de 25/12/2026"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

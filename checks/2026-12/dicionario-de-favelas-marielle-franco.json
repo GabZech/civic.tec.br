@@ -1,0 +1,61 @@
+{
+  "slug": "dicionario-de-favelas-marielle-franco",
+  "checked": "2026-12-30",
+  "identity": {
+    "answer": "yes",
+    "url": "https://wikifavelas.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://wikifavelas.com.br/",
+        "seen": "\"Descubra, produza e compartilhe histórias e memórias das favelas e periferias\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Voltou em 30/12/2026: busquei um tema e li o verbete.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://wikifavelas.com.br/index.php?search=Mar%C3%A9",
+        "seen": "A busca por \"Maré\" abre o verbete \"Complexo da Maré\", em 30/12/2026"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2026-12-09",
+    "what": "novo verbete",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://wikifavelas.com.br/index.php/Wikifavelas:Novos_verbetes",
+        "seen": "Em resultado de busca, a lista traz o verbete \"Quilombo Kédi\", de 9 de dezembro de 2026; a página não abriu na checagem"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "care: um verbete de dezembro de 2026 aparece na lista de novos verbetes guardada por um buscador",
+      "works: mais tentativas, durante cerca de 30 minutos, com o mesmo resultado"
+    ]
+  }
+}

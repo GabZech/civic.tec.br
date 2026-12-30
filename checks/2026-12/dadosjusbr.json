@@ -1,0 +1,101 @@
+{
+  "slug": "dadosjusbr",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://dadosjusbr.org/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://dadosjusbr.org/",
+        "seen": "Página do próprio projeto: \"Acesse as remunerações do sistema de Justiça\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri a página do TJ-SP de 2026 e a folha de setembro de 2026, com os valores, os gráficos e o arquivo para baixar.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://dadosjusbr.org/orgao/tjsp/2026",
+        "seen": "Salário base R$ 39,4 mil, benefício bruto R$ 62,6 mil e arquivo de 5,14 MB"
+      },
+      {
+        "url": "https://dadosjusbr.org/orgao/tjsp/2026/9",
+        "seen": "Setembro de 2026, com gráfico de valores e botão para baixar"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-09",
+    "proof": [
+      {
+        "url": "https://dadosjusbr.org/orgao/tjsp/2026/9",
+        "seen": "Folha de pagamento do TJ-SP de setembro de 2026"
+      },
+      {
+        "url": "https://dadosjusbr.org/",
+        "seen": "A página inicial, com todos os órgãos, fala em dados \"até julho de 2026\""
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-10-23",
+    "what": "nova coleta de contracheques",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://dadosjusbr.org/orgao/tjsp/2026/9",
+        "seen": "\"Dados coletados em 23 de outubro de 2026\""
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "format": {
+      "value": "Site e base de dados",
+      "why": "Dá para consultar os dados no site, além de baixá-los",
+      "proof": [
+        {
+          "url": "https://dadosjusbr.org/orgao/tjsp/2026",
+          "seen": "Valores e gráficos na página, com botão para baixar"
+        }
+      ]
+    },
+    "formats": {
+      "value": [
+        "site",
+        "data"
+      ],
+      "why": "Dá para consultar os dados no site, além de baixá-los",
+      "proof": [
+        {
+          "url": "https://dadosjusbr.org/orgao/tjsp/2026",
+          "seen": "Valores e gráficos na página, com botão para baixar"
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Permite consultar e baixar os salários e benefícios de juízes e membros do Ministério Público desde 2018.",
+      "why": "O texto atual é vago: não diz o que a pessoa pode fazer nem de quem são os salários. A página \"Quem Somos\" fala em magistrados, promotores e procuradores."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "care: data exata da coleta (23/10/2026) no lugar do mês da folha",
+      "texts.summary: os dados são de juízes, promotores e procuradores, não de todos os servidores"
+    ]
+  }
+}

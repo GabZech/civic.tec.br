@@ -1,0 +1,69 @@
+{
+  "slug": "monitorar",
+  "checked": "2026-12-30",
+  "identity": {
+    "answer": "yes",
+    "url": "https://monitorar.mma.gov.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://monitorar.mma.gov.br/",
+        "seen": "Abre o termo de uso do MonitorAr, do Ministério do Meio Ambiente"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "O site não abre na rede da checagem. Quem mantém o mapa abriu e usou.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://monitorar.mma.gov.br/",
+        "seen": "Confirmado por quem mantém o mapa, em um navegador no Brasil, em 30/12/2026: o mapa funciona. A data das medições não foi anotada"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "live",
+    "until": "2026-12-30",
+    "proof": [
+      {
+        "url": "https://monitorar.mma.gov.br/",
+        "seen": "Confirmado por quem mantém o mapa, em um navegador no Brasil, em 30/12/2026: o mapa funciona. A data das medições não foi anotada"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-16",
+    "what": "Nova versão do aplicativo na loja da Apple",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://apps.apple.com/br/app/monitorar/id1560237981",
+        "seen": "Versão 1.0.8, de 16 de dezembro"
+      },
+      {
+        "url": "https://www.gov.br/mma/pt-br/noticias/mma-e-fiocruz-ampliam-monitoramento-da-qualidade-do-ar-na-amazonia-e-disponibilizam-dados-em-tempo-real-para-manaus",
+        "seen": "Em outubro de 2026 o ministério informou que os dados de Manaus estão no MonitorAr"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "works: procurada prova independente dos últimos 90 dias, sem sucesso; continua sem resposta"
+    ]
+  }
+}

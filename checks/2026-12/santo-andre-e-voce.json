@@ -1,0 +1,65 @@
+{
+  "slug": "santo-andre-e-voce",
+  "checked": "2026-12-30",
+  "identity": {
+    "answer": "no",
+    "url": "https://www3.santoandre.sp.gov.br/cultura/acervosculturais/santoandreevc/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.dgabc.com.br/Noticia/4237136/projeto-santo-andre-e-voce-ganha-site-para-reunir-memorias-coletivas-andreenses",
+        "seen": "Reportagem sobre o lançamento, não o site do projeto. Ela indica bit.ly/santoandreevc"
+      },
+      {
+        "url": "https://www3.santoandre.sp.gov.br/cultura/acervosculturais/santoandreevc/",
+        "seen": "Endereço do próprio site, para onde vai o link divulgado; hoje dá erro 404"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Voltou em 30/12/2026: abri a página inicial e a de participação. Não enviei nada.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www3.santoandre.sp.gov.br/cultura/acervosculturais/santoandreevc/",
+        "seen": "Página inicial, pessoas retratadas e instruções para participar abrem, em 30/12/2026"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2025-06-04",
+    "what": "lista de notícias sobre o lançamento",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www3.santoandre.sp.gov.br/cultura/acervosculturais/noticias/",
+        "seen": "Notícia de 04/06/2025"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "identity.url: o endereço do próprio site no lugar da reportagem, embora esteja fora do ar",
+      "care.what: frase curta para o público"
+    ]
+  }
+}

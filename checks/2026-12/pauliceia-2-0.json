@@ -1,0 +1,68 @@
+{
+  "slug": "pauliceia-2-0",
+  "checked": "2026-12-30",
+  "identity": {
+    "answer": "yes",
+    "url": "https://pauliceia.unifesp.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://github.com/Pauliceia/pauliceia",
+        "seen": "O código da plataforma aponta para os serviços em pauliceia.unifesp.br"
+      },
+      {
+        "url": "https://pauliceia.unifesp.br/portal/explore",
+        "seen": "O endereço aparece em buscas como \"Portal Pauliceia 2.0\"; não abriu desta rede"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "O site bloqueia a rede da checagem. Quem mantém o mapa abriu e usou.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://pauliceia.unifesp.br/portal/explore",
+        "seen": "Confirmado por quem mantém o mapa, em um navegador no Brasil, em 30/12/2026: o mapa funciona"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "timeless",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": "2026-12-01",
+    "what": "mudança no código da plataforma",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://github.com/Pauliceia/pauliceia",
+        "seen": "Alteração de 01/12/2026 na documentação do projeto, depois de várias correções em novembro"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": {
+      "value": "Mapas de São Paulo entre 1870 e 1940, em que se buscam endereços antigos e se acrescentam novas informações.",
+      "why": "\"Mapeamento colaborativo\" não diz o que a pessoa pode fazer; as funções vêm da descrição do projeto no GitHub."
+    },
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "texts.summary: menciona também os mapas da época e usa palavras mais simples",
+      "care.what: frase curta para o público"
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "votenaweb",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "no",
+    "url": "https://www.votenaweb.com.br/",
+    "link_kind": "none",
+    "proof": [
+      {
+        "url": "https://www.votenaweb.com.br/",
+        "seen": "A news blog under the same name, with the default WordPress line in Spanish and a post promoting an escort site; no bills and no votes"
+      },
+      {
+        "url": "https://repositorio.unesp.br/server/api/core/bitstreams/cfb0201f-080d-4a3b-b1ad-a5554489ca2a/content",
+        "seen": "2018 study with screens of the original: bills, filters, votes and comments"
+      }
+    ]
+  },
+  "works": {
+    "answer": "no",
+    "tried": "Opened the address and read its posts and menus: there is no bill to read or vote on. Searches found no new address for the project.",
+    "failure": "permanent",
+    "proof": [
+      {
+        "url": "https://www.votenaweb.com.br/",
+        "seen": "Another site in its place, with posts from February and March 2025 only"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": null,
+    "proof": []
+  },
+  "care": {
+    "last_sign": null,
+    "what": "",
+    "ended": false,
+    "proof": []
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "maker": {
+      "value": "Webcitizen",
+      "why": "The map only said \"Empresa\".",
+      "proof": [
+        {
+          "url": "https://repositorio.unesp.br/server/api/core/bitstreams/cfb0201f-080d-4a3b-b1ad-a5554489ca2a/content",
+          "seen": "The study says the site was created by Webcitizen, a company that makes channels of participation"
+        }
+      ]
+    },
+    "maker_type": {
+      "value": "Empresa",
+      "why": "It was empty.",
+      "proof": [
+        {
+          "url": "https://repositorio.unesp.br/server/api/core/bitstreams/cfb0201f-080d-4a3b-b1ad-a5554489ca2a/content",
+          "seen": "Webcitizen: \"empresa que tem como foco a criação de canais de participação\""
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Apresentava projetos de lei em linguagem simples para debate e voto simbólico.",
+      "why": "The project no longer exists at the address, so the text goes to the past tense."
+    },
+    "why_it_matters": null
+  },
+  "notice": "A plataforma saiu do ar. No endereço dela funciona hoje um blog de notícias sem relação com a original.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": []
+  }
+}

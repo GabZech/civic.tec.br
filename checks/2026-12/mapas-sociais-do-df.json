@@ -1,0 +1,96 @@
+{
+  "slug": "mapas-sociais-do-df",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.mpdft.mp.br/portal/mapa-social-do-df",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.mpdft.mp.br/portal/mapa-social-do-df",
+        "seen": "\"Conheça os dados sociais do DF. Acesse os mapas temáticos.\""
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri os painéis de creches, assistência social, acolhimento e UPAs e o acompanhamento da fila do SUS. Os mapas e números aparecem, mas alguns painéis levam cerca de um minuto para carregar.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://paineis-ext.mpdft.mp.br/extensions/Mapa_Creches/Mapa_Creches.html",
+        "seen": "Mapa com 291 creches e 5.571 crianças na fila"
+      },
+      {
+        "url": "https://paineis-ext.mpdft.mp.br/extensions/mapasocial/mapasocial.html",
+        "seen": "Mapa interativo com 78 unidades de assistência social"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "regular",
+    "until": "2026-12-10",
+    "proof": [
+      {
+        "url": "https://paineis-ext.mpdft.mp.br/extensions/mapaacolhimento/mapaacolhimento.html",
+        "seen": "Atualizado em 10/12/2026"
+      },
+      {
+        "url": "https://paineis-ext.mpdft.mp.br/extensions/Mapa_Creches/Mapa_Creches.html",
+        "seen": "Atualizado em 03/12/2026"
+      },
+      {
+        "url": "https://www.mpdft.mp.br/acompanhamento-sus-df/",
+        "seen": "Fila do SUS só até 23/11/2026, com aviso de atualização suspensa"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-10",
+    "what": "atualização do painel de acolhimento",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://paineis-ext.mpdft.mp.br/extensions/mapaacolhimento/mapaacolhimento.html",
+        "seen": "Atualizado em: 10/12/2026 16:17"
+      },
+      {
+        "url": "https://www.brasildefato.com.br/2026/12/17/plataforma-amplia-acesso-a-dados-sobre-servicos-publicos-no-distrito-federal/",
+        "seen": "Reportagem de 17/12/2026 sobre os novos painéis"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {
+    "name": {
+      "value": "Mapa Social do DF",
+      "why": "É o nome usado na página do projeto",
+      "proof": [
+        {
+          "url": "https://www.mpdft.mp.br/portal/mapa-social-do-df",
+          "seen": "\"Sobre o Mapa Social do DF\""
+        }
+      ]
+    }
+  },
+  "texts": {
+    "summary": {
+      "value": "Mostra em mapas e painéis dados de creches, fila do SUS, UPAs, acolhimento e assistência social no Distrito Federal.",
+      "why": "O texto atual cita transporte. Notícias de dezembro de 2026 falam de um Mapa da Mobilidade, mas a página do projeto ainda não leva a ele."
+    },
+    "why_it_matters": null
+  },
+  "notice": "A atualização da fila do SUS está suspensa: os dados vão até 23/11/2026.",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "freshness: há painéis de dezembro de 2026, mais novos que o da fila do SUS",
+      "notice: avisa que a atualização da fila do SUS está suspensa"
+    ]
+  }
+}

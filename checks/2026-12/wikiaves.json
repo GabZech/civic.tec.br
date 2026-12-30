@@ -1,0 +1,73 @@
+{
+  "slug": "wikiaves",
+  "checked": "2026-12-28",
+  "identity": {
+    "answer": "yes",
+    "url": "https://www.wikiaves.com.br/",
+    "link_kind": "site",
+    "proof": [
+      {
+        "url": "https://www.wikiaves.com.br/",
+        "seen": "\"observação de aves e ciência cidadã para todos\", com 6.792.041 registros"
+      }
+    ]
+  },
+  "works": {
+    "answer": "yes",
+    "tried": "Abri os registros mais recentes, a página de uma foto e a lista de espécies. Não criei conta.",
+    "failure": null,
+    "proof": [
+      {
+        "url": "https://www.wikiaves.com.br/midias.php",
+        "seen": "Fotos com espécie, município, autor e data"
+      },
+      {
+        "url": "https://www.wikiaves.com.br/8213959",
+        "seen": "Foto feita em Manaus em 22/12/2026, com local e espécie"
+      },
+      {
+        "url": "https://www.wikiaves.com.br/especies.php?t=t",
+        "seen": "Lista de espécies com número de fotos e sons"
+      }
+    ]
+  },
+  "freshness": {
+    "rhythm": "community",
+    "until": "2026-12-27",
+    "proof": [
+      {
+        "url": "https://www.wikiaves.com.br/midias.php",
+        "seen": "Registro de biguá em Primeira Cruz/MA, de 27/12/2026"
+      }
+    ]
+  },
+  "care": {
+    "last_sign": "2026-12-27",
+    "what": "novas fotos enviadas pela comunidade",
+    "ended": false,
+    "proof": [
+      {
+        "url": "https://www.wikiaves.com.br/midias.php",
+        "seen": "Registro de 27/12/2026 entre os mais recentes"
+      }
+    ]
+  },
+  "belongs": {
+    "answer": "yes",
+    "reason": "",
+    "repeats": null
+  },
+  "changes": {},
+  "texts": {
+    "summary": null,
+    "why_it_matters": null
+  },
+  "notice": "",
+  "for_maintainer": null,
+  "challenge": {
+    "agrees": true,
+    "corrections": [
+      "care.what: frase curta para o público"
+    ]
+  }
+}
