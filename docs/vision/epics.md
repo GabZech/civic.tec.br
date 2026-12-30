@@ -33,10 +33,11 @@ As grandes partes do projeto, na ordem em que devem ser construídas. O MVP tem 
 ## 3. Receber, analisar e aprovar projetos e mudanças
 
 - **Capacidade:** qualquer pessoa ajuda a completar e corrigir o mapa, sem criar uma conta, e cada envio segue um só caminho, da chegada à decisão.
+- **Primeiro passo:** definir o que é uma ferramenta e o que conta como uma, com exemplos do que entra e do que não entra. Sem isso, a análise não tem critério, e cada caso volta para quem mantém o mapa decidir. A busca semanal (épico 4) usa a mesma definição. O ponto de partida é [o que entra no mapa](proposition.md#o-que-entra-no-mapa).
 - **Pronto quando:** alguém envia um projeto ou uma mudança, e quem mantém o mapa decide, um a um ou em lotes, sem que envios falsos atrapalhem. O que é aprovado fica publicado sem trabalho manual adicional.
 - **Inclui:**
 	- **Chegada:** o formulário para adicionar; o botão "Sugerir mudança" em cada página, que também serve para avisar que um projeto acabou ou pedir sua retirada; um contato, pedido na hora do envio para avisar do resultado; a declaração opcional de que a pessoa faz parte do projeto.
-	- **Análise:** a triagem automática e a preparação de cada projeto enviado para a decisão.
+	- **Análise:** a triagem automática, a conferência de que é uma ferramenta, conforme a definição, e a preparação de cada projeto enviado para a decisão.
 	- **Decisão:** a fila de aprovação, também em lotes; um alerta para revisão de cada mudança sugerida.
 	- **Publicação:** a entrada dos projetos aprovados; a correção e a retirada de um projeto publicado.
 - **Não inclui:** a busca semanal por projetos novos e a verificação dos já publicados (épico 4); assumir um projeto e aplicar mudanças sem aprovação, ambos [adiados](../roadmap.md#-adiado).
@@ -48,7 +49,6 @@ As grandes partes do projeto, na ordem em que devem ser construídas. O MVP tem 
 ## 4. Manter o mapa em dia
 
 - **Capacidade:** o mapa cresce e continua correto com pouco trabalho humano.
-- **Primeiro passo:** definir o que é uma ferramenta e o que conta como uma, com exemplos do que entra e do que não entra. Sem isso, a busca traz iniciativas que o público não usa, e cada caso volta para quem mantém o mapa decidir. O ponto de partida é [o que entra no mapa](proposition.md#o-que-entra-no-mapa).
 - **Pronto quando:** o mapa passa um mês atualizado com uma baixa carga horária semanal.
 - **Inclui:** a busca semanal por projetos novos, que entram na fila de aprovação do épico 3; a verificação semanal dos projetos publicados; a sinalização automática de inativos e a retirada do aviso quando voltam; correções de links e descrições feitas pelos agentes do mapa; o alerta quando um projeto muda muito depois de aprovado.
 - **Não inclui:** publicar ou retirar projetos sem aprovação.

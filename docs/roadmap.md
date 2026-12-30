@@ -30,8 +30,8 @@ O MVP tem seis partes, nesta ordem, detalhadas nos [épicos](vision/epics.md):
 
 - [x] **Abastecer o mapa:** reunir e publicar os projetos que já existem. Os 121 primeiros já estão no mapa
 - [ ] **Encontrar um projeto:** navegar, buscar e ver a página de cada um. Navegar e filtrar já funcionam; falta a busca
-- [ ] **Receber, analisar e aprovar projetos e mudanças:** o caminho completo do que as pessoas enviam, sem criar uma conta, até a decisão, inclusive em lotes. Também cobre a correção e a retirada
-- [ ] **Manter o mapa em dia:** busca semanal por projetos novos e verificação dos publicados. O primeiro passo é definir o que é uma ferramenta e o que conta como uma
+- [ ] **Receber, analisar e aprovar projetos e mudanças:** o caminho completo do que as pessoas enviam, sem criar uma conta, até a decisão, inclusive em lotes. Também cobre a correção e a retirada. O primeiro passo é definir o que é uma ferramenta e o que conta como uma
+- [ ] **Manter o mapa em dia:** busca semanal por projetos novos e verificação dos publicados
 - [ ] **Consultar por agentes de IA:** ler todas as informações do mapa
 - [ ] **Aparecer no Google e medir o uso:** ser encontrado por quem busca na internet e saber se o mapa está sendo útil, desde o dia do lançamento
 
