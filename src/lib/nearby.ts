@@ -5,7 +5,7 @@ export interface Location {
   state: string;
 }
 
-const STATES: Record<string, string> = {
+export const STATES: Record<string, string> = {
   AC: 'Acre', AL: 'Alagoas', AP: 'Amapá', AM: 'Amazonas', BA: 'Bahia', CE: 'Ceará', DF: 'Distrito Federal', ES: 'Espírito Santo',
   GO: 'Goiás', MA: 'Maranhão', MT: 'Mato Grosso', MS: 'Mato Grosso do Sul', MG: 'Minas Gerais', PA: 'Pará', PB: 'Paraíba',
   PR: 'Paraná', PE: 'Pernambuco', PI: 'Piauí', RJ: 'Rio de Janeiro', RN: 'Rio Grande do Norte', RS: 'Rio Grande do Sul',
@@ -23,7 +23,7 @@ export function locate(headers: Headers): Location | null {
   return { city, state };
 }
 
-const plain = (name: string) => name.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
+export const plain = (name: string) => name.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
 
 /** 0 for the same city, 1 for the same state, 2 for the whole country and 3 for other places. */
 export function nearness(places: string[], here: Location): number {
