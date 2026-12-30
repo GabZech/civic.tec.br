@@ -1,9 +1,9 @@
 ---
 import { categories, formatName, makerName, statusName, type Category, type Subcategory } from '../data/categories.ts';
-import { listProjects } from '../db/projects.ts';
+import { listProjects, type Project } from '../db/projects.ts';
 import Page from '../layouts/Page.astro';
 import { categoryPath, slugOf } from '../lib/addresses.ts';
-import { pageTitle, WHOLE_CATEGORY } from '../lib/titles.ts';
+import { pageTitle, searchTitle, WHOLE_CATEGORY } from '../lib/titles.ts';
 import BackLink from './BackLink.astro';
 import ProjectCard from './ProjectCard.astro';
 
@@ -11,10 +11,12 @@ interface Props {
   /** The open one. scripts/explore.ts opens the others without leaving the page. */
   category?: Category;
   subcategory?: Subcategory;
+  /** The address of a search. The words are only known to scripts/explore.ts, which fills in the results. */
+  searching?: boolean;
 }
-const { category: open, subcategory: chosen } = Astro.props;
+const { category: open, subcategory: chosen, searching = false } = Astro.props;
 
-const [before, strong, after] = ['Um ', 'mapa aberto da tecnologia cívica', ' no Brasil: ferramentas feitas para cidadãos, reunidas em um só lugar.'] as const;
+const [before, strong, after] = ['Um ', 'mapa aberto da tecnologia cívica', ' no Brasil: ferramentas para exercer a sua cidadania, reunidas em um só lugar e organizadas por propósito.'] as const;
 const description = before + strong + after;
 // "participar" comes first because it also reads well where scripts do not run.
 const verbs = [...categories].sort((a, b) => Number(b.verb === 'participar') - Number(a.verb === 'participar'));
@@ -22,10 +24,12 @@ const verbs = [...categories].sort((a, b) => Number(b.verb === 'participar') - N
 const order = Object.keys(statusName);
 // scripts/explore.ts then brings those near the visitor to the front of each status.
 const projects = (await listProjects()).sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status) || a.name.localeCompare(b.name, 'pt-BR'));
-const count = (subcategory: Subcategory) => projects.filter(project => project.subcategories.includes(subcategory.id)).length;
-const shown = new Set(projects.filter(project => open
+const inside = (subcategory: Subcategory) => projects.filter(project => project.subcategories.includes(subcategory.id));
+/** Only the ones that work, until the visitor asks for the others or when there are only others. scripts/explore.ts does the same. */
+const listed = (found: Project[]) => found.some(({ status }) => status === 'active') ? found.filter(({ status }) => status === 'active') : found;
+const shown = new Set(listed(projects.filter(project => open
   && [project.category, project.second_category].includes(open.id)
-  && (!chosen || project.subcategories.includes(chosen.id))));
+  && (!chosen || project.subcategories.includes(chosen.id)))));
 
 const filters = [
   { id: 'place', name: 'lugar', label: 'Lugar', options: {} }, // the places depend on the projects
@@ -33,7 +37,7 @@ const filters = [
   { id: 'maker', name: 'quem', label: 'Quem fez', options: makerName },
 ];
 ---
-<Page title={pageTitle(open?.name, chosen?.name)} description={open ? `Projetos de tecnologia cívica no Brasil: ${chosen ? `${chosen.name}, em ` : ''}${open.name}.` : description}>
+<Page title={searching ? searchTitle() : pageTitle(open?.name, chosen?.name)} description={open ? `Projetos de tecnologia cívica no Brasil: ${chosen ? `${chosen.name}, em ` : ''}${open.name}.` : description}>
   <main class:list={['home', { open }]} id="content" tabindex="-1">
     <div class="intro">
       <h1>Encontre ferramentas que te ajudam a <span class="unseen">participar</span><span class="verbs" id="verbs" aria-hidden="true">{verbs.map(({ id, verb }, index) => <span data-category={id} class:list={{ shown: index === 0 }}>{verb}</span>)}</span></h1>
@@ -53,22 +57,28 @@ const filters = [
         <h2 class="question" id={`question-${category.id}`}>{category.question}</h2>
         <ul>
           {/* One without projects would be a dead end. */}
-          {category.subcategories.filter(count).map(subcategory => (
+          {category.subcategories.filter(subcategory => inside(subcategory).length).map(subcategory => (
             <li>
               <a class="subcategory" href={`${categoryPath(category)}/${slugOf(subcategory.name)}`} data-subcategory={subcategory.id} aria-current={subcategory === chosen ? 'true' : undefined}>
                 <span><strong>{subcategory.name}</strong><span class="hint">{subcategory.hint}</span></span>
-                <span class="count">{count(subcategory)}<span class="unseen"> ferramentas</span></span>
+                <span class="count">{listed(inside(subcategory)).length}<span class="unseen"> ferramentas</span></span>
               </a>
             </li>
           ))}
         </ul>
       </nav>
     ))}
-    <form class="search" role="search" data-not-built hidden={Boolean(open)}>
-      <input type="search" name="q" autocomplete="off" enterkeyhint="search" aria-label="Buscar ferramentas por cidade, tema ou nome" placeholder="Ex.: dengue, Curitiba…">
+    <form class="search" role="search" action="/busca" hidden={Boolean(open)}>
+      <input type="search" name="q" maxlength="200" autocomplete="off" enterkeyhint="search" aria-label="Buscar ferramentas por cidade, tema ou nome" placeholder="Ex.: dengue, Curitiba…">
       <button type="submit">Buscar</button>
     </form>
+    {searching && <noscript><p class="note">A busca precisa de JavaScript. Escolha uma categoria acima para ver as ferramentas.</p></noscript>}
     <section id="results" aria-labelledby="results-title" hidden={!open}>
+      <p class="note" id="note" hidden></p>
+      <nav class="found-subjects" id="found-subjects" aria-label="Assuntos relacionados" hidden>
+        <p class="label">Assuntos relacionados</p>
+        <ul></ul>
+      </nav>
       {/* Hidden until the script that makes them work has run */}
       <div class="filters" role="group" aria-label="Filtros" hidden>
         {filters.map(({ id, name, label, options }) => (
@@ -77,14 +87,14 @@ const filters = [
             {Object.entries(options).map(([value, text]) => <option value={value}>{text}</option>)}
           </select></label>
         ))}
-        <label class="check"><input type="checkbox" id="active-only" name="ativos" autocomplete="off"> Só ferramentas ativas</label>
+        <label class="check"><input type="checkbox" id="with-inactive" name="inativas" autocomplete="off"> Incluir as que não estão ativas</label>
       </div>
       <div class="results-header">
         <h2 id="results-title" tabindex="-1">{chosen?.name ?? WHOLE_CATEGORY}</h2>
-        <button type="button" class="link" id="clear" hidden>Remover filtros</button>
         <span class="count" role="status"><span id="total">{shown.size}</span><span class="unseen"> ferramentas</span></span>
+        <button type="button" class="link" id="clear" hidden>Remover filtros</button>
       </div>
-      <p class="near" id="near" hidden></p>
+      <p class="label" id="found-projects" hidden>Ferramentas relacionadas</p>
       <ul class="cards">{projects.map(project => <ProjectCard project={project} hidden={!shown.has(project)} />)}</ul>
       <button type="button" class="button" id="more" hidden>Mostrar mais</button>
     </section>

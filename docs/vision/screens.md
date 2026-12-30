@@ -1,14 +1,14 @@
 # Telas
 
-Como devem funcionar as três telas principais. As duas primeiras já estão no site; **o formulário ainda não foi construído**. Nenhuma foi testada com usuários. O visual está no [guia visual](../technical/ui-guidelines.md).
+Como devem funcionar as telas principais. Todas já estão no site, menos **o formulário, que ainda não foi construído**. Nenhuma foi testada com usuários. O visual está no [guia visual](../technical/ui-guidelines.md).
 
 ## Explorar uma categoria
 
-Tocar em uma categoria não abre outra página: as outras somem, aparece acima dela o link "Ver todas as categorias", discreto e com uma seta de voltar em pixels, e os projetos surgem logo abaixo. Isso serve a quem tem uma curiosidade, mas não sabe o que procura. Os projetos já aparecem, misturando os assuntos, e uma pergunta, como "O que você quer saber?", ajuda a reduzir a lista. A lista começa com 12 projetos, os ativos primeiro, e "Mostrar mais" traz os próximos. O endereço guarda a categoria, o assunto e os filtros, para não se perderem ao recarregar.
+Tocar em uma categoria não abre outra página: as outras somem, aparece acima dela o link "Ver todas as categorias", discreto e com uma seta de voltar em pixels, e os projetos surgem logo abaixo. Isso serve a quem tem uma curiosidade, mas não sabe o que procura. Os projetos já aparecem, misturando os assuntos, e uma pergunta própria de cada categoria, como "O que você quer acompanhar?", ajuda a reduzir a lista. A lista começa com 12 projetos ativos, e "Mostrar mais" traz os próximos. O endereço guarda a categoria, o assunto e os filtros, para não se perderem ao recarregar.
 
-A pergunta e o assunto escolhido usam a cor da categoria. Cada assunto mostra quantos projetos tem, só com o número, à direita.
+A pergunta e o assunto escolhido usam a cor da categoria. Cada assunto mostra quantos projetos tem, só com o número, à direita. O número acompanha a opção de incluir os que não estão ativos.
 
-Os filtros ficam sempre à vista, depois dos assuntos e menores que eles: lugar, formato, quem fez e "Só ferramentas ativas". Não há filtro de tema, porque os assuntos já fazem esse papel. Lugar não é o foco, porque estado é uma ideia distante para a maioria das pessoas: elas pensam em soluções gerais ou bem próximas. Cada filtro lista só as opções que ainda levam a algum projeto, de acordo com o assunto e os outros filtros escolhidos. O assunto tem prioridade: ao trocá-lo, um filtro que deixaria a lista vazia volta para "Todos". Um filtro some quando não ajudaria a reduzir a lista da categoria. "Remover filtros" limpa os filtros e também o assunto.
+Os filtros ficam sempre à vista, depois dos assuntos e menores que eles: lugar, formato, quem fez e "Incluir as que não estão ativas". Essa opção começa desligada e traz os projetos desatualizados, não verificados e inativos. Se um assunto não tiver nenhum projeto ativo, os outros já aparecem. Não há filtro de tema, porque os assuntos já fazem esse papel. Lugar não é o foco, porque estado é uma ideia distante para a maioria das pessoas: elas pensam em soluções gerais ou bem próximas. Cada filtro lista só as opções que ainda levam a algum projeto, de acordo com o assunto e os outros filtros escolhidos. O assunto tem prioridade: ao trocá-lo, um filtro que deixaria a lista vazia volta para "Todos". Um filtro some quando não ajudaria a reduzir a lista da categoria. "Remover filtros" fica abaixo do título da lista e limpa os filtros e também o assunto.
 
 A base tem formatos e autores descritos com muitas palavras diferentes, então os filtros usam grupos maiores:
 
@@ -19,7 +19,20 @@ Os assuntos de cada categoria estão na [taxonomia](taxonomy.md#subcategorias). 
 
 **Cada projeto** mostra o ícone oficial ou a primeira letra do nome, quem fez, a descrição e duas etiquetas: o lugar e a situação. Sem o nome de quem fez, aparece o tipo de responsável ou "Autoria a conferir".
 
-**A ordem da lista** segue primeiro a situação: ativos, desatualizados, não verificados e inativos. Dentro de cada uma, vêm antes os projetos da cidade de quem visita, depois os do estado, os de todo o Brasil e os de outros lugares. O site nunca pede a localização: usa uma estimativa feita a partir da conexão, que muda só a ordem e pode errar, e uma linha acima da lista explica isso.
+**A ordem da lista** segue primeiro a situação: ativos, desatualizados, não verificados e inativos. Dentro de cada uma, vêm antes os projetos da cidade de quem visita, depois os que valem para o estado inteiro, os de todo o Brasil e os de outros lugares, como outra cidade do mesmo estado. O site nunca pede a localização: usa uma estimativa feita a partir da conexão, que muda só a ordem e pode errar.
+
+## Buscar
+
+O campo de busca fica na página inicial, abaixo das categorias. Os resultados aparecem abaixo dele, e as categorias continuam na página. Dentro de uma categoria não há campo de busca.
+
+- **Onde procura:** nome, resumo, "Por que importa?", quem fez, lugar, formato e as [palavras de cada assunto](taxonomy.md#subcategorias).
+- **O que entende:** acentos, maiúsculas, plurais, sinônimos comuns e erros de digitação. Uma ideia fora da lista de sinônimos pode não ser encontrada, porque a [busca pelo significado](../roadmap.md#-adiado) foi adiada.
+- **Lugar e tema juntos:** "dengue Curitiba" traz também os projetos de todo o Brasil sobre dengue, porque eles servem a quem mora lá.
+- **Resultados:** primeiro os "Assuntos relacionados", que levam à lista de cada um, e depois as "Ferramentas relacionadas". Os filtros são os mesmos das categorias e só aparecem a partir de quatro resultados.
+- **Projetos que não estão ativos:** já vêm incluídos, porque quem busca algo específico precisa saber que ele existiu.
+- **Ordem:** quem tem a busca no nome, depois a situação e, em cada uma, quem combina mais com as palavras. A localização de quem visita não conta.
+- **Avisos:** um texto diz quando uma palavra foi corrigida, quando nenhum projeto combina com todas elas e quando não há resultado.
+- **Endereço próprio:** a busca e os filtros ficam em `/busca?q=…`, que pode ser compartilhado. O site pede ao Google para ignorar essas páginas.
 
 ## Ver um projeto
 

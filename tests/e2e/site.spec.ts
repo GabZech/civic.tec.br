@@ -48,17 +48,19 @@ test.describe('open to the public', () => {
       'Quem são os candidatos', 'Que candidato pensa como eu', 'Quem financia cada candidato',
       'O que já fez quem tenta se reeleger', 'Como funciona a eleição',
     ]);
-    await expect(page.locator('#total')).toHaveText('9');
-    await expect(cards(page)).toHaveCount(9);
+    await expect(page.locator('#total')).toHaveText('5');
+    await expect(cards(page)).toHaveCount(5);
     await expect(page.getByRole('button', { name: 'Mostrar mais' })).toBeHidden();
     await expect(page.getByRole('button', { name: 'Remover filtros' })).toBeHidden();
 
     await page.getByRole('link', { name: 'Que candidato pensa como eu' }).click();
+    await expect(page.locator('.card:visible h3')).toHaveText(['Politicando']);
+    await page.getByLabel('Incluir as que não estão ativas').check();
     // Active, then outdated, then inactive.
     await expect(page.locator('.card:visible h3')).toHaveText(['Politicando', 'MeRepresenta', 'TemMeuVoto']);
     await expect(page.locator('.subcategory[aria-current]')).toContainText('Que candidato pensa como eu');
     await page.getByRole('button', { name: 'Remover filtros' }).click();
-    await expect(page.locator('#total')).toHaveText('9');
+    await expect(page.locator('#total')).toHaveText('5');
     await page.goBack();
     await expect(page.locator('.category:visible')).toHaveCount(8);
     await expect(cards(page)).toHaveCount(0);
@@ -85,7 +87,8 @@ test.describe('open to the public', () => {
   });
 
   test('a long list shows twelve projects at a time', async ({ page }) => {
-    await page.goto('/categorias/conhecer-e-monitorar-sua-regiao');
+    await page.goto('/categorias/conhecer-e-monitorar-sua-regiao?inativas=1');
+    await expect(page.locator('#total')).toHaveText('26');
     const total = Number(await page.locator('#total').textContent());
     expect(total).toBeGreaterThan(24);
     await expect(cards(page)).toHaveCount(12);
@@ -115,15 +118,39 @@ test.describe('open to the public', () => {
     await page.getByRole('button', { name: 'Remover filtros' }).click();
     await expect(total).toHaveText(all!);
     await expect(page).toHaveURL('/categorias/entender-direitos-e-buscar-ajuda');
-    await page.getByLabel('Só ferramentas ativas').check();
-    await expect(page.locator('.card:visible .chips .inactive, .card:visible .chips .unverified')).toHaveCount(0);
-    expect(Number(await total.textContent())).toBeLessThan(Number(all));
+    await page.getByLabel('Incluir as que não estão ativas').check();
+    expect(Number(await total.textContent())).toBeGreaterThan(Number(all));
     await page.getByLabel('Quem fez').selectOption('Poder público');
-    await expect(page).toHaveURL('/categorias/entender-direitos-e-buscar-ajuda?quem=government&ativos=1');
+    await expect(page).toHaveURL('/categorias/entender-direitos-e-buscar-ajuda?quem=government&inativas=1');
+  });
+
+  test('only active projects are listed until the visitor asks for the others', async ({ page }) => {
+    await page.goto('/categorias/entender-direitos-e-buscar-ajuda');
+    const others = page.getByLabel('Incluir as que não estão ativas');
+    const count = page.locator('.subcategory', { hasText: 'Saber quais são os meus direitos' }).locator('.count');
+    await expect(others).not.toBeChecked();
+    await expect(page.locator('#total')).toHaveText('10');
+    await expect(page.locator('.card:visible .chips li:last-child')).toHaveText(Array(10).fill('Ativa'));
+    await expect(count).toHaveText('1 ferramentas');
+    await others.check();
+    await expect(page.locator('#total')).toHaveText('17');
+    await expect(count).toHaveText('5 ferramentas');
+    await page.reload();
+    await expect(others).toBeChecked();
+    await expect(page.locator('#total')).toHaveText('17');
+
+    // The button that undoes it stays under the title of the list.
+    const box = async (selector: string) => (await page.locator(selector).boundingBox())!;
+    const [title, button] = [await box('#results-title'), await box('#clear')];
+    expect(button.y).toBeGreaterThanOrEqual(title.y + title.height - 1);
+    expect(Math.abs(button.x - title.x)).toBeLessThan(2);
+    await page.locator('#clear').click();
+    await expect(others).not.toBeChecked();
+    await expect(page.locator('#total')).toHaveText('10');
   });
 
   test('a project opens over the list, with an address of its own', async ({ page }) => {
-    const list = '/categorias/escolher-em-quem-votar/que-candidato-pensa-como-eu';
+    const list = '/categorias/escolher-em-quem-votar/que-candidato-pensa-como-eu?inativas=1';
     await page.goto(list);
     const panel = page.locator('#project');
     const open = async () => {
@@ -206,9 +233,109 @@ test.describe('open to the public', () => {
     await page.goto('/');
     await page.getByRole('button', { name: 'Adicionar ferramenta' }).click();
     await expect(page.getByRole('dialog')).toContainText('ainda não foi construída');
-    await page.getByRole('button', { name: 'Fechar' }).click();
-    await page.getByRole('button', { name: 'Buscar' }).click();
-    await expect(page.getByRole('dialog')).toBeVisible();
+  });
+
+  const searchFor = async (page: Page, words: string) => {
+    await page.getByRole('searchbox').fill(words);
+    await page.getByRole('searchbox').press('Enter');
+  };
+
+  test('a search shows its results below the field, and the categories stay', async ({ page }) => {
+    await page.goto('/');
+    await page.evaluate(() => { document.body.dataset.samePage = 'yes'; });
+    await searchFor(page, 'transporte');
+    await expect(page).toHaveURL('/busca?q=transporte');
+    await expect(page).toHaveTitle('Busca por “transporte”: civic.tec.br');
+    await expect(page.locator('.category:visible')).toHaveCount(8);
+    await expect(page.getByRole('heading', { name: 'Resultados para “transporte”' })).toBeFocused();
+    await expect(page.locator('.card:visible h3')).toHaveText(['CicloMapa', 'Cittamobi', 'COR Rio']);
+    await expect(page.locator('.filters')).toBeHidden();
+    const top = async (selector: string) => (await page.locator(selector).boundingBox())!.y;
+    expect(await top('.search')).toBeGreaterThan(await top('#categories'));
+    expect(await top('#results')).toBeGreaterThan(await top('.search'));
+    expect(await top('.search')).toBeLessThan(200); // the page went to it
+
+    await page.getByRole('link', { name: 'COR Rio' }).click();
+    await expect(page.getByRole('dialog', { name: 'COR Rio' })).toBeVisible();
+    await page.goBack();
+    await expect(cards(page)).toHaveCount(3);
+    await page.getByRole('navigation', { name: 'Assuntos relacionados' }).getByRole('link', { name: 'Como me locomover' }).click();
+    await expect(page).toHaveURL('/categorias/conhecer-e-monitorar-sua-regiao/como-me-locomover');
+    await expect(page.locator('.search')).toBeHidden();
+    await expect(page.locator('#found-subjects')).toBeHidden();
+    await expect(page.getByText('Ferramentas relacionadas')).toBeHidden();
+    await expect(page.locator('#results-title')).toHaveText('Como me locomover');
+    await page.goBack();
+    await expect(page.getByRole('searchbox')).toHaveValue('transporte');
+    await expect(cards(page)).toHaveCount(3);
+    await page.goBack();
+    await expect(page).toHaveURL('/');
+    await expect(page.locator('#results')).toBeHidden();
+    await expect(page.getByRole('searchbox')).toHaveValue('');
+    expect(await page.evaluate(() => document.body.dataset.samePage)).toBe('yes');
+  });
+
+  test('a search has the same filters, and an address that brings it back', async ({ page }) => {
+    await page.goto('/busca?q=gastos');
+    const others = page.getByLabel('Incluir as que não estão ativas');
+    const total = page.locator('#total');
+    await expect(total).toHaveText('12');
+    await expect(others).toBeChecked(); // a search looks everywhere
+    const order = await page.locator('#results > :visible').evaluateAll(parts => parts.map(part => part.id || part.className));
+    expect(order.slice(0, 5)).toEqual(['results-header', 'found-subjects', 'filters', 'found-projects', 'cards']);
+    await expect(page.getByRole('button', { name: 'Remover filtros' })).toBeHidden();
+    await others.uncheck();
+    await expect(total).toHaveText('8');
+    await expect(page).toHaveURL('/busca?q=gastos&inativas=0');
+    await page.reload();
+    await expect(total).toHaveText('8');
+    await page.getByRole('button', { name: 'Remover filtros' }).click();
+    await expect(total).toHaveText('12');
+    await expect(page).toHaveURL('/busca?q=gastos');
+    await searchFor(page, 'eleições');
+    await expect(cards(page)).toHaveCount(12);
+    await page.getByRole('button', { name: 'Mostrar mais' }).click();
+    await expect(cards(page)).toHaveCount(Number(await total.textContent()));
+
+    // Opening a category from the results leaves nothing of the search behind.
+    await page.getByRole('link', { name: 'Escolher em quem votar' }).click();
+    await expect(page.locator('#results-title')).toHaveText('Tudo desta categoria');
+    await expect(total).toHaveText('5');
+    await expect(others).not.toBeChecked();
+  });
+
+  test('a search explains what it understood, and odd ones break nothing', async ({ page }) => {
+    const problems: string[] = [];
+    page.on('pageerror', error => problems.push(error.message));
+    await page.goto('/');
+    const note = page.locator('#note');
+    await searchFor(page, 'tranporte');
+    await expect(page.locator('#results-title')).toHaveText('Resultados para “transporte”');
+    await expect(note).toHaveText('Você escreveu “tranporte”.');
+    await searchFor(page, 'dengue Londrina');
+    await expect(note).toContainText('todas as palavras');
+    await searchFor(page, 'gay');
+    await expect(cards(page)).toHaveCount(2); // both inactive
+    await expect(note).toBeHidden();
+    for (const words of ['<img src=qqq onerror=zzz()>', '%', 'x'.repeat(200)]) {
+      await searchFor(page, words);
+      await expect(note).toContainText('Nenhuma ferramenta encontrada');
+      await expect(page.getByText('Ferramentas relacionadas')).toBeHidden();
+      await expect(page.locator('#results-title img')).toHaveCount(0);
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), words).toBe(true);
+    }
+    await searchFor(page, '   ');
+    await expect(page).toHaveURL('/');
+    await expect(page.locator('#results')).toBeHidden();
+    await page.goto('/busca');
+    await expect(page.locator('.category:visible')).toHaveCount(8);
+    await expect(page.locator('#results')).toBeHidden();
+    expect(problems).toEqual([]);
+  });
+
+  test('Google is told to ignore searches', async ({ request }) => {
+    expect((await request.get('/busca?q=dengue')).headers()['x-robots-tag']).toBe('noindex');
+    expect((await request.get('/')).headers()['x-robots-tag']).toBeUndefined();
   });
 
   test('the title starts at any word and keeps changing, also with less motion', async ({ page }) => {
@@ -273,19 +400,14 @@ test.describe('open to the public', () => {
     };
     const order = (page: Page) => page.locator('.card').evaluateAll(all => all.map(card => ({ status: (card as HTMLElement).dataset.status!, places: (card as HTMLElement).dataset.places! })));
     const far = await open({});
-    await expect(far.locator('#near')).toBeHidden();
 
     const near = await open({ 'x-vercel-ip-country': 'BR', 'x-vercel-ip-country-region': 'PA', 'x-vercel-ip-city': 'Bel%C3%A9m' });
-    await expect(near.locator('#near')).toContainText('Pará');
     await expect(near.locator('.card:visible').first()).toHaveAttribute('data-places', /state:Pará/);
     const cards = await order(near);
     const statuses = ['active', 'outdated', 'unverified', 'inactive'];
     expect(cards.map(card => statuses.indexOf(card.status))).toEqual(cards.map(card => statuses.indexOf(card.status)).sort());
     expect(cards).toHaveLength((await order(far)).length);
-
-    // Nothing to announce when no project of the list is from there.
-    await near.getByLabel('Lugar').selectOption('br');
-    await expect(near.locator('#near')).toBeHidden();
+    await expect(near.getByText('perto de você')).toHaveCount(0); // the order is not announced
   });
 
   test('a location is never kept for another visitor', async ({ request }) => {

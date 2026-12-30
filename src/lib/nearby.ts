@@ -5,7 +5,7 @@ export interface Location {
   state: string;
 }
 
-const STATES: Record<string, string> = {
+export const STATES: Record<string, string> = {
   AC: 'Acre', AL: 'Alagoas', AP: 'Amapá', AM: 'Amazonas', BA: 'Bahia', CE: 'Ceará', DF: 'Distrito Federal', ES: 'Espírito Santo',
   GO: 'Goiás', MA: 'Maranhão', MT: 'Mato Grosso', MS: 'Mato Grosso do Sul', MG: 'Minas Gerais', PA: 'Pará', PB: 'Paraíba',
   PR: 'Paraná', PE: 'Pernambuco', PI: 'Piauí', RJ: 'Rio de Janeiro', RN: 'Rio Grande do Norte', RS: 'Rio Grande do Sul',
@@ -23,12 +23,13 @@ export function locate(headers: Headers): Location | null {
   return { city, state };
 }
 
-const plain = (name: string) => name.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
+export const plain = (name: string) => name.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
 
-/** 0 for the same city, 1 for the same state, 2 for the whole country and 3 for other places. */
+/** 0 for the same city, 1 for the whole of the same state, 2 for the whole country and 3 for other places, such as another city of the state. */
 export function nearness(places: string[], here: Location): number {
   const has = (kind: string, name: string) => name !== '' && places.some(place => plain(place) === plain(`${kind}:${name}`));
   if (has('city', here.city)) return 0;
-  if (has('state', here.state)) return 1;
+  const isLocal = places.some(place => place.startsWith('city:')); // its state is listed too, only for the filter
+  if (!isLocal && has('state', here.state)) return 1;
   return places.includes('br') ? 2 : 3;
 }

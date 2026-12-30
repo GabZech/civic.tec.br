@@ -1,0 +1,7 @@
+---
+// The home page with the results of a search, so that a link to it and a reload find them again.
+import Home from '../components/Home.astro';
+
+Astro.response.headers.set('x-robots-tag', 'noindex'); // endless addresses, all with the same projects
+---
+<Home searching />

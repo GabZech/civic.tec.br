@@ -281,10 +281,35 @@ h1 {
 .check:has(:disabled) { opacity: 0.5; }
 .check input { width: 16px; height: 16px; margin: 0; }
 
-.results-header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 12px; padding-top: 16px; border-top: 1px solid var(--line); }
-.results-header .count { margin-left: auto; font-size: 22px; }
+.results-header { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; justify-items: start; gap: 0 12px; padding-top: 16px; border-top: 1px solid var(--line); }
+.results-header .count { font-size: 22px; }
 #more { justify-self: center; }
-.near { margin: -8px 0 0; color: #4a5478; font-size: 14px; }
+.note { grid-column: 1 / -1; margin: 0; color: #4a5478; font-size: 15px; line-height: 1.45; }
+
+/* A search: the title comes first, right below the field */
+.searching .results-header { padding-top: 4px; border-top: 0; }
+.search { scroll-margin-top: 12px; }
+#results-title { overflow-wrap: anywhere; }
+.found-subjects { display: grid; gap: 8px; }
+.label { margin: 0; color: #4a5478; font-size: 14px; }
+#found-projects { margin-bottom: -8px; } /* as close to its list as the subjects are to theirs */
+.found-subjects ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+
+.found-subjects a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 2px solid var(--outline);
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.found-subjects a::before { content: ""; flex: none; width: 10px; height: 10px; border-radius: 2px; background: var(--category); }
+.found-subjects a:hover { background: #eef3ff; }
 
 .back {
   display: inline-flex;
@@ -533,6 +558,7 @@ html:has(dialog[open]) { overflow: hidden; background: #466d92; } /* the dimmed 
   .subcategory .hint { display: none; } /* so the results show without scrolling */
   .subcategory .count { font-size: 14px; }
   #results { gap: 10px; }
+  #found-projects { margin-bottom: -2px; }
   .filters { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 8px; }
   .check { grid-column: 1 / -1; justify-self: start; min-height: 40px; }
   .results-header { padding-top: 10px; }

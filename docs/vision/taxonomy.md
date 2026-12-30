@@ -17,7 +17,7 @@ Os exemplos ilustram a categoria e não garantem que o projeto entre no mapa.
 
 ## Subcategorias
 
-Cada categoria se divide em assuntos, que respondem à pergunta feita ao abri-la, como "O que você quer saber?". Um projeto pode estar em vários assuntos das suas categorias, ou em nenhum.
+Cada categoria se divide em assuntos, que respondem à pergunta feita ao abri-la, como "O que você quer acompanhar?". Um projeto pode estar em vários assuntos das suas categorias, ou em nenhum. Cada assunto também tem palavras de busca, que não aparecem no site e precisam valer para todos os seus projetos: "transporte", por exemplo, leva a "Como me locomover".
 
 - **Acompanhar política e governo:** O que os políticos fazem; Para onde vai o dinheiro; O que muda nas leis; O que acontece na minha cidade; Como andam saúde, educação e ambiente; Investigar por conta própria.
 - **Participar de decisões:** Opinar sobre leis e planos do governo; Decidir como gastar o dinheiro público; Apoiar ou criar uma campanha; Ouvir a minha comunidade.
