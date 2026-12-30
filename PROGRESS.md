@@ -10,6 +10,13 @@
 - "transporte" precisa trazer os projetos de "Como me locomover": cada assunto ganha palavras de busca que não aparecem na tela.
 - Ordem: primeiro quem tem a busca no nome, depois a situação, depois a relevância.
 
+**Pedidos depois da prévia, no mesmo PR:**
+
+- Listas só com ferramentas ativas por padrão, com a opção "Incluir as que não estão ativas" (`?inativas=1`): feito
+- "Remover filtros" abaixo do título da lista, e sem o aviso sobre a localização: feito
+- Ferramenta de outra cidade do mesmo estado vem depois das nacionais: feito
+- Uma pergunta própria para cada categoria: falta aprovar a lista de perguntas, antes de mudar o código
+
 **Fica como está:** o banco, os textos dos projetos, as telas de categoria (sem campo de busca) e as ferramentas externas.
 
 ## Etapas
@@ -20,4 +27,4 @@
 
 ## Próximo passo
 
-Aprovação da prévia da tela, com e sem resultados. Depois, a etapa 2.
+Aprovação da lista de perguntas e da prévia da busca. Depois, a etapa 2.
