@@ -1,5 +1,5 @@
 // Opens categories, filters and projects on the home page. The address always says what is open:
-// /categorias/<category>/<subcategory>?lugar=…&formato=…&quem=…&ativos=1&mostrar=24, or /ferramentas/<slug> over the list.
+// /categorias/<category>/<subcategory>?lugar=…&formato=…&quem=…&inativas=1&mostrar=24, or /ferramentas/<slug> over the list.
 import { statusName } from '../data/categories.ts';
 import { nearness, type Location } from '../lib/nearby.ts';
 import { pageTitle, WHOLE_CATEGORY } from '../lib/titles.ts';
@@ -14,7 +14,7 @@ const categories = findAll<HTMLAnchorElement>('.category');
 const subcategories = findAll<HTMLAnchorElement>('.subcategory');
 const selects = findAll<HTMLSelectElement>('.filters select');
 const [placeSelect] = selects;
-const activeOnly = find<HTMLInputElement>('#active-only');
+const withInactive = find<HTMLInputElement>('#with-inactive');
 const clearButton = find('#clear');
 const moreButton = find('#more');
 const resultsTitle = find('#results-title');
@@ -37,10 +37,12 @@ const isProject = (path: string) => path.startsWith('/ferramentas/');
 
 /** Whether a card fits the subcategory and every filter in use, leaving one filter out if asked. */
 const matches = (card: HTMLElement, except?: HTMLSelectElement) =>
+  matchesAnyStatus(card, except) && (withInactive.checked || isActive(card));
+
+const matchesAnyStatus = (card: HTMLElement, except?: HTMLSelectElement) =>
   list(card, 'categories').includes(category!.dataset.category!)
   && (!subcategory || list(card, 'subcategories').includes(subcategory.dataset.subcategory!))
-  && selects.every(select => select === except || !select.value || valuesOf(card, select).includes(select.value))
-  && (!activeOnly.checked || isActive(card));
+  && selects.every(select => select === except || !select.value || valuesOf(card, select).includes(select.value));
 
 function placeOptions(found: Set<string>) {
   const groups = PLACE_KINDS.flatMap(([kind, label]) => {
@@ -67,54 +69,45 @@ function fillOptions(select: HTMLSelectElement) {
 
 function resetFilters() {
   for (const select of selects) select.value = '';
-  activeOnly.checked = false;
+  withInactive.checked = false;
 }
 
-/** The subcategory wins over the filters: those that would leave the list empty go back to "Todos". */
-function useFilters(wanted: string[], active: boolean) {
+/** The subcategory wins over the filters: those that would leave the list empty go back to "Todos", and without an active project it shows the others. */
+function useFilters(wanted: string[], inactive: boolean) {
   resetFilters();
+  withInactive.checked = inactive || !cards.some(card => matches(card));
   selects.forEach((select, index) => {
     fillOptions(select);
-    select.value = wanted[index]!;
+    select.value = wanted[index] ?? '';
     if (select.selectedIndex < 0) select.value = '';
   });
-  activeOnly.checked = active && cards.some(card => matches(card) && isActive(card));
 }
 
 function draw() {
   const found = cards.filter(card => matches(card));
   selects.forEach(fillOptions);
-  activeOnly.disabled = !found.some(isActive);
+  const either = cards.filter(card => matchesAnyStatus(card));
+  withInactive.disabled = !either.some(isActive) || either.every(isActive); // it would empty the list, or change nothing
   for (const card of cards) card.hidden = true;
   for (const card of found.slice(0, limit)) card.hidden = false;
   for (const link of subcategories) {
     if (link === subcategory) link.setAttribute('aria-current', 'true');
     else link.removeAttribute('aria-current');
+    link.querySelector('.count')!.firstChild!.textContent = String(cards.filter(card =>
+      list(card, 'subcategories').includes(link.dataset.subcategory!) && (withInactive.checked || isActive(card))).length);
   }
   resultsTitle.textContent = nameOf(subcategory) ?? WHOLE_CATEGORY;
   find('#total').textContent = String(found.length);
-  clearButton.hidden = !subcategory && !activeOnly.checked && selects.every(select => !select.value);
+  clearButton.hidden = !subcategory && !withInactive.checked && selects.every(select => !select.value);
   moreButton.hidden = found.length <= limit;
-  showNearby(found[0]);
-}
-
-let here: Location | null = null;
-const placesOf = (card: HTMLElement) => list(card, 'places');
-
-/** Says why a project from the visitor's city or state opens the list. */
-function showNearby(first?: HTMLElement) {
-  const distance = here && first && !placeSelect!.value ? nearness(placesOf(first), here) : 3;
-  const line = find('#near');
-  line.hidden = distance > 1;
-  if (!line.hidden) line.textContent = `Primeiro, as ferramentas perto de você: ${distance === 0 ? here!.city : here!.state}, segundo a sua conexão.`;
 }
 
 /** Brings the nearest projects to the front of each status. Without a location, the order stays as it came. */
 async function sortByNearness() {
-  here = await fetch('/perto.json').then(answer => answer.ok ? answer.json() as Promise<Location | null> : null).catch(() => null);
+  const here = await fetch('/perto.json').then(answer => answer.ok ? answer.json() as Promise<Location | null> : null).catch(() => null);
   if (!here) return;
   const statuses = Object.keys(statusName);
-  const rank = new Map(cards.map(card => [card, statuses.indexOf(card.dataset.status!) * 10 + nearness(placesOf(card), here!)]));
+  const rank = new Map(cards.map(card => [card, statuses.indexOf(card.dataset.status!) * 10 + nearness(list(card, 'places'), here)]));
   cards.sort((a, b) => rank.get(a)! - rank.get(b)!);
   find('.cards').append(...cards);
   if (category) draw();
@@ -126,7 +119,7 @@ const setTitle = () => { document.title = pageTitle(nameOf(category), nameOf(sub
 function saveToAddress() {
   const state = new URLSearchParams();
   for (const select of selects) if (select.value) state.set(select.name, select.value);
-  if (activeOnly.checked) state.set(activeOnly.name, '1');
+  if (withInactive.checked) state.set(withInactive.name, '1');
   if (limit > PAGE_SIZE) state.set('mostrar', String(limit));
   const search = state.toString().replaceAll('%3A', ':');
   listAddress = (subcategory ?? category!).pathname + (search && `?${search}`);
@@ -177,12 +170,13 @@ function drawFromAddress() {
     const chosen = subcategory;
     subcategory = undefined;
     resetFilters();
+    withInactive.checked = true; // so that a filter only the others need is there when they are included
     for (const select of selects) {
       fillOptions(select);
       select.parentElement!.hidden = select.options.length < 3; // it would not narrow anything
     }
     subcategory = chosen;
-    useFilters(selects.map(select => state.get(select.name) ?? ''), state.get(activeOnly.name) === '1');
+    useFilters(selects.map(select => state.get(select.name) ?? ''), state.get(withInactive.name) === '1');
     limit = Math.max(PAGE_SIZE, Number(state.get('mostrar')) || 0);
     draw();
     find('.filters').hidden = false;
@@ -263,18 +257,18 @@ onPlainClick(find<HTMLAnchorElement>('.back'), closeCategory);
 for (const link of subcategories) {
   onPlainClick(link, () => {
     const wanted = selects.map(select => select.value);
-    const active = activeOnly.checked;
+    const inactive = withInactive.checked;
     subcategory = link === subcategory ? undefined : link; // the chosen one leads back to the whole category
-    useFilters(wanted, active);
+    useFilters(wanted, inactive);
     update();
   });
 }
 for (const link of findAll<HTMLAnchorElement>('.card a')) onPlainClick(link, () => goTo(link.pathname));
-for (const control of [...selects, activeOnly]) control.addEventListener('change', update);
+for (const control of [...selects, withInactive]) control.addEventListener('change', update);
 
 clearButton.addEventListener('click', () => {
   subcategory = undefined;
-  resetFilters();
+  useFilters([], false);
   update();
   resultsTitle.focus(); // the button is gone
 });

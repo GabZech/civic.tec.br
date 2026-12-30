@@ -1,6 +1,6 @@
 ---
 import { categories, formatName, makerName, statusName, type Category, type Subcategory } from '../data/categories.ts';
-import { listProjects } from '../db/projects.ts';
+import { listProjects, type Project } from '../db/projects.ts';
 import Page from '../layouts/Page.astro';
 import { categoryPath, slugOf } from '../lib/addresses.ts';
 import { pageTitle, WHOLE_CATEGORY } from '../lib/titles.ts';
@@ -22,10 +22,12 @@ const verbs = [...categories].sort((a, b) => Number(b.verb === 'participar') - N
 const order = Object.keys(statusName);
 // scripts/explore.ts then brings those near the visitor to the front of each status.
 const projects = (await listProjects()).sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status) || a.name.localeCompare(b.name, 'pt-BR'));
-const count = (subcategory: Subcategory) => projects.filter(project => project.subcategories.includes(subcategory.id)).length;
-const shown = new Set(projects.filter(project => open
+const inside = (subcategory: Subcategory) => projects.filter(project => project.subcategories.includes(subcategory.id));
+/** Only the ones that work, until the visitor asks for the others or when there are only others. scripts/explore.ts does the same. */
+const listed = (found: Project[]) => found.some(({ status }) => status === 'active') ? found.filter(({ status }) => status === 'active') : found;
+const shown = new Set(listed(projects.filter(project => open
   && [project.category, project.second_category].includes(open.id)
-  && (!chosen || project.subcategories.includes(chosen.id))));
+  && (!chosen || project.subcategories.includes(chosen.id)))));
 
 const filters = [
   { id: 'place', name: 'lugar', label: 'Lugar', options: {} }, // the places depend on the projects
@@ -53,11 +55,11 @@ const filters = [
         <h2 class="question" id={`question-${category.id}`}>{category.question}</h2>
         <ul>
           {/* One without projects would be a dead end. */}
-          {category.subcategories.filter(count).map(subcategory => (
+          {category.subcategories.filter(subcategory => inside(subcategory).length).map(subcategory => (
             <li>
               <a class="subcategory" href={`${categoryPath(category)}/${slugOf(subcategory.name)}`} data-subcategory={subcategory.id} aria-current={subcategory === chosen ? 'true' : undefined}>
                 <span><strong>{subcategory.name}</strong><span class="hint">{subcategory.hint}</span></span>
-                <span class="count">{count(subcategory)}<span class="unseen"> ferramentas</span></span>
+                <span class="count">{listed(inside(subcategory)).length}<span class="unseen"> ferramentas</span></span>
               </a>
             </li>
           ))}
@@ -77,14 +79,13 @@ const filters = [
             {Object.entries(options).map(([value, text]) => <option value={value}>{text}</option>)}
           </select></label>
         ))}
-        <label class="check"><input type="checkbox" id="active-only" name="ativos" autocomplete="off"> Só ferramentas ativas</label>
+        <label class="check"><input type="checkbox" id="with-inactive" name="inativas" autocomplete="off"> Incluir as que não estão ativas</label>
       </div>
       <div class="results-header">
         <h2 id="results-title" tabindex="-1">{chosen?.name ?? WHOLE_CATEGORY}</h2>
-        <button type="button" class="link" id="clear" hidden>Remover filtros</button>
         <span class="count" role="status"><span id="total">{shown.size}</span><span class="unseen"> ferramentas</span></span>
+        <button type="button" class="link" id="clear" hidden>Remover filtros</button>
       </div>
-      <p class="near" id="near" hidden></p>
       <ul class="cards">{projects.map(project => <ProjectCard project={project} hidden={!shown.has(project)} />)}</ul>
       <button type="button" class="button" id="more" hidden>Mostrar mais</button>
     </section>

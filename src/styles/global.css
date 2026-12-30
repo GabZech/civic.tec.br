@@ -281,10 +281,9 @@ h1 {
 .check:has(:disabled) { opacity: 0.5; }
 .check input { width: 16px; height: 16px; margin: 0; }
 
-.results-header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 12px; padding-top: 16px; border-top: 1px solid var(--line); }
-.results-header .count { margin-left: auto; font-size: 22px; }
+.results-header { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; justify-items: start; gap: 0 12px; padding-top: 16px; border-top: 1px solid var(--line); }
+.results-header .count { font-size: 22px; }
 #more { justify-self: center; }
-.near { margin: -8px 0 0; color: #4a5478; font-size: 14px; }
 
 .back {
   display: inline-flex;

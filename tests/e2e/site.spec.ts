@@ -48,17 +48,19 @@ test.describe('open to the public', () => {
       'Quem são os candidatos', 'Que candidato pensa como eu', 'Quem financia cada candidato',
       'O que já fez quem tenta se reeleger', 'Como funciona a eleição',
     ]);
-    await expect(page.locator('#total')).toHaveText('9');
-    await expect(cards(page)).toHaveCount(9);
+    await expect(page.locator('#total')).toHaveText('5');
+    await expect(cards(page)).toHaveCount(5);
     await expect(page.getByRole('button', { name: 'Mostrar mais' })).toBeHidden();
     await expect(page.getByRole('button', { name: 'Remover filtros' })).toBeHidden();
 
     await page.getByRole('link', { name: 'Que candidato pensa como eu' }).click();
+    await expect(page.locator('.card:visible h3')).toHaveText(['Politicando']);
+    await page.getByLabel('Incluir as que não estão ativas').check();
     // Active, then outdated, then inactive.
     await expect(page.locator('.card:visible h3')).toHaveText(['Politicando', 'MeRepresenta', 'TemMeuVoto']);
     await expect(page.locator('.subcategory[aria-current]')).toContainText('Que candidato pensa como eu');
     await page.getByRole('button', { name: 'Remover filtros' }).click();
-    await expect(page.locator('#total')).toHaveText('9');
+    await expect(page.locator('#total')).toHaveText('5');
     await page.goBack();
     await expect(page.locator('.category:visible')).toHaveCount(8);
     await expect(cards(page)).toHaveCount(0);
@@ -85,7 +87,8 @@ test.describe('open to the public', () => {
   });
 
   test('a long list shows twelve projects at a time', async ({ page }) => {
-    await page.goto('/categorias/conhecer-e-monitorar-sua-regiao');
+    await page.goto('/categorias/conhecer-e-monitorar-sua-regiao?inativas=1');
+    await expect(page.locator('#total')).toHaveText('26');
     const total = Number(await page.locator('#total').textContent());
     expect(total).toBeGreaterThan(24);
     await expect(cards(page)).toHaveCount(12);
@@ -115,15 +118,39 @@ test.describe('open to the public', () => {
     await page.getByRole('button', { name: 'Remover filtros' }).click();
     await expect(total).toHaveText(all!);
     await expect(page).toHaveURL('/categorias/entender-direitos-e-buscar-ajuda');
-    await page.getByLabel('Só ferramentas ativas').check();
-    await expect(page.locator('.card:visible .chips .inactive, .card:visible .chips .unverified')).toHaveCount(0);
-    expect(Number(await total.textContent())).toBeLessThan(Number(all));
+    await page.getByLabel('Incluir as que não estão ativas').check();
+    expect(Number(await total.textContent())).toBeGreaterThan(Number(all));
     await page.getByLabel('Quem fez').selectOption('Poder público');
-    await expect(page).toHaveURL('/categorias/entender-direitos-e-buscar-ajuda?quem=government&ativos=1');
+    await expect(page).toHaveURL('/categorias/entender-direitos-e-buscar-ajuda?quem=government&inativas=1');
+  });
+
+  test('only active projects are listed until the visitor asks for the others', async ({ page }) => {
+    await page.goto('/categorias/entender-direitos-e-buscar-ajuda');
+    const others = page.getByLabel('Incluir as que não estão ativas');
+    const count = page.locator('.subcategory', { hasText: 'Saber quais são os meus direitos' }).locator('.count');
+    await expect(others).not.toBeChecked();
+    await expect(page.locator('#total')).toHaveText('10');
+    await expect(page.locator('.card:visible .chips li:last-child')).toHaveText(Array(10).fill('Ativa'));
+    await expect(count).toHaveText('1 ferramentas');
+    await others.check();
+    await expect(page.locator('#total')).toHaveText('17');
+    await expect(count).toHaveText('5 ferramentas');
+    await page.reload();
+    await expect(others).toBeChecked();
+    await expect(page.locator('#total')).toHaveText('17');
+
+    // The button that undoes it stays under the title of the list.
+    const box = async (selector: string) => (await page.locator(selector).boundingBox())!;
+    const [title, button] = [await box('#results-title'), await box('#clear')];
+    expect(button.y).toBeGreaterThanOrEqual(title.y + title.height - 1);
+    expect(Math.abs(button.x - title.x)).toBeLessThan(2);
+    await page.locator('#clear').click();
+    await expect(others).not.toBeChecked();
+    await expect(page.locator('#total')).toHaveText('10');
   });
 
   test('a project opens over the list, with an address of its own', async ({ page }) => {
-    const list = '/categorias/escolher-em-quem-votar/que-candidato-pensa-como-eu';
+    const list = '/categorias/escolher-em-quem-votar/que-candidato-pensa-como-eu?inativas=1';
     await page.goto(list);
     const panel = page.locator('#project');
     const open = async () => {
@@ -273,19 +300,14 @@ test.describe('open to the public', () => {
     };
     const order = (page: Page) => page.locator('.card').evaluateAll(all => all.map(card => ({ status: (card as HTMLElement).dataset.status!, places: (card as HTMLElement).dataset.places! })));
     const far = await open({});
-    await expect(far.locator('#near')).toBeHidden();
 
     const near = await open({ 'x-vercel-ip-country': 'BR', 'x-vercel-ip-country-region': 'PA', 'x-vercel-ip-city': 'Bel%C3%A9m' });
-    await expect(near.locator('#near')).toContainText('Pará');
     await expect(near.locator('.card:visible').first()).toHaveAttribute('data-places', /state:Pará/);
     const cards = await order(near);
     const statuses = ['active', 'outdated', 'unverified', 'inactive'];
     expect(cards.map(card => statuses.indexOf(card.status))).toEqual(cards.map(card => statuses.indexOf(card.status)).sort());
     expect(cards).toHaveLength((await order(far)).length);
-
-    // Nothing to announce when no project of the list is from there.
-    await near.getByLabel('Lugar').selectOption('br');
-    await expect(near.locator('#near')).toBeHidden();
+    await expect(near.getByText('perto de você')).toHaveCount(0); // the order is not announced
   });
 
   test('a location is never kept for another visitor', async ({ request }) => {
