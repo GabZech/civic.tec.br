@@ -263,6 +263,7 @@ test.describe('open to the public', () => {
     await expect(page).toHaveURL('/categorias/conhecer-e-monitorar-sua-regiao/como-me-locomover');
     await expect(page.locator('.search')).toBeHidden();
     await expect(page.locator('#found-subjects')).toBeHidden();
+    await expect(page.getByText('Ferramentas relacionadas')).toBeHidden();
     await expect(page.locator('#results-title')).toHaveText('Como me locomover');
     await page.goBack();
     await expect(page.getByRole('searchbox')).toHaveValue('transporte');
@@ -280,8 +281,8 @@ test.describe('open to the public', () => {
     const total = page.locator('#total');
     await expect(total).toHaveText('12');
     await expect(others).toBeChecked(); // a search looks everywhere
-    const order = await page.locator('#results > :visible').evaluateAll(parts => parts.map(part => part.className));
-    expect(order.slice(0, 4)).toEqual(['results-header', 'found-subjects', 'filters', 'cards']);
+    const order = await page.locator('#results > :visible').evaluateAll(parts => parts.map(part => part.id || part.className));
+    expect(order.slice(0, 5)).toEqual(['results-header', 'found-subjects', 'filters', 'found-projects', 'cards']);
     await expect(page.getByRole('button', { name: 'Remover filtros' })).toBeHidden();
     await others.uncheck();
     await expect(total).toHaveText('8');
@@ -319,6 +320,7 @@ test.describe('open to the public', () => {
     for (const words of ['<img src=qqq onerror=zzz()>', '%', 'x'.repeat(200)]) {
       await searchFor(page, words);
       await expect(note).toContainText('Nenhuma ferramenta encontrada');
+      await expect(page.getByText('Ferramentas relacionadas')).toBeHidden();
       await expect(page.locator('#results-title img')).toHaveCount(0);
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), words).toBe(true);
     }

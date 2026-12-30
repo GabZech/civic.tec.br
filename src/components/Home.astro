@@ -76,7 +76,7 @@ const filters = [
     <section id="results" aria-labelledby="results-title" hidden={!open}>
       <p class="note" id="note" hidden></p>
       <nav class="found-subjects" id="found-subjects" aria-label="Assuntos relacionados" hidden>
-        <p>Assuntos relacionados</p>
+        <p class="label">Assuntos relacionados</p>
         <ul></ul>
       </nav>
       {/* Hidden until the script that makes them work has run */}
@@ -94,6 +94,7 @@ const filters = [
         <span class="count" role="status"><span id="total">{shown.size}</span><span class="unseen"> ferramentas</span></span>
         <button type="button" class="link" id="clear" hidden>Remover filtros</button>
       </div>
+      <p class="label" id="found-projects" hidden>Ferramentas relacionadas</p>
       <ul class="cards">{projects.map(project => <ProjectCard project={project} hidden={!shown.has(project)} />)}</ul>
       <button type="button" class="button" id="more" hidden>Mostrar mais</button>
     </section>

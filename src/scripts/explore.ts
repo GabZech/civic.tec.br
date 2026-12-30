@@ -161,6 +161,7 @@ function drawFound() {
   });
   find('#found-subjects ul').replaceChildren(...links);
   find('#found-subjects').hidden = !links.length;
+  find('#found-projects').hidden = !found?.projects.length;
 
   results.classList.toggle('searching', Boolean(query));
   // Moved instead of only shown elsewhere, so that the keyboard and screen readers follow the same order.
