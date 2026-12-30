@@ -1,6 +1,6 @@
 # Épicos
 
-As grandes partes do projeto, na ordem em que devem ser construídas. O MVP tem os cinco primeiros; os dois últimos ficam para depois.
+As grandes partes do projeto, na ordem em que devem ser construídas. O MVP tem os seis primeiros; os dois últimos ficam para depois.
 
 **O MVP cumpre uma promessa:** alguém chega ao mapa, sozinho ou por meio de um agente de IA, encontra um projeto ativo que lhe interessa e vai usá-lo.
 
@@ -23,8 +23,8 @@ As grandes partes do projeto, na ordem em que devem ser construídas. O MVP tem 
 
 - **Capacidade:** descobrir projetos navegando ou buscando, e entender cada um antes de usá-lo.
 - **Pronto quando:** uma pessoa sem conhecimento técnico chega a um projeto que lhe interessa, sabe se ele está ativo e segue para usá-lo.
-- **Inclui:** navegação por categoria, filtros e busca; a página de cada projeto, com o que faz, quem está por trás, a situação e o último sinal de atividade; ativos antes dos inativos; presença no Google em buscas como "civic tech" e "mapa civic tech"; medição do uso, conforme as [métricas](metrics.md).
-- **Não inclui:** conta, favoritos e destaque por qualidade.
+- **Inclui:** navegação por categoria, filtros e busca; a página de cada projeto, com o que faz, quem está por trás, a situação e o último sinal de atividade; ativos antes dos inativos.
+- **Não inclui:** conta, favoritos e destaque por qualidade; a presença no Google e a medição do uso (épico 6).
 - **Depende de:** épico 1.
 - **Jornadas:** [1](journeys.md#1-descobrir-um-projeto-por-acaso), [2](journeys.md#2-procurar-projetos-sobre-um-tema) e [3](journeys.md#3-ver-o-que-já-existe-antes-de-construir).
 - **Persona:** [cidadão](personas.md#cidadão) e [criador](personas.md#criador), igualmente.
@@ -64,7 +64,18 @@ As grandes partes do projeto, na ordem em que devem ser construídas. O MVP tem 
 - **Persona:** [quem mantém o mapa](personas.md#quem-mantém-o-mapa).
 - **Quando:** MVP.
 
-## 6. Destacar projetos bem feitos
+## 6. Aparecer no Google e medir o uso
+
+- **Capacidade:** o mapa é encontrado por quem busca na internet, e quem o mantém sabe se ele está sendo útil.
+- **Pronto quando:** o site aparece no Google em buscas como "civic tech" e "mapa civic tech", e as medidas de sucesso são registradas desde o dia do lançamento.
+- **Inclui:** presença no Google, na página inicial e nas páginas de projetos; medição do uso, conforme as [métricas](metrics.md).
+- **Não inclui:** rastreamento invasivo de quem visita.
+- **Depende de:** épicos 2 e 4.
+- **Jornadas:** [2](journeys.md#2-procurar-projetos-sobre-um-tema) e [3](journeys.md#3-ver-o-que-já-existe-antes-de-construir).
+- **Persona:** [cidadão](personas.md#cidadão), [criador](personas.md#criador) e [quem mantém o mapa](personas.md#quem-mantém-o-mapa).
+- **Quando:** MVP.
+
+## 7. Destacar projetos bem feitos
 
 - **Capacidade:** ajudar as pessoas a notar projetos de qualidade e com manutenção ativa.
 - **Pronto quando:** uma pessoa reconhece os projetos bem cuidados em uma categoria cheia e entende por que estão em destaque.
@@ -75,7 +86,7 @@ As grandes partes do projeto, na ordem em que devem ser construídas. O MVP tem 
 - **Persona:** [cidadão](personas.md#cidadão) e [criador](personas.md#criador).
 - **Quando:** depois do MVP.
 
-## 7. Notícias, eventos, vagas e financiamento
+## 8. Notícias, eventos, vagas e financiamento
 
 - **Capacidade:** acompanhar o que acontece na civic tech do Brasil, além dos projetos.
 - **Pronto quando:** uma pessoa encontra uma oportunidade ou notícia atual e segue para a fonte.

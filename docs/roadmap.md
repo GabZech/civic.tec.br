@@ -26,13 +26,14 @@ O problema, o público, os limites, as partes do projeto e o visual já estão d
 
 ### 🎯 Próximas funcionalidades
 
-O MVP tem cinco partes, nesta ordem, detalhadas nos [épicos](vision/epics.md):
+O MVP tem seis partes, nesta ordem, detalhadas nos [épicos](vision/epics.md):
 
 - [ ] **Abastecer o mapa:** reunir e publicar os projetos que já existem. Os 121 primeiros já estão no mapa; faltam a aprovação em lotes, a correção e a retirada
-- [ ] **Encontrar um projeto:** navegar, buscar e ver a página de cada um. Navegar e filtrar já funcionam; falta a busca, a presença no Google e a medição do uso
+- [ ] **Encontrar um projeto:** navegar, buscar e ver a página de cada um. Navegar e filtrar já funcionam; falta a busca
 - [ ] **Consultar por agentes de IA:** ler todas as informações do mapa
 - [ ] **Adicionar um projeto ou sugerir uma mudança:** sem criar uma conta
 - [ ] **Manter o mapa em dia:** busca e verificação semanais. O primeiro passo é definir o que é uma ferramenta e o que conta como uma
+- [ ] **Aparecer no Google e medir o uso:** ser encontrado por quem busca na internet e saber se o mapa está sendo útil, desde o dia do lançamento
 
 ### ⚠️ Questões em aberto
 
