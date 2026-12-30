@@ -2,7 +2,7 @@
 
 ## Onde estamos
 
-O site está no ar, fechado ao público, com 121 projetos conferidos em dezembro de 2026. Já dá para explorá-los por categoria e assunto, filtrar a lista e abrir cada projeto. A busca, o formulário e a área de aprovação ainda não foram feitos.
+O site está no ar, fechado ao público, com 121 projetos conferidos em dezembro de 2026. Já dá para explorá-los por categoria e assunto, buscar por palavras, filtrar a lista e abrir cada projeto. O formulário e a área de aprovação ainda não foram feitos.
 
 ### 🔭 Visão
 
@@ -29,7 +29,7 @@ O problema, o público, os limites, as partes do projeto e o visual já estão d
 O MVP tem seis partes, nesta ordem, detalhadas nos [épicos](vision/epics.md):
 
 - [x] **Abastecer o mapa:** reunir e publicar os projetos que já existem. Os 121 primeiros já estão no mapa
-- [ ] **Encontrar um projeto:** navegar, buscar e ver a página de cada um. Navegar e filtrar já funcionam; falta a busca
+- [x] **Encontrar um projeto:** navegar, filtrar, buscar e ver a página de cada um
 - [ ] **Receber, analisar e aprovar projetos e mudanças:** o caminho completo do que as pessoas enviam, sem criar uma conta, até a decisão, inclusive em lotes. Também cobre a correção e a retirada. O primeiro passo é definir o que é uma ferramenta e o que conta como uma
 - [ ] **Manter o mapa em dia:** busca semanal por projetos novos e verificação dos publicados
 - [ ] **Consultar por agentes de IA:** ler todas as informações do mapa
@@ -104,7 +104,7 @@ O que o épico 4 ainda precisa preparar ou provar:
 
 ### 📌 Adiado
 
-- **Pesquisa de projetos com IA:** encontrar projetos pelo significado do que a pessoa escreve, e não só pelas palavras exatas. O MVP já inclui uma busca simples. Retomar quando ela estiver no ar e as pesquisas reais mostrarem o que ela não encontra.
+- **Pesquisa de projetos com IA:** encontrar projetos pelo significado do que a pessoa escreve, e não só pelas palavras exatas. O MVP já inclui uma busca por palavras, com sinônimos escritos à mão. Retomar quando as pesquisas reais mostrarem o que ela não encontra.
 	- **Palavra ou lugar:** "São Paulo" deve trazer todos os projetos de São Paulo. A busca por palavras e os filtros resolvem isso melhor.
 	- **Ideia ou frase:** "projetos de proteção ambiental" deve trazer também os que falam de queimadas ou desmatamento sem usar essas palavras. A ideia inicial é representar cada projeto por embeddings (números que aproximam textos de sentido parecido) e comparar com a pesquisa.
 	- **Falta decidir:** como escolher entre as duas buscas ou combiná-las sempre; se basta listar os projetos encontrados ou se a IA também escreve uma resposta a partir deles (RAG); e como manter o custo baixo.

@@ -8,7 +8,8 @@ O civic.tec.br é um único programa ligado a um banco de dados, os dois em São
 | --- | --- | --- |
 | **Páginas** | Página inicial, uma lista por categoria e assunto e uma página por projeto, montadas no servidor para que o Google e os agentes leiam o conteúdo sem depender de JavaScript | `src/pages/`, `src/components/`, `src/layouts/`, `src/styles/` |
 | **Exploração** | Abre categorias, filtros e projetos sem sair da página inicial. O endereço sempre diz o que está aberto | `src/scripts/explore.ts` |
-| **Categorias** | Nomes, perguntas e assuntos. O banco guarda só os identificadores | `src/data/categories.ts` |
+| **Busca** | Encontra projetos por palavras, sinônimos e assuntos. Roda no navegador de quem visita, sobre os projetos que a página já traz, sem IA nem serviço externo. Os sinônimos gerais ficam no código da busca, e as palavras de cada assunto, junto das categorias | `src/lib/search.ts`, `src/data/categories.ts` |
+| **Categorias** | Nomes, perguntas, assuntos e as palavras de busca de cada um. O banco guarda só os identificadores | `src/data/categories.ts` |
 | **Dados para agentes** | Os mesmos projetos das páginas, em `/ferramentas.json` | `src/pages/ferramentas.json.ts` |
 | **Localização** | Estima a cidade e o estado de quem visita, em `/perto.json`, para mostrar antes os projetos próximos. Usa só o que a Vercel informa em cada acesso e não guarda nada, nem a cópia pronta | `src/pages/perto.json.ts`, `src/lib/nearby.ts` |
 | **Entrada** | Login com o GitHub. Só uma conta é aceita, a de quem mantém o mapa | `src/pages/entrar/`, `src/lib/` |
