@@ -41,6 +41,8 @@ Uma organização não entra sozinha: ela aparece como responsável pelos projet
 
 ### Casos que geram dúvida
 
+**O que decide é o propósito da ferramenta, e não onde ela funciona.** Um canal de mensagens, um perfil, um repositório de código e um site seguem as mesmas condições.
+
 - **Partidos e candidatos:** uma ferramenta feita para promover um partido ou um candidato não entra, porque o mapa não endossa nenhum. Uma ferramenta dedicada a uma causa entra, e também a que compara candidatos ou partidos.
 - **Vaquinhas e doações:** entram quando o foco é uma causa coletiva, e não necessidades pessoais. As que já estavam no mapa em dezembro de 2026 continuam.
 - **Notícias:** entra um site dedicado a um tema da vida pública, como o De Olho nos Ruralistas. Um jornal geral ou uma reportagem isolada não entra.
