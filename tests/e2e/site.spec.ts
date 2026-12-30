@@ -169,7 +169,7 @@ test.describe('open to the public', () => {
     await page.goto('/ferramentas/temmeuvoto');
     await expect(page.locator('.warning')).toContainText('A plataforma foi suspensa em 30 de setembro de 2026');
     await page.goto('/ferramentas/votenaweb');
-    await expect(page.locator('.warning')).toHaveText('A plataforma saiu do ar. No endereço dela funciona hoje um blog de notícias sem relação com a original. Última checagem: 28/12/2026.');
+    await expect(page.locator('.warning')).toHaveText('A plataforma saiu do ar. No endereço dela funciona hoje um blog de notícias sem relação com a original. (Última checagem: 28/12/2026)');
     await expect(page.getByRole('link', { name: 'Abrir o site' })).toHaveCount(0);
     await page.goto('/ferramentas/cidadera');
     await expect(page.locator('.chips')).toContainText('Inativa');

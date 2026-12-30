@@ -32,7 +32,7 @@ O MVP tem cinco partes, nesta ordem, detalhadas nos [épicos](vision/epics.md):
 - [ ] **Encontrar um projeto:** navegar, buscar e ver a página de cada um. Navegar e filtrar já funcionam; falta a busca, a presença no Google e a medição do uso
 - [ ] **Consultar por agentes de IA:** ler todas as informações do mapa
 - [ ] **Adicionar um projeto ou sugerir uma mudança:** sem criar uma conta
-- [ ] **Manter o mapa em dia:** busca e verificação semanais
+- [ ] **Manter o mapa em dia:** busca e verificação semanais. O primeiro passo é definir o que é uma ferramenta e o que conta como uma
 
 ### ⚠️ Questões em aberto
 

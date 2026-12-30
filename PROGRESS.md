@@ -25,4 +25,4 @@ Tipos de mudança: comportamento, dados, sistema externo.
 1. Checagem dos 133, contestação e migrações `010` a `012`: feitas. Ficaram 121
 2. Decidido em 30/12/2026: só ferramentas digitais para o público, inclusive sites para ler e manuais; sem organizações, ferramentas para gestores e sites de museus físicos; nenhum link para reportagem; inativo tem o motivo e a data da última checagem
 3. "Projetos" virou "ferramentas" em todos os textos e endereços do site. No código e na maior parte dos documentos continua "projeto"
-4. Falta: testar o Informa.BR no Brasil (entrou como não verificado) e abrir o PR
+4. Informa.BR testado no Brasil: ativa (migração `013`). Falta abrir o PR

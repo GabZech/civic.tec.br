@@ -13,10 +13,15 @@
     ]
   },
   "works": {
-    "answer": "unknown",
-    "tried": "Abri a página inicial, a busca e o formulário: a estrutura carrega, mas o serviço que traz o conteúdo recusa esta rede (403). Não achei prova de uso por terceiros nos últimos 90 dias.",
+    "answer": "yes",
+    "tried": "O site bloqueia a rede da checagem. Quem mantém o mapa abriu e usou.",
     "failure": null,
-    "proof": []
+    "proof": [
+      {
+        "url": "https://informabr.cgu.gov.br/",
+        "seen": "Confirmado por quem mantém o mapa, em um navegador no Brasil, em 30/12/2026: a ferramenta funciona"
+      }
+    ]
   },
   "freshness": {
     "rhythm": "timeless",
@@ -45,6 +50,6 @@
     "why_it_matters": null
   },
   "notice": "",
-  "for_maintainer": "Abra informabr.cgu.gov.br no Brasil: a busca mostra pedidos já respondidos?",
+  "for_maintainer": null,
   "challenge": null
 }

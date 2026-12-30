@@ -94,7 +94,7 @@ test('an address that asks for encryption also checks who the server is', () => 
 
 test('the check of December 2026 decided every project, and a link only leads to the project', async () => {
   const count = async (status: string) => (await database.query('select slug from projects where status = $1', [status])).length;
-  expect([await count('active'), await count('outdated'), await count('unverified'), await count('inactive')]).toEqual([87, 7, 7, 20]);
+  expect([await count('active'), await count('outdated'), await count('unverified'), await count('inactive')]).toEqual([88, 7, 6, 20]);
   expect(await database.query("select slug from projects where status in ('outdated', 'inactive') and coalesce(ending, '') = ''")).toEqual([]);
   expect(await database.query("select slug from projects where checked_on is null or checked_on not between '2026-12-28' and '2026-12-30'")).toEqual([]);
   expect(await database.query("select slug from projects where link_kind = 'news' or (link_kind = 'none') <> (url is null)")).toEqual([]);

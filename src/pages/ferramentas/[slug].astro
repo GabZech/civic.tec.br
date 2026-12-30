@@ -18,7 +18,7 @@ const warning = [
   project.ending || { inactive: 'Esta ferramenta não funciona mais.', outdated: 'Esta ferramenta funciona, mas parou de ser atualizada.', active: '', unverified: '' }[project.status],
   project.status === 'unverified' && 'Ainda não conseguimos confirmar se esta ferramenta funciona.',
   project.link_kind === 'none' && !project.ending && 'O endereço que conhecíamos não leva mais à ferramenta.',
-  project.status === 'inactive' && project.checked_on && `Última checagem: ${project.checked_on.split('-').reverse().join('/')}.`,
+  project.status === 'inactive' && project.checked_on && `(Última checagem: ${project.checked_on.split('-').reverse().join('/')})`,
 ].filter(Boolean).join(' ');
 const projectCategories = [project.category, project.second_category].filter(id => id !== null);
 ---

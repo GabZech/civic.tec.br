@@ -29,7 +29,7 @@ Tocar em um projeto abre um painel sobre a lista, para ninguém perder o lugar e
 
 - **Mostra:** situação, o que faz, por que importa, quem fez, onde, categorias, cada uma em uma caixa, formato e último sinal de atividade, com a data antes do que ela significa.
 - **Por que importa?:** uma ou duas frases sobre como aquele tipo de ferramenta ajuda a participar da vida pública. Os textos não elogiam os projetos, porque [endossar não é um objetivo](proposition.md#-o-que-não-é-objetivo).
-- **Avisos:** um texto em amarelo explica quando o projeto acabou, parou de ser atualizado, não foi verificado ou perdeu o endereço. Também aparece em um projeto ativo quando só uma parte dele parou. Em um inativo, termina com a data da última checagem.
+- **Avisos:** um texto em amarelo explica quando o projeto acabou, parou de ser atualizado, não foi verificado ou perdeu o endereço. Também aparece em um projeto ativo quando só uma parte dele parou. Em um inativo, termina com a data da última checagem, entre parênteses.
 - **Botões:** o principal, em amarelo claro e à direita, leva ao site do projeto; "Sugerir mudança" abre o [formulário](#adicionar-um-projeto-ou-sugerir-uma-mudança). Quando o projeto não tem mais um endereço próprio, não há botão, porque o mapa não leva a reportagens.
 - **Endereço próprio:** cada projeto tem um link que pode ser compartilhado. Ele também precisa funcionar como página completa, porque o [MVP](epics.md) inclui aparecer no Google.
 
@@ -37,7 +37,7 @@ Tocar em um projeto abre um painel sobre a lista, para ninguém perder o lugar e
 
 Os dois casos usam o mesmo formulário, em um painel igual ao dos projetos e sem pedir uma conta.
 
-- **Adicionar ferramenta:** pede o link, o nome, o que ele faz e onde funciona. "Por que importa?", categoria e e-mail são opcionais, e a categoria começa em "Não sei". Quem fez e formato não são perguntados, então ficam para a triagem.
+- **Adicionar ferramenta:** o botão do topo diz só "Adicionar", para caber no celular. O formulário pede o link, o nome, o que ele faz e onde funciona. "Por que importa?", categoria e e-mail são opcionais, e a categoria começa em "Não sei". Quem fez e formato não são perguntados, então ficam para a triagem.
 - **Destino de cada informação:** cada campo diz onde o texto vai aparecer no site, ou avisa que só quem avalia o envio vai ver.
 - **Limite de 140 caracteres:** vale para o resumo e para "Por que importa?". A tela conta os caracteres e deixa passar do limite enquanto a pessoa escreve, mas não envia.
 - **Por que importa?:** se ficar em branco e o projeto for aprovado, um texto será gerado por IA, e o formulário avisa isso.
