@@ -1,10 +1,10 @@
 {
   "slug": "territorio-inventivo",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "identity": {
     "answer": "no",
     "url": "https://circocrescereviver.org.br/territorio-inventivo/",
-    "link_kind": "site",
+    "link_kind": "none",
     "proof": [
       {
         "url": "https://circocrescereviver.org.br/territorio-inventivo/",
@@ -18,8 +18,8 @@
   },
   "works": {
     "answer": "no",
-    "tried": "Abri a plataforma e a página sobre ela em momentos diferentes: as duas dão erro 500, embora o site do circo abra. O endereço citado em uma notícia de julho de 2026, territorioinventivo.br, não existe. O aplicativo está na App Store, mas não o instalei.",
-    "failure": "temporary",
+    "tried": "Abri a plataforma e a página sobre ela em momentos diferentes: as duas dão erro 500, embora o site do circo abra. O endereço citado em uma notícia de julho de 2026, territorioinventivo.br, não existe. O aplicativo está na App Store, mas não o instalei. Em 30/12/2026, falhou de novo.",
+    "failure": "repeated",
     "proof": [
       {
         "url": "https://circocrescereviver.org.br/territorio-inventivo/",
@@ -32,6 +32,10 @@
       {
         "url": "https://circocrescereviver.org.br/",
         "seen": "O site do circo abre normalmente"
+      },
+      {
+        "url": "https://circocrescereviver.org.br/territorio-inventivo/",
+        "seen": "Erro 500 em 30/12/2026"
       }
     ]
   },
@@ -88,12 +92,12 @@
   },
   "texts": {
     "summary": {
-      "value": "Enciclopédia com mapa, fotos e cerca de 300 verbetes sobre a história da Cidade Nova, no Rio, e arredores, desde 1811.",
-      "why": "O texto atual não diz o que há na plataforma."
+      "value": "Enciclopédia que reunia mapa, fotos e cerca de 300 verbetes sobre a história da Cidade Nova, no Rio, e arredores, desde 1811.",
+      "why": "O projeto saiu do ar."
     },
     "why_it_matters": null
   },
-  "notice": "",
+  "notice": "A plataforma não abre: deu erro em todas as tentativas, em dois dias diferentes de dezembro de 2026.",
   "for_maintainer": null,
   "challenge": {
     "agrees": true,

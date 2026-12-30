@@ -1,10 +1,10 @@
 {
   "slug": "chega-de-fiu-fiu",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "identity": {
     "answer": "no",
-    "url": "https://www.ihu.unisinos.br/noticias/530568-um-mapa-aponta-os-lugares-mais-perigosos-para-as-mulheres-no-brasil",
-    "link_kind": "news",
+    "url": "https://chegadefiufiu.com.br/",
+    "link_kind": "none",
     "proof": [
       {
         "url": "https://chegadefiufiu.com.br/",
@@ -83,7 +83,7 @@
     "summary": null,
     "why_it_matters": null
   },
-  "notice": "O mapa saiu do ar, e o endereço original hoje mostra outro site.",
+  "notice": "O mapa saiu do ar. No endereço dele funciona hoje outro site, sem relação com o projeto.",
   "for_maintainer": null,
   "challenge": {
     "agrees": true,

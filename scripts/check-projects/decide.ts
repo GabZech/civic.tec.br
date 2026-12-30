@@ -28,7 +28,7 @@ function isCurrent({ rhythm, until }: CheckRecord['freshness'], today: string): 
 
 /** Without proof a project is unverified, never active. */
 export function decide(record: CheckRecord, today = record.checked): Status {
-  if (record.works.answer === 'no' && record.works.failure === 'permanent') return 'inactive';
+  if (record.works.answer === 'no' && record.works.failure !== 'temporary') return 'inactive';
   if (record.care.ended) return 'inactive';
   if (record.works.answer !== 'yes') return 'unverified';
   const current = isCurrent(record.freshness, today);

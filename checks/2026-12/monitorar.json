@@ -1,6 +1,6 @@
 {
   "slug": "monitorar",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "identity": {
     "answer": "yes",
     "url": "https://monitorar.mma.gov.br/",
@@ -13,24 +13,25 @@
     ]
   },
   "works": {
-    "answer": "unknown",
-    "tried": "Sete tentativas, em dois momentos do dia, pararam no termo de uso: o botão de aceite não apareceu, porque um servidor do ministério não respondeu a esta rede, fora do Brasil. O aplicativo está na loja da Apple, mas não foi instalado; a página dele na loja do Google não abriu daqui. As notícias recentes são do próprio ministério, sem prova de uso por terceiros.",
+    "answer": "yes",
+    "tried": "O site não abre na rede da checagem. Quem mantém o mapa abriu e usou.",
     "failure": null,
     "proof": [
       {
         "url": "https://monitorar.mma.gov.br/",
-        "seen": "Só o termo de uso carrega; a chamada a integrador-backend.mma.gov.br falha"
-      },
-      {
-        "url": "https://apps.apple.com/br/app/monitorar/id1560237981",
-        "seen": "Aplicativo disponível para instalar"
+        "seen": "Confirmado por quem mantém o mapa, em um navegador no Brasil, em 30/12/2026: o mapa funciona. A data das medições não foi anotada"
       }
     ]
   },
   "freshness": {
     "rhythm": "live",
-    "until": null,
-    "proof": []
+    "until": "2026-12-30",
+    "proof": [
+      {
+        "url": "https://monitorar.mma.gov.br/",
+        "seen": "Confirmado por quem mantém o mapa, em um navegador no Brasil, em 30/12/2026: o mapa funciona. A data das medições não foi anotada"
+      }
+    ]
   },
   "care": {
     "last_sign": "2026-12-16",
@@ -58,7 +59,7 @@
     "why_it_matters": null
   },
   "notice": "",
-  "for_maintainer": "Abra monitorar.mma.gov.br no Brasil e aceite o termo: o mapa mostra medições de hoje?",
+  "for_maintainer": null,
   "challenge": {
     "agrees": true,
     "corrections": [

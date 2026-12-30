@@ -48,8 +48,8 @@ test.describe('open to the public', () => {
       'Quem são os candidatos', 'Que candidato pensa como eu', 'Quem financia cada candidato',
       'O que já fez quem tenta se reeleger', 'Como funciona a eleição',
     ]);
-    await expect(page.locator('#total')).toHaveText('12');
-    await expect(cards(page)).toHaveCount(12);
+    await expect(page.locator('#total')).toHaveText('10');
+    await expect(cards(page)).toHaveCount(10);
     await expect(page.getByRole('button', { name: 'Mostrar mais' })).toBeHidden();
     await expect(page.getByRole('button', { name: 'Remover filtros' })).toBeHidden();
 
@@ -58,7 +58,7 @@ test.describe('open to the public', () => {
     await expect(page.locator('.card:visible h3')).toHaveText(['Politicando', 'MeRepresenta', 'TemMeuVoto']);
     await expect(page.locator('.subcategory[aria-current]')).toContainText('Que candidato pensa como eu');
     await page.getByRole('button', { name: 'Remover filtros' }).click();
-    await expect(page.locator('#total')).toHaveText('12');
+    await expect(page.locator('#total')).toHaveText('10');
     await page.goBack();
     await expect(page.locator('.category:visible')).toHaveCount(8);
     await expect(cards(page)).toHaveCount(0);
@@ -169,10 +169,12 @@ test.describe('open to the public', () => {
     await page.goto('/projetos/temmeuvoto');
     await expect(page.locator('.warning')).toContainText('A plataforma foi suspensa em 30 de setembro de 2026');
     await page.goto('/projetos/votenaweb');
-    await expect(page.locator('.warning')).toContainText('não leva mais ao projeto');
+    await expect(page.locator('.warning')).toHaveText('O projeto saiu do ar. No endereço dele funciona hoje um blog de notícias sem relação com o original.');
     await expect(page.getByRole('link', { name: 'Abrir o site' })).toHaveCount(0);
     await page.goto('/projetos/cidadera');
-    await expect(page.getByRole('link', { name: 'Ler sobre o projeto' })).toBeVisible();
+    await expect(page.locator('.chips')).toContainText('Inativo');
+    await expect(page.locator('.warning')).toContainText('O site saiu do ar');
+    await expect(page.locator('main a[target=_blank]')).toHaveCount(0);
   });
 
   test('the brand and both buttons share one line, also on narrow phones', async ({ page }) => {
@@ -295,7 +297,7 @@ test.describe('open to the public', () => {
 
   test('agents read the same projects', async ({ request }) => {
     const { projetos } = await (await request.get('/projetos.json')).json();
-    expect(projetos).toHaveLength(133);
+    expect(projetos).toHaveLength(127);
     const find = (name: string) => projetos.find((project: { nome: string }) => project.nome === name);
     expect(find('Colab')).toMatchObject({
       pagina: 'http://localhost:4401/projetos/colab',

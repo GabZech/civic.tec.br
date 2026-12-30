@@ -15,7 +15,7 @@ const brazilianDate = (date: string) => date.split('-').reverse().join('/');
 export function updateFor(record: CheckRecord): string {
   const { last_sign, what } = record.care;
   const columns: Record<string, string | string[] | null> = {
-    url: record.identity.url,
+    url: record.identity.link_kind === 'none' ? null : record.identity.url,
     link_kind: record.identity.link_kind,
     status: decide(record),
     last_activity: last_sign ? `${brazilianDate(last_sign)} (${what.replace(/\.$/, '').replace(/^\p{Lu}(?=\p{Ll})/u, letter => letter.toLowerCase())})` : 'Não encontrado',

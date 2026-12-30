@@ -13,7 +13,7 @@ afterAll(() => database.close());
 const names = async () => (await database.query<{ name: string }>('select name from projects')).map(row => row.name);
 
 test('migrations create the first projects and run only once', async () => {
-  expect(await names()).toHaveLength(133);
+  expect(await names()).toHaveLength(127);
   expect(await migrate(database)).toEqual([]);
 });
 
@@ -39,9 +39,9 @@ test('the decisions category has four subcategories, each with its own projects'
     consultations: ['banlegis-curitiba-capiban', 'brasil-participativo', 'colab', 'participe', 'portal-e-cidadania', 'votenaweb'],
     budget: ['consulta-popular-rs', 'orcamento-participativo-digital-do-piaui', 'participe'],
     campaigns: ['bonde', 'change-org-brasil', 'meu-rio', 'mudamos'],
-    community: ['empurrando-juntas', 'instituto-cidade-democratica'],
+    community: ['empurrando-juntas'],
   });
-  expect(await database.query("select slug from projects where 'decisions' in (category, second_category)")).toHaveLength(14);
+  expect(await database.query("select slug from projects where 'decisions' in (category, second_category)")).toHaveLength(13);
 });
 
 test('the fact-check category has three subcategories, each with its own projects', async () => {
@@ -56,7 +56,7 @@ test('the region category is where a visitor finds out what is around', async ()
   const region = await slugsIn('region');
   expect(Object.keys(region)).toEqual(['safety', 'water', 'air-forests', 'health', 'getting-around', 'nearby']);
   expect(region['getting-around']).toEqual(['ciclomapa', 'cittamobi', 'cor-rio']);
-  expect(region.nearby).toEqual(['cataki', 'cidades-sustentaveis', 'ecycle-postos', 'geosampa', 'mapa-da-desigualdade', 'mapas-sociais-do-df', 'qedu', 'rota-da-reciclagem']);
+  expect(region.nearby).toEqual(['cataki', 'ecycle-postos', 'geosampa', 'idsc-br', 'mapa-da-desigualdade', 'mapas-sociais-do-df', 'qedu', 'rota-da-reciclagem']);
 });
 
 test('the care category only has projects in which people do something', async () => {
@@ -68,7 +68,7 @@ test('the care category only has projects in which people do something', async (
 
 test('the rights category no longer has what is only nearby', async () => {
   expect(Object.keys(await slugsIn('rights'))).toEqual(['violence', 'my-rights', 'public-services', 'complaints', 'accessibility']);
-  expect(await database.query("select slug from projects where 'rights' in (category, second_category)")).toHaveLength(17);
+  expect(await database.query("select slug from projects where 'rights' in (category, second_category)")).toHaveLength(16);
 });
 
 test('every project has a place for the filter', async () => {
@@ -92,9 +92,10 @@ test('an address that asks for encryption also checks who the server is', () => 
   expect(withVerifiedServer('postgres://localhost/db')).toBe('postgres://localhost/db');
 });
 
-test('the check of December 2026 decided every project, and no link leads to a taken address', async () => {
+test('the check of December 2026 decided every project, and a link only leads to the project', async () => {
   const count = async (status: string) => (await database.query('select slug from projects where status = $1', [status])).length;
-  expect([await count('active'), await count('outdated'), await count('unverified'), await count('inactive')]).toEqual([86, 10, 21, 16]);
+  expect([await count('active'), await count('outdated'), await count('unverified'), await count('inactive')]).toEqual([89, 9, 10, 19]);
   expect(await database.query("select slug from projects where status in ('outdated', 'inactive') and coalesce(ending, '') = ''")).toEqual([]);
-  expect(await database.query("select slug from projects where link_kind <> 'none' and url ~ '(cidadera|ondefuiroubado|chegadefiufiu|votenaweb|votae[.]com[.]br)'")).toEqual([]);
+  expect(await database.query("select slug from projects where link_kind = 'news' or (link_kind = 'none') <> (url is null)")).toEqual([]);
+  expect(await database.query("select slug from projects where url ~ '(cidadera|ondefuiroubado|chegadefiufiu|votenaweb|votae[.]com[.]br|not[ií]cia|/news/)'")).toEqual([]);
 });

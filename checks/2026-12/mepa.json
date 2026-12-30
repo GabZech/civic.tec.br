@@ -1,6 +1,6 @@
 {
   "slug": "mepa",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "identity": {
     "answer": "yes",
     "url": "https://mepaenergia.org/",
@@ -49,7 +49,7 @@
   },
   "belongs": {
     "answer": "no",
-    "reason": "É feito para gestores de instituições cuidarem dos próprios contratos de energia. O cadastro é um pedido de adesão da instituição, então um cidadão não consegue usar.",
+    "reason": "Foi feito para gestores públicos. Retirado por decisão de quem mantém o mapa.",
     "repeats": null
   },
   "changes": {
@@ -69,7 +69,7 @@
     "why_it_matters": null
   },
   "notice": "",
-  "for_maintainer": "O MEPA é usado por gestores de instituições públicas, com e-mail institucional, e não por cidadãos. Ele deve sair do mapa?",
+  "for_maintainer": null,
   "challenge": {
     "agrees": true,
     "corrections": [

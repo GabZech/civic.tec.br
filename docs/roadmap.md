@@ -2,7 +2,7 @@
 
 ## Onde estamos
 
-O site está no ar, fechado ao público, com 133 projetos ainda não conferidos um a um. Já dá para explorá-los por categoria e assunto, filtrar a lista e abrir cada projeto. A busca, o formulário e a área de aprovação ainda não foram feitos.
+O site está no ar, fechado ao público, com 127 projetos conferidos em dezembro de 2026. Já dá para explorá-los por categoria e assunto, filtrar a lista e abrir cada projeto. A busca, o formulário e a área de aprovação ainda não foram feitos.
 
 ### 🔭 Visão
 
@@ -28,7 +28,7 @@ O problema, o público, os limites, as partes do projeto e o visual já estão d
 
 O MVP tem cinco partes, nesta ordem, detalhadas nos [épicos](vision/epics.md):
 
-- [ ] **Abastecer o mapa:** reunir e publicar os projetos que já existem. Os 133 primeiros já estão no mapa; faltam a aprovação em lotes, a correção e a retirada
+- [ ] **Abastecer o mapa:** reunir e publicar os projetos que já existem. Os 127 primeiros já estão no mapa; faltam a aprovação em lotes, a correção e a retirada
 - [ ] **Encontrar um projeto:** navegar, buscar e ver a página de cada um. Navegar e filtrar já funcionam; falta a busca, a presença no Google e a medição do uso
 - [ ] **Consultar por agentes de IA:** ler todas as informações do mapa
 - [ ] **Adicionar um projeto ou sugerir uma mudança:** sem criar uma conta
@@ -53,9 +53,9 @@ O MVP tem cinco partes, nesta ordem, detalhadas nos [épicos](vision/epics.md):
 - Como agrupar bandeirinhas próximas no mapa quando houver muitos projetos?
 - Quais opções entram nos filtros de formato e quem está por trás? As [telas aprovadas](vision/screens.md#explorar-uma-categoria) usam grupos provisórios.
 - **Conferir a base inicial:** feito em dezembro de 2026. Agentes de IA abriram os 133 projetos, e um segundo agente contestou cada conclusão; as provas estão em `checks/2026-12/`. Falta resolver os que ficaram não verificados, a maioria por recusar acesso automatizado, e que costumam se resolver quando alguém os abre no Brasil.
-- **Revisar os formatos da base:** falta fazer. Os 133 projetos usam 58 descrições de formato diferentes, muitas quase iguais, e os filtros as reúnem em grupos provisórios. Os temas saíram do site por enquanto; é preciso decidir se voltam.
+- **Revisar os formatos da base:** falta fazer. Os projetos usam dezenas de descrições de formato diferentes, muitas quase iguais, e os filtros as reúnem em grupos provisórios. Os temas saíram do site por enquanto; é preciso decidir se voltam.
 - **Revisar os ícones das categorias:** falta fazer. Rever os oito em conjunto e trocar pelo menos quatro: "Conhecer e monitorar sua região" (hoje um sino), "Escolher em quem votar" (urna), "Preservar cultura e história" (livro) e "Entender direitos e buscar ajuda" (documento). Os mesmos ícones aparecem nas bandeirinhas do mapa.
-- A base cobre pouco os projetos locais? Só 25 dos 133 são estaduais ou municipais.
+- A base cobre pouco os projetos locais? Só cerca de um em cada cinco é estadual ou municipal.
 - Onde ficam os projetos que se encaixam mal nas categorias? Apareceram indicadores econômicos, doações, vaquinhas e animais perdidos, fóruns e observatórios, software para instituições, plataformas estrangeiras e organizações sem um produto claro.
 - Quando o site recusa o acesso automatizado, basta uma prova de uso feita por outras pessoas nos últimos 90 dias? É a regra atual, e ela deixa sem resposta projetos que funcionam, mas pouco citados.
 - Quais listas existentes são boas fontes para encontrar os primeiros projetos? Pontos de partida já encontrados:

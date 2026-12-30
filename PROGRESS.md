@@ -22,12 +22,12 @@ Tipos de mudança: comportamento, dados, sistema externo.
 
 ## Partes
 
-1. Ferramenta, regras e instruções: feito
-2. Checagem dos 133 e contestação: feita
-3. Migração `010_first_check.sql`: feita com 132. `cidades-sustentaveis` ficou de fora até a resposta sobre a troca pelo IDSC-BR
-4. Documentos: feitos
-5. Levar a quem mantém o mapa: mudanças, perguntas (`for_maintainer` nos registros) e uma amostra. Depois, retiradas e PR
-
-## Ainda fora do ar em 28/12/2026
-
-- Jarbas, da Serenata de Amor: 522. SELVA: 521.
+1. Checagem dos 133, contestação e migrações `010` e `011`: feitas. Ficaram 127 projetos
+2. Decidido por quem mantém o mapa em 30/12/2026: só ferramentas digitais para o público; sem organizações, sem ferramentas para gestores, sem sites de museus físicos; nenhum link para reportagem; site fora do ar fica inativo, com explicação
+3. À espera de resposta:
+	- CruzaGrafos, Monitor de WhatsApp, Wikinotícias, Lupa Mundi, VotaAí e TODXS
+	- outros que não parecem ferramentas: Bonde, Meu Rio, De Olho nos Ruralistas, Observatório Privacidade, Índice de Transparência, Memórias da Ditadura, Bloqueios.info
+	- incluir o Informa.BR
+	- teste da Fátima e do Pegabot no Brasil
+	- trocar "projetos" por "ferramentas" no site
+4. Depois: PR

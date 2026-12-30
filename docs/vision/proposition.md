@@ -29,19 +29,19 @@ Quem não tem conhecimento técnico deve se sentir tão à vontade no site quant
 
 Um projeto entra quando cumpre as quatro condições:
 
-- **É para cidadãos:** foi feito para eles usarem, não para o trabalho interno de governos.
+- **É para cidadãos:** foi feito para eles usarem, não para o trabalho de governos e gestores públicos.
 - **Trata do Brasil:** do país todo ou de um lugar específico.
-- **É concreto:** dá para usar ou consultar, como um site, aplicativo, robô ou base de dados.
+- **É uma ferramenta digital:** dá para usar ou consultar, como um site, aplicativo, robô ou base de dados. O mapa não é um catálogo de iniciativas: o site que só apresenta uma organização ou um museu físico não entra.
 - **É acessível:** qualquer pessoa pode usá-lo, mesmo que o projeto peça a criação de uma conta.
 
 Uma organização não entra sozinha: ela aparece como responsável pelos projetos que criou. Nenhum projeto fica de fora por ser simples, feito com IA, de código fechado ou de autoria desconhecida.
 
 **Projetos inativos continuam no mapa, com um aviso claro.** Os ativos aparecem primeiro, para que ninguém perca tempo com algo que não funciona, mas ainda é possível aprender com o que já foi tentado. Um projeto é inativo em dois casos:
 
-- **Saiu do ar:** não funciona em quatro verificações semanais seguidas.
+- **Saiu do ar:** não abre em pelo menos dois dias diferentes, por falha do próprio site, ou há prova de que acabou, como outro site no mesmo endereço ou um aplicativo retirado das lojas.
 - **O fim foi anunciado:** os responsáveis disseram que ele acabou ou que o desenvolvimento parou.
 
-O aviso sai se o projeto voltar.
+A página explica em poucas palavras por que ele está inativo, e o aviso sai se o projeto voltar. Quando ele não tem mais um endereço próprio, a página fica sem link: o mapa nunca leva a uma reportagem sobre o projeto.
 
 **Um projeto que funciona, mas parou no tempo, aparece como desatualizado.** Um site com dados de 2021 pode enganar quem procura a situação de hoje, então a página diz o que parou e quando. O prazo depende do ritmo prometido: um mapa de tiroteios envelhece em semanas, um painel anual em mais de um ano, e um guia que não depende de data não envelhece.
 

@@ -1,6 +1,6 @@
 {
   "slug": "selva",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "identity": {
     "answer": "yes",
     "url": "https://appselva.com.br/",
@@ -13,24 +13,25 @@
     ]
   },
   "works": {
-    "answer": "unknown",
-    "tried": "Abri o mapa e a lista de cidades mais de 30 vezes em 28/12/2026, em dois momentos. O servidor falhava (erro 521) por inteiro ou em parte dos arquivos, e o mapa e a lista nunca carregaram. O aplicativo não foi testado.",
+    "answer": "yes",
+    "tried": "Abri o mapa em 30/12/2026: os sensores aparecem com cores. A lista de cidades ainda não carregou.",
     "failure": null,
     "proof": [
       {
         "url": "https://appselva.com.br/",
-        "seen": "Erro \"521: Web server is down\" ou página sem o mapa"
-      },
-      {
-        "url": "https://play.google.com/store/apps/details?id=com.gugarauj07.selvaapp&hl=pt_BR&gl=BR",
-        "seen": "Avaliações de 6 e 10/12/2026 contam o uso diário e a consulta aos sensores, o que sugere uma falha recente"
+        "seen": "Mapa com sensores coloridos pelo nível do ar, em 30/12/2026"
       }
     ]
   },
   "freshness": {
     "rhythm": "live",
-    "until": null,
-    "proof": []
+    "until": "2026-12-30",
+    "proof": [
+      {
+        "url": "https://appselva.com.br/",
+        "seen": "Mapa com sensores coloridos pelo nível do ar, em 30/12/2026"
+      }
+    ]
   },
   "care": {
     "last_sign": "2026-12-07",

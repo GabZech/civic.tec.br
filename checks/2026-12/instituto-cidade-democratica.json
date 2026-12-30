@@ -1,6 +1,6 @@
 {
   "slug": "instituto-cidade-democratica",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "identity": {
     "answer": "yes",
     "url": "https://cidadedemocratica.org.br/",
@@ -46,7 +46,7 @@
   },
   "belongs": {
     "answer": "no",
-    "reason": "É uma organização que presta serviços a governos e a outras organizações, não uma ferramenta para cidadãos. O projeto dela que cabe no mapa, a Empurrando Juntas, já tem página própria.",
+    "reason": "É uma organização. Retirado por decisão de quem mantém o mapa.",
     "repeats": null
   },
   "changes": {},
@@ -58,7 +58,7 @@
     "why_it_matters": null
   },
   "notice": "",
-  "for_maintainer": "O Instituto Cidade Democrática é uma organização, e não um projeto. Tiramos do mapa e deixamos só a Empurrando Juntas, que já tem página?",
+  "for_maintainer": null,
   "challenge": {
     "agrees": true,
     "corrections": [

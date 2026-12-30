@@ -3,15 +3,16 @@ import { database } from './index.ts';
 export interface Project {
   slug: string;
   name: string;
-  url: string;
+  /** Null when link_kind is none. */
+  url: string | null;
   summary: string;
   why_it_matters: string;
   category: string;
   second_category: string | null;
   /** Identifiers from data/categories.ts */
   subcategories: string[];
-  /** Where the address leads: the project, whoever runs it, a story about it, or nowhere useful any more. */
-  link_kind: 'site' | 'organization' | 'news' | 'none';
+  /** Where the address leads: the project or whoever runs it. None when the project has no address of its own any more. */
+  link_kind: 'site' | 'organization' | 'none';
   place: string;
   /** For the filter: 'br', or 'city:…', 'state:…' and 'region:…' */
   places: string[];

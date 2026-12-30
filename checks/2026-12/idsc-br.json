@@ -1,6 +1,6 @@
 {
-  "slug": "cidades-sustentaveis",
-  "checked": "2026-12-28",
+  "slug": "idsc-br",
+  "checked": "2026-12-30",
   "identity": {
     "answer": "no",
     "url": "https://idsc.cidadessustentaveis.org.br/",
@@ -114,7 +114,7 @@
     "why_it_matters": null
   },
   "notice": "",
-  "for_maintainer": "O portal Cidades Sustentáveis serve mais às prefeituras, e nas cidades que abrimos faltavam indicadores de saúde desde 2021. Podemos trocar o projeto pelo índice IDSC-BR, do mesmo instituto, que está em dia?",
+  "for_maintainer": null,
   "challenge": {
     "agrees": true,
     "corrections": []

@@ -1,10 +1,10 @@
 {
   "slug": "ta-faltando-agua",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "identity": {
     "answer": "no",
-    "url": "https://idec.org.br/em-acao/em-foco/ta-faltando-agua-aplicativo-registra-casos-e-evidencia-crise-hidrica-em-sp",
-    "link_kind": "news",
+    "url": "https://play.google.com/store/apps/details?id=com.artech.porqueparou.dashboard&hl=pt_BR&gl=BR",
+    "link_kind": "none",
     "proof": [
       {
         "url": "https://idec.org.br/em-acao/em-foco/ta-faltando-agua-aplicativo-registra-casos-e-evidencia-crise-hidrica-em-sp",
@@ -81,7 +81,7 @@
     "summary": null,
     "why_it_matters": null
   },
-  "notice": "O aplicativo não está mais disponível para baixar.",
+  "notice": "O aplicativo saiu das lojas e não pode mais ser baixado.",
   "for_maintainer": null,
   "challenge": {
     "agrees": true,

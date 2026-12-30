@@ -9,7 +9,7 @@ export const GET: APIRoute = async () => {
   const projects = (await listProjects()).map(project => ({
     nome: project.name,
     pagina: `${address}/projetos/${project.slug}`,
-    site: project.link_kind === 'none' ? null : project.url,
+    site: project.url,
     resumo: project.summary,
     por_que_importa: project.why_it_matters,
     categoria: categoryName(project.category),

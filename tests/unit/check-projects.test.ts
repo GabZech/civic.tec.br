@@ -48,6 +48,7 @@ test('without proof a project is unverified, never active', () => {
 
 test('only lasting proof makes a project inactive: a site can fail for a moment', () => {
   expect(decide(record({ works: { answer: 'no', failure: 'temporary' } }))).toBe('unverified');
+  expect(decide(record({ works: { answer: 'no', failure: 'repeated' } }))).toBe('inactive');
   expect(decide(record({ works: { answer: 'no', failure: 'permanent' } }))).toBe('inactive');
   expect(decide(record({ care: { ended: true } }))).toBe('inactive');
 });
@@ -79,4 +80,9 @@ test('a record becomes an update of its own project only, with quotes kept safe'
   expect(sql).toContain("formats = array['map']::text[]");
   expect(sql).toMatch(/where slug = 'exemplo';$/);
   expect(sql).not.toContain('summary');
+});
+
+test('a news story is not an address, and a project without one gets no link', () => {
+  expect(problems(record({ identity: { link_kind: 'news' as 'none' } }))).toHaveLength(1);
+  expect(updateFor(record({ identity: { link_kind: 'none' } }))).toContain('url = null');
 });

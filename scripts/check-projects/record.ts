@@ -24,7 +24,7 @@ export interface CheckRecord {
     answer: 'yes' | 'no' | 'unknown';
     /** The best address known now, even when it is the same. */
     url: string;
-    link_kind: 'site' | 'organization' | 'news' | 'none';
+    link_kind: 'site' | 'organization' | 'none';
     proof: Proof[];
   };
   works: {
@@ -33,9 +33,10 @@ export interface CheckRecord {
     tried: string;
     /**
      * Only when the answer is no. permanent: independent proof that it is gone, such as an address that no longer
-     * exists, another site in its place, or an app removed from the store. temporary: it only failed to answer.
+     * exists, another site in its place, or an app removed from the store. repeated: it failed on two different days or
+     * more, and the failure is of its own server, not a block. temporary: it failed on one day only.
      */
-    failure: 'permanent' | 'temporary' | null;
+    failure: 'permanent' | 'repeated' | 'temporary' | null;
     proof: Proof[];
   };
   freshness: {

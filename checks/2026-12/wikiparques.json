@@ -1,10 +1,10 @@
 {
   "slug": "wikiparques",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "identity": {
     "answer": "yes",
     "url": "https://www.wikiparques.org/",
-    "link_kind": "site",
+    "link_kind": "none",
     "proof": [
       {
         "url": "https://www.wikiparques.org/wiki/P%C3%A1gina_principal",
@@ -18,8 +18,8 @@
   },
   "works": {
     "answer": "no",
-    "tried": "Abri a página inicial, com e sem www, e o verbete do Parque Nacional da Tijuca, em momentos diferentes da sessão. O servidor não respondeu em nenhum. O endereço wikiparques.com mostra só um erro de instalação.",
-    "failure": "temporary",
+    "tried": "Abri a página inicial, com e sem www, e o verbete do Parque Nacional da Tijuca, em momentos diferentes da sessão. O servidor não respondeu em nenhum. O endereço wikiparques.com mostra só um erro de instalação. Em 30/12/2026, falhou de novo.",
+    "failure": "repeated",
     "proof": [
       {
         "url": "https://www.wikiparques.org/",
@@ -32,6 +32,10 @@
       {
         "url": "http://www.wikiparques.com/",
         "seen": "Erro 500 do MediaWiki 1.45, por falta de componentes no servidor"
+      },
+      {
+        "url": "https://www.wikiparques.org/",
+        "seen": "Erro 522 em 30/12/2026"
       }
     ]
   },
@@ -89,10 +93,13 @@
     }
   },
   "texts": {
-    "summary": null,
+    "summary": {
+      "value": "Enciclopédia colaborativa em que se escrevia e lia sobre parques e áreas protegidas.",
+      "why": "O projeto saiu do ar."
+    },
     "why_it_matters": null
   },
-  "notice": "",
+  "notice": "O site não abre: o servidor não respondeu em nenhuma tentativa, em dois dias diferentes de dezembro de 2026.",
   "for_maintainer": null,
   "challenge": {
     "agrees": true,

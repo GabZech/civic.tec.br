@@ -1,6 +1,6 @@
 {
   "slug": "politicando-apuracao",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "identity": {
     "answer": "yes",
     "link_kind": "site",
@@ -53,8 +53,8 @@
     ]
   },
   "belongs": {
-    "answer": "doubt",
-    "reason": "É o mesmo projeto que o Politicando, com o mesmo nome e a mesma empresa. Este é o endereço oficial, com a apuração no menu; o quiz só aparece no menu do outro endereço.",
+    "answer": "no",
+    "reason": "É o mesmo projeto que o Politicando, e as páginas foram unidas. Retirado por decisão de quem mantém o mapa.",
     "repeats": "politicando"
   },
   "changes": {},
@@ -66,7 +66,7 @@
     "why_it_matters": null
   },
   "notice": "",
-  "for_maintainer": "O Politicando aparece duas vezes no mapa. Posso juntar as duas páginas em uma só, com o endereço oficial politicando.site, mesmo que o quiz só apareça no menu do outro endereço?",
+  "for_maintainer": null,
   "challenge": {
     "agrees": true,
     "corrections": [

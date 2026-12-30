@@ -1,6 +1,6 @@
 {
   "slug": "museu-das-favelas",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "identity": {
     "answer": "yes",
     "url": "https://www.museudasfavelas.org.br/",
@@ -49,8 +49,8 @@
     ]
   },
   "belongs": {
-    "answer": "doubt",
-    "reason": "É o site de um museu físico, usado sobretudo para programação, ingressos e visitas. A parte que se consulta on-line são publicações em PDF e vídeos. Pela proposta, uma organização não entra sozinha.",
+    "answer": "no",
+    "reason": "É o site de um museu físico, e não uma ferramenta. Retirado por decisão de quem mantém o mapa.",
     "repeats": null
   },
   "changes": {},
@@ -62,7 +62,7 @@
     "why_it_matters": null
   },
   "notice": "",
-  "for_maintainer": "O site de um museu físico, com programação e algumas publicações para baixar, deve ficar no mapa?",
+  "for_maintainer": null,
   "challenge": {
     "agrees": true,
     "corrections": [

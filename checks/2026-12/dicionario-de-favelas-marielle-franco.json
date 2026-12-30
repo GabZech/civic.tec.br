@@ -1,6 +1,6 @@
 {
   "slug": "dicionario-de-favelas-marielle-franco",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "identity": {
     "answer": "yes",
     "url": "https://wikifavelas.com.br/",
@@ -13,17 +13,13 @@
     ]
   },
   "works": {
-    "answer": "no",
-    "tried": "A página inicial abriu uma vez, com a busca e os verbetes em destaque. Depois disso, ela, um verbete, a página sobre o projeto, as mudanças recentes e a lista de novos verbetes falharam em cerca de dez tentativas ao longo da sessão. Em uma segunda checagem, cerca de quinze tentativas em 30 minutos também falharam.",
-    "failure": "temporary",
+    "answer": "yes",
+    "tried": "Voltou em 30/12/2026: busquei um tema e li o verbete.",
+    "failure": null,
     "proof": [
       {
-        "url": "https://wikifavelas.com.br/index.php/P%C3%A1gina_principal",
-        "seen": "Abriu na primeira visita; depois, erro 502 ou nenhuma resposta"
-      },
-      {
-        "url": "https://wikifavelas.com.br/index.php/Batalha_de_Slam",
-        "seen": "Erro 502 (Bad Gateway)"
+        "url": "https://wikifavelas.com.br/index.php?search=Mar%C3%A9",
+        "seen": "A busca por \"Maré\" abre o verbete \"Complexo da Maré\", em 30/12/2026"
       }
     ]
   },

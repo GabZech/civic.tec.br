@@ -1,6 +1,6 @@
 {
   "slug": "pauliceia-2-0",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "identity": {
     "answer": "yes",
     "url": "https://pauliceia.unifesp.br/",
@@ -17,17 +17,13 @@
     ]
   },
   "works": {
-    "answer": "unknown",
-    "tried": "Abri a página inicial e o mapa. As duas param em uma verificação contra robôs, que não tentei passar. O endereço antigo, no INPE, não mostra mais o projeto.",
+    "answer": "yes",
+    "tried": "O site bloqueia a rede da checagem. Quem mantém o mapa abriu e usou.",
     "failure": null,
     "proof": [
       {
-        "url": "https://pauliceia.unifesp.br/",
-        "seen": "\"Executando verificação de segurança\", da Cloudflare"
-      },
-      {
-        "url": "http://www.pauliceia.dpi.inpe.br/",
-        "seen": "Mostra o site de uma divisão do INPE, não o projeto"
+        "url": "https://pauliceia.unifesp.br/portal/explore",
+        "seen": "Confirmado por quem mantém o mapa, em um navegador no Brasil, em 30/12/2026: o mapa funciona"
       }
     ]
   },
@@ -61,7 +57,7 @@
     "why_it_matters": null
   },
   "notice": "",
-  "for_maintainer": "O mapa em pauliceia.unifesp.br/portal/explore abre no seu navegador e mostra as camadas? Ele barra a rede usada na checagem.",
+  "for_maintainer": null,
   "challenge": {
     "agrees": true,
     "corrections": [

@@ -1,6 +1,6 @@
 {
   "slug": "sibbr",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "identity": {
     "answer": "yes",
     "url": "https://www.sibbr.gov.br/",
@@ -17,21 +17,13 @@
     ]
   },
   "works": {
-    "answer": "unknown",
-    "tried": "The site blocks this machine (error 403), so the search was not seen. GBIF reads the SiBBr data server every week, but that does not show the public search working. The newest description of its use found is from August 2026.",
+    "answer": "yes",
+    "tried": "O site bloqueia a rede da checagem. Quem mantém o mapa abriu e buscou.",
     "failure": null,
     "proof": [
       {
-        "url": "https://api.gbif.org/v1/dataset/fafe4938-02e1-41fb-9236-969d8ba21702/process?limit=2",
-        "seen": "GBIF reached ipt.sibbr.gov.br on 24 December 2026 and got an answer"
-      },
-      {
-        "url": "https://www.metropoles.com/ciencia/plataforma-dados-sobre-biodiversidade",
-        "seen": "2 August 2026: 187.955 species in 43.819.852 records"
-      },
-      {
         "url": "https://www.sibbr.gov.br/",
-        "seen": "\"Request blocked\", from the site's own protection"
+        "seen": "Confirmado por quem mantém o mapa, em um navegador no Brasil, em 30/12/2026: a busca mostra registros"
       }
     ]
   },
@@ -70,7 +62,7 @@
     "why_it_matters": null
   },
   "notice": "",
-  "for_maintainer": "O site www.sibbr.gov.br abre no seu navegador, e a busca por uma espécie mostra registros? Ele bloqueia a rede usada na checagem.",
+  "for_maintainer": null,
   "challenge": {
     "agrees": true,
     "corrections": [

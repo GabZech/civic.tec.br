@@ -1,6 +1,6 @@
 {
   "slug": "geosampa",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "identity": {
     "answer": "yes",
     "url": "https://geosampa.prefeitura.sp.gov.br/",
@@ -13,13 +13,13 @@
     ]
   },
   "works": {
-    "answer": "unknown",
-    "tried": "Várias tentativas de abrir o mapa em dois momentos do dia, todas com erro 502 ou 503 no navegador, a partir de uma rede fora do Brasil. Uma resposta 200 era só uma verificação contra robôs, que não foi contornada. O serviço de dados (WFS) respondeu com a lista de camadas. Não foi encontrada prova de uso por terceiros nos últimos 90 dias.",
+    "answer": "yes",
+    "tried": "O site bloqueia a rede da checagem. Quem mantém o mapa abriu e usou.",
     "failure": null,
     "proof": [
       {
-        "url": "http://wms.geosampa.prefeitura.sp.gov.br/geoserver/geoportal/ows?service=WFS&request=GetCapabilities",
-        "seen": "Serviço de dados respondeu com a lista de camadas"
+        "url": "https://geosampa.prefeitura.sp.gov.br/",
+        "seen": "Confirmado por quem mantém o mapa, em um navegador no Brasil, em 30/12/2026: o mapa funciona"
       }
     ]
   },
@@ -55,7 +55,7 @@
     "why_it_matters": null
   },
   "notice": "",
-  "for_maintainer": "Abra geosampa.prefeitura.sp.gov.br no Brasil: o mapa aparece e mostra as camadas?",
+  "for_maintainer": null,
   "challenge": {
     "agrees": true,
     "corrections": [

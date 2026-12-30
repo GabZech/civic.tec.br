@@ -1,6 +1,6 @@
 {
   "slug": "operacao-serenata-de-amor",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "identity": {
     "answer": "yes",
     "url": "https://serenata.ai/",
@@ -14,8 +14,8 @@
   },
   "works": {
     "answer": "no",
-    "tried": "O site do projeto abre, mas o Jarbas, onde se consultam os gastos e as suspeitas, não respondeu em nenhuma das tentativas feitas ao longo do dia por duas verificações. A lista de artigos também não carrega, e o perfil da Rosie no X bloqueou a visita.",
-    "failure": "temporary",
+    "tried": "O site do projeto abre, mas o Jarbas, onde se consultam os gastos e as suspeitas, não respondeu em nenhuma das tentativas feitas ao longo do dia por duas verificações. A lista de artigos também não carrega, e o perfil da Rosie no X bloqueou a visita. Em 30/12/2026, falhou de novo.",
+    "failure": "repeated",
     "proof": [
       {
         "url": "https://jarbas.serenata.ai/",
@@ -24,6 +24,10 @@
       {
         "url": "https://serenata.ai/stories/",
         "seen": "A lista de artigos fica em \"Carregando...\""
+      },
+      {
+        "url": "https://jarbas.serenata.ai/dashboard/",
+        "seen": "Erro 522 em 30/12/2026"
       }
     ]
   },
@@ -88,7 +92,7 @@
     "summary": null,
     "why_it_matters": null
   },
-  "notice": "O Jarbas, onde se consultam os gastos, não respondeu em 28/12/2026.",
+  "notice": "O Jarbas, onde se consultavam os gastos, saiu do ar. O site do projeto ainda abre, mas não recebe novidades desde 2024.",
   "for_maintainer": null,
   "challenge": {
     "agrees": true,

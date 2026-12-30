@@ -11,14 +11,13 @@ if (!project) return Astro.rewrite('/404');
 const linkText = {
   site: 'Abrir o site',
   organization: 'Abrir o site da organização',
-  news: 'Ler sobre o projeto', // the only page known is a story about it
   none: '',
 }[project.link_kind];
 const warning = [
   // An active project can also have a part that stopped.
   project.ending || { inactive: 'Este projeto acabou.', outdated: 'Este projeto funciona, mas parou de ser atualizado.', active: '', unverified: '' }[project.status],
   project.status === 'unverified' && 'Ainda não conseguimos confirmar se este projeto funciona.',
-  project.link_kind === 'none' && 'O endereço que conhecíamos não leva mais ao projeto.',
+  project.link_kind === 'none' && !project.ending && 'O endereço que conhecíamos não leva mais ao projeto.',
 ].filter(Boolean).join(' ');
 const projectCategories = [project.category, project.second_category].filter(id => id !== null);
 ---

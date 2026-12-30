@@ -17,10 +17,10 @@ export function problems(record: CheckRecord): string[] {
   try {
     need(/^\d{4}-\d{2}-\d{2}$/.test(record.checked), 'checked: YYYY-MM-DD');
     oneOf(record.identity.answer, ['yes', 'no', 'unknown'], 'identity.answer');
-    oneOf(record.identity.link_kind, ['site', 'organization', 'news', 'none'], 'identity.link_kind');
+    oneOf(record.identity.link_kind, ['site', 'organization', 'none'], 'identity.link_kind');
     need(/^https?:\/\//.test(record.identity.url), 'identity.url: a full address');
     oneOf(record.works.answer, ['yes', 'no', 'unknown'], 'works.answer');
-    oneOf(record.works.failure, record.works.answer === 'no' ? ['permanent', 'temporary'] : [null], 'works.failure');
+    oneOf(record.works.failure, record.works.answer === 'no' ? ['permanent', 'repeated', 'temporary'] : [null], 'works.failure');
     need(record.works.tried, 'works.tried: say what was tried');
     oneOf(record.freshness.rhythm, Object.keys(RHYTHMS), 'freshness.rhythm');
     need(record.freshness.until === null || DATE.test(record.freshness.until), 'freshness.until: YYYY, YYYY-MM, YYYY-MM-DD or null');

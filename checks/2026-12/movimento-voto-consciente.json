@@ -1,6 +1,6 @@
 {
   "slug": "movimento-voto-consciente",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "identity": {
     "answer": "yes",
     "link_kind": "organization",
@@ -54,7 +54,7 @@
   },
   "belongs": {
     "answer": "no",
-    "reason": "É o site de uma organização, e uma organização não entra sozinha no mapa. A avaliação de parlamentares, que seria o projeto concreto, foi descontinuada.",
+    "reason": "É uma organização. Retirado por decisão de quem mantém o mapa.",
     "repeats": null
   },
   "changes": {
@@ -92,7 +92,7 @@
     }
   },
   "notice": "",
-  "for_maintainer": "O Movimento Voto Consciente é uma organização que parou de avaliar parlamentares; o site ainda oferece livros e podcasts. Posso tirá-lo do mapa?",
+  "for_maintainer": null,
   "challenge": {
     "agrees": true,
     "corrections": [

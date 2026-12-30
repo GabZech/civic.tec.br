@@ -1,10 +1,10 @@
 {
   "slug": "onde-fui-roubado",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "identity": {
     "answer": "no",
-    "url": "https://acontecendoaqui.com.br/tech/site-colaborativo-onde-fui-roubado-mapeia-o-crime-nas-cidades-brasileiras/",
-    "link_kind": "news",
+    "url": "https://www.ondefuiroubado.com.br/",
+    "link_kind": "none",
     "proof": [
       {
         "url": "https://www.ondefuiroubado.com.br/",
@@ -95,7 +95,7 @@
     },
     "why_it_matters": null
   },
-  "notice": "O mapa de crimes saiu do ar, e o endereço original hoje mostra outro site.",
+  "notice": "O mapa saiu do ar. No endereço dele funciona hoje outro site, sem relação com o projeto.",
   "for_maintainer": null,
   "challenge": {
     "agrees": true,
