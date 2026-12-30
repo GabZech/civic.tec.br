@@ -1,6 +1,6 @@
 # Épicos
 
-As grandes partes do projeto, na ordem em que devem ser construídas. O MVP tem os seis primeiros; os dois últimos ficam para depois.
+As grandes partes do projeto, na ordem em que devem ser construídas. O MVP tem os sete primeiros; os dois últimos ficam para depois.
 
 **O MVP cumpre uma promessa:** alguém chega ao mapa, sozinho ou por meio de um agente de IA, encontra um projeto ativo que lhe interessa e vai usá-lo.
 
@@ -79,7 +79,18 @@ As grandes partes do projeto, na ordem em que devem ser construídas. O MVP tem 
 - **Persona:** [cidadão](personas.md#cidadão), [criador](personas.md#criador) e [quem mantém o mapa](personas.md#quem-mantém-o-mapa).
 - **Quando:** MVP.
 
-## 7. Destacar projetos bem feitos
+## 7. Baixar os dados e completar o site
+
+- **Capacidade:** qualquer pessoa leva consigo os dados do mapa e entende o que é o site e quem está por trás dele.
+- **Pronto quando:** alguém sem conhecimento técnico baixa todos os projetos publicados e sabe como pode usá-los, e nenhuma parte do site leva ao aviso "Esta parte ainda não foi construída".
+- **Inclui:** os dados dos projetos publicados para baixar, inclusive em um formato que abre como planilha, com a licença de uso; a página "Sobre"; o rodapé definitivo, no lugar do aviso de versão inicial; as outras páginas e elementos que ainda faltarem no site.
+- **Não inclui:** e-mails de quem envia e projetos não aprovados, que ficam sempre fora dos dados; o acesso feito para agentes (épico 5); o formulário para adicionar e sugerir mudanças (épico 3).
+- **Depende de:** épicos 1 e 3.
+- **Jornadas:** [3](journeys.md#3-ver-o-que-já-existe-antes-de-construir). Baixar os dados ainda não tem uma jornada própria.
+- **Persona:** [criador](personas.md#criador) e [cidadão](personas.md#cidadão).
+- **Quando:** MVP.
+
+## 8. Destacar projetos bem feitos
 
 - **Capacidade:** ajudar as pessoas a notar projetos de qualidade e com manutenção ativa.
 - **Pronto quando:** uma pessoa reconhece os projetos bem cuidados em uma categoria cheia e entende por que estão em destaque.
@@ -90,7 +101,7 @@ As grandes partes do projeto, na ordem em que devem ser construídas. O MVP tem 
 - **Persona:** [cidadão](personas.md#cidadão) e [criador](personas.md#criador).
 - **Quando:** depois do MVP.
 
-## 8. Notícias, eventos, vagas e financiamento
+## 9. Notícias, eventos, vagas e financiamento
 
 - **Capacidade:** acompanhar o que acontece na civic tech do Brasil, além dos projetos.
 - **Pronto quando:** uma pessoa encontra uma oportunidade ou notícia atual e segue para a fonte.

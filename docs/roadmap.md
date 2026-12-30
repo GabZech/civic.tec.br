@@ -26,7 +26,7 @@ O problema, o público, os limites, as partes do projeto e o visual já estão d
 
 ### 🎯 Próximas funcionalidades
 
-O MVP tem seis partes, nesta ordem, detalhadas nos [épicos](vision/epics.md):
+O MVP tem sete partes, nesta ordem, detalhadas nos [épicos](vision/epics.md):
 
 - [x] **Abastecer o mapa:** reunir e publicar os projetos que já existem. Os 121 primeiros já estão no mapa
 - [x] **Encontrar um projeto:** navegar, filtrar, buscar e ver a página de cada um
@@ -34,6 +34,7 @@ O MVP tem seis partes, nesta ordem, detalhadas nos [épicos](vision/epics.md):
 - [ ] **Manter o mapa em dia:** busca semanal por projetos novos e verificação dos publicados
 - [ ] **Consultar por agentes de IA:** ler todas as informações do mapa
 - [ ] **Aparecer no Google e medir o uso:** ser encontrado por quem busca na internet e saber se o mapa está sendo útil, desde o dia do lançamento
+- [ ] **Baixar os dados e completar o site:** levar os projetos publicados em uma planilha, e terminar o que falta no site, como a página "Sobre" e o rodapé
 
 ### ⚠️ Questões em aberto
 
@@ -79,7 +80,6 @@ O que o épico 3 ainda precisa preparar ou provar:
 - A atualização das cópias prontas logo que uma mudança é aprovada, sem esperar uma publicação.
 - Como ver a área de revisão nas cópias de teste, onde o login do GitHub não funciona.
 - O que as cópias de teste podem conter quando o banco guardar e-mails, porque elas partem de uma cópia do banco real.
-- A cópia aberta dos projetos publicados no repositório, sem dados pessoais.
 
 **Para manter o mapa em dia**
 
@@ -87,6 +87,14 @@ O que o épico 4 ainda precisa preparar ou provar:
 
 - Como os agentes entregam propostas ao site com segurança, sem permissão para publicar, e o tamanho máximo de cada lote.
 - Se a assinatura do Claude dá conta das buscas periódicas, dentro do limite de uso.
+
+**Para baixar os dados e completar o site**
+
+O que o épico 7 ainda precisa preparar ou provar:
+
+- Em quais formatos oferecer os dados, além da planilha.
+- A cópia aberta dos projetos publicados no repositório, sem dados pessoais.
+- Quais páginas ainda faltam, além de "Sobre", e o que entra no rodapé.
 
 **Antes do lançamento**
 
