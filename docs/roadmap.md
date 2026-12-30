@@ -30,8 +30,8 @@ O MVP tem seis partes, nesta ordem, detalhadas nos [épicos](vision/epics.md):
 
 - [x] **Abastecer o mapa:** reunir e publicar os projetos que já existem. Os 121 primeiros já estão no mapa
 - [ ] **Encontrar um projeto:** navegar, buscar e ver a página de cada um. Navegar e filtrar já funcionam; falta a busca
-- [ ] **Receber, analisar e aprovar projetos e mudanças:** o caminho completo de um projeto novo ou de uma mudança, enviados por pessoas sem conta ou encontrados por agentes, até a decisão, inclusive em lotes. Também cobre a correção e a retirada. O primeiro passo é definir o que é uma ferramenta e o que conta como uma
-- [ ] **Manter o mapa em dia:** verificação semanal dos projetos publicados
+- [ ] **Receber, analisar e aprovar projetos e mudanças:** o caminho completo do que as pessoas enviam, sem criar uma conta, até a decisão, inclusive em lotes. Também cobre a correção e a retirada
+- [ ] **Manter o mapa em dia:** busca semanal por projetos novos e verificação dos publicados. O primeiro passo é definir o que é uma ferramenta e o que conta como uma
 - [ ] **Consultar por agentes de IA:** ler todas as informações do mapa
 - [ ] **Aparecer no Google e medir o uso:** ser encontrado por quem busca na internet e saber se o mapa está sendo útil, desde o dia do lançamento
 
@@ -75,13 +75,18 @@ O MVP tem seis partes, nesta ordem, detalhadas nos [épicos](vision/epics.md):
 O que o épico 3 ainda precisa preparar ou provar:
 
 - A estrutura definitiva de um projeto no banco. A atual já cobre segunda categoria, assuntos, vários lugares e formatos, mas não o histórico de mudanças nem os envios.
-- Como os agentes entregam propostas ao site com segurança, sem permissão para publicar, e o tamanho máximo de cada lote.
-- Se a assinatura do Claude dá conta das buscas periódicas, dentro do limite de uso.
 - A fila de aprovação na área de revisão, com histórico para desfazer mudanças, e os avisos no Telegram.
 - A atualização das cópias prontas logo que uma mudança é aprovada, sem esperar uma publicação.
 - Como ver a área de revisão nas cópias de teste, onde o login do GitHub não funciona.
 - O que as cópias de teste podem conter quando o banco guardar e-mails, porque elas partem de uma cópia do banco real.
 - A cópia aberta dos projetos publicados no repositório, sem dados pessoais.
+
+**Para manter o mapa em dia**
+
+O que o épico 4 ainda precisa preparar ou provar:
+
+- Como os agentes entregam propostas ao site com segurança, sem permissão para publicar, e o tamanho máximo de cada lote.
+- Se a assinatura do Claude dá conta das buscas periódicas, dentro do limite de uso.
 
 **Antes do lançamento**
 

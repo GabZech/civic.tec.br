@@ -6,14 +6,14 @@ As grandes partes do projeto, na ordem em que devem ser construídas. O MVP tem 
 
 **Não há número mínimo de projetos nem prazo para o lançamento.** O mapa é lançado cedo e melhora aos poucos, conforme o uso.
 
-**O primeiro épico é [Abastecer o mapa](#1-abastecer-o-mapa).** Ele não depende de nenhum outro, e sem projetos não há o que encontrar. Ele cobre só a carga inicial: tudo o que entra ou muda depois passa pelo [épico 3](#3-receber-analisar-e-aprovar-projetos-e-mudanças).
+**O primeiro épico é [Abastecer o mapa](#1-abastecer-o-mapa).** Ele não depende de nenhum outro, e sem projetos não há o que encontrar. Ele cobre só a carga inicial: depois dela, o que as pessoas enviam entra pelo [épico 3](#3-receber-analisar-e-aprovar-projetos-e-mudanças), e o que os agentes encontram, pelo [épico 4](#4-manter-o-mapa-em-dia).
 
 ## 1. Abastecer o mapa
 
 - **Capacidade:** reunir os projetos que já existem no Brasil e publicá-los com páginas completas.
 - **Pronto quando:** a base inicial está conferida e publicada, com uma página para cada projeto.
 - **Inclui:** a estrutura das informações de um projeto, seguindo a [taxonomia](taxonomy.md); a busca inicial feita por agentes; páginas preparadas com descrição própria.
-- **Não inclui:** a entrada de projetos novos, a aprovação em lotes, a correção e a retirada de projetos publicados (épico 3).
+- **Não inclui:** envios de pessoas, aprovação em lotes, correção e retirada de projetos publicados (épico 3); a busca semanal (épico 4).
 - **Depende de:** nada.
 - **Jornadas:** [5](journeys.md#5-manter-o-mapa-completo-e-atualizado).
 - **Persona:** [quem mantém o mapa](personas.md#quem-mantém-o-mapa).
@@ -32,15 +32,14 @@ As grandes partes do projeto, na ordem em que devem ser construídas. O MVP tem 
 
 ## 3. Receber, analisar e aprovar projetos e mudanças
 
-- **Capacidade:** todo projeto novo ou mudança segue um só caminho, da chegada à decisão, venha de uma pessoa, sem criar uma conta, ou de um agente do mapa.
-- **Primeiro passo:** definir o que é uma ferramenta e o que conta como uma, com exemplos do que entra e do que não entra. Sem isso, a busca traz iniciativas que o público não usa, e cada caso volta para quem mantém o mapa decidir. O ponto de partida é [o que entra no mapa](proposition.md#o-que-entra-no-mapa).
-- **Pronto quando:** alguém envia um projeto ou uma mudança, ou um agente encontra projetos novos, e quem mantém o mapa decide, um a um ou em lotes, sem que envios falsos atrapalhem. O que é aprovado fica publicado sem trabalho manual adicional.
+- **Capacidade:** qualquer pessoa ajuda a completar e corrigir o mapa, sem criar uma conta, e cada envio segue um só caminho, da chegada à decisão.
+- **Pronto quando:** alguém envia um projeto ou uma mudança, e quem mantém o mapa decide, um a um ou em lotes, sem que envios falsos atrapalhem. O que é aprovado fica publicado sem trabalho manual adicional.
 - **Inclui:**
-	- **Chegada:** o formulário para adicionar; o botão "Sugerir mudança" em cada página, que também serve para avisar que um projeto acabou ou pedir sua retirada; um contato, pedido na hora do envio para avisar do resultado; a declaração opcional de que a pessoa faz parte do projeto; a busca semanal por projetos novos, feita por agentes.
-	- **Análise:** a triagem automática e a preparação de cada projeto novo para a decisão.
+	- **Chegada:** o formulário para adicionar; o botão "Sugerir mudança" em cada página, que também serve para avisar que um projeto acabou ou pedir sua retirada; um contato, pedido na hora do envio para avisar do resultado; a declaração opcional de que a pessoa faz parte do projeto.
+	- **Análise:** a triagem automática e a preparação de cada projeto enviado para a decisão.
 	- **Decisão:** a fila de aprovação, também em lotes; um alerta para revisão de cada mudança sugerida.
 	- **Publicação:** a entrada dos projetos aprovados; a correção e a retirada de um projeto publicado.
-- **Não inclui:** a verificação semanal dos projetos já publicados (épico 4); assumir um projeto e aplicar mudanças sem aprovação, ambos [adiados](../roadmap.md#-adiado).
+- **Não inclui:** a busca semanal por projetos novos e a verificação dos já publicados (épico 4); assumir um projeto e aplicar mudanças sem aprovação, ambos [adiados](../roadmap.md#-adiado).
 - **Depende de:** épicos 1 e 2.
 - **Jornadas:** [4](journeys.md#4-tornar-o-próprio-projeto-conhecido) e [5](journeys.md#5-manter-o-mapa-completo-e-atualizado).
 - **Persona:** [criador](personas.md#criador), [cidadão](personas.md#cidadão) e [quem mantém o mapa](personas.md#quem-mantém-o-mapa).
@@ -48,10 +47,11 @@ As grandes partes do projeto, na ordem em que devem ser construídas. O MVP tem 
 
 ## 4. Manter o mapa em dia
 
-- **Capacidade:** os projetos publicados continuam corretos com pouco trabalho humano.
+- **Capacidade:** o mapa cresce e continua correto com pouco trabalho humano.
+- **Primeiro passo:** definir o que é uma ferramenta e o que conta como uma, com exemplos do que entra e do que não entra. Sem isso, a busca traz iniciativas que o público não usa, e cada caso volta para quem mantém o mapa decidir. O ponto de partida é [o que entra no mapa](proposition.md#o-que-entra-no-mapa).
 - **Pronto quando:** o mapa passa um mês atualizado com uma baixa carga horária semanal.
-- **Inclui:** a verificação semanal dos projetos publicados; a sinalização automática de inativos e a retirada do aviso quando voltam; correções de links e descrições feitas pelos agentes do mapa; o alerta quando um projeto muda muito depois de aprovado.
-- **Não inclui:** a busca por projetos novos (épico 3); publicar ou retirar projetos sem aprovação.
+- **Inclui:** a busca semanal por projetos novos, que entram na fila de aprovação do épico 3; a verificação semanal dos projetos publicados; a sinalização automática de inativos e a retirada do aviso quando voltam; correções de links e descrições feitas pelos agentes do mapa; o alerta quando um projeto muda muito depois de aprovado.
+- **Não inclui:** publicar ou retirar projetos sem aprovação.
 - **Depende de:** épicos 1 e 3.
 - **Jornadas:** [5](journeys.md#5-manter-o-mapa-completo-e-atualizado).
 - **Persona:** [quem mantém o mapa](personas.md#quem-mantém-o-mapa).
