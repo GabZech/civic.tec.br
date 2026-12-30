@@ -25,10 +25,11 @@ export function locate(headers: Headers): Location | null {
 
 export const plain = (name: string) => name.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
 
-/** 0 for the same city, 1 for the same state, 2 for the whole country and 3 for other places. */
+/** 0 for the same city, 1 for the whole of the same state, 2 for the whole country and 3 for other places, such as another city of the state. */
 export function nearness(places: string[], here: Location): number {
   const has = (kind: string, name: string) => name !== '' && places.some(place => plain(place) === plain(`${kind}:${name}`));
   if (has('city', here.city)) return 0;
-  if (has('state', here.state)) return 1;
+  const isLocal = places.some(place => place.startsWith('city:')); // its state is listed too, only for the filter
+  if (!isLocal && has('state', here.state)) return 1;
   return places.includes('br') ? 2 : 3;
 }

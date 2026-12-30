@@ -17,14 +17,17 @@ test('without a usable location there is none', () => {
   expect(from('BR', 'SP', '%E0%A4%A')).toEqual({ city: '', state: 'São Paulo' }); // broken encoding
 });
 
-test('the order is city, state, whole country and then other places', () => {
+test('the order is city, whole state, whole country and then other places', () => {
   const here = { city: 'Sao Paulo', state: 'São Paulo' }; // the provider may leave accents out
   expect([
     ['city:São Paulo', 'state:São Paulo'],
-    ['city:Santo André', 'state:São Paulo'],
+    ['state:São Paulo'],
     ['br'],
     ['city:Curitiba', 'state:Paraná'],
   ].map(places => nearness(places, here))).toEqual([0, 1, 2, 3]);
+  // Another city's project is of no use here, even in the same state.
+  expect(nearness(['city:Santo André', 'state:São Paulo'], here)).toBe(3);
+  expect(nearness(['city:Santo André', 'state:São Paulo'], { city: '', state: 'São Paulo' })).toBe(3);
   // The state of São Paulo is not the city, and Rio de Janeiro has both too.
   expect(nearness(['state:São Paulo'], here)).toBe(1);
   expect(nearness(['state:Bahia', 'state:São Paulo'], here)).toBe(1);
