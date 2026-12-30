@@ -44,7 +44,8 @@ Uma organização não entra sozinha: ela aparece como responsável pelos projet
 - **Partidos e candidatos:** uma ferramenta feita para promover um partido ou um candidato não entra, porque o mapa não endossa nenhum. Uma ferramenta dedicada a uma causa entra, e também a que compara candidatos ou partidos.
 - **Vaquinhas e doações:** entram quando o foco é uma causa coletiva, e não necessidades pessoais. As que já estavam no mapa em dezembro de 2026 continuam.
 - **Notícias:** entra um site dedicado a um tema da vida pública, como o De Olho nos Ruralistas. Um jornal geral ou uma reportagem isolada não entra.
-- **Redes sociais e mensagens:** um perfil em rede social ou um grupo de WhatsApp não entra.
+- **Redes sociais e mensagens:** entra um canal, grupo ou perfil que presta sozinho um serviço à vida pública e aceita qualquer pessoa, como um grupo de WhatsApp que avisa sobre enchentes. Não entra o que só divulga uma organização ou outro projeto, nem um grupo de conversa sem essa função.
+- **Código para criar outras ferramentas:** entra quando tem finalidade cívica própria, traz instruções que bastam para usá-lo e pode ser reaproveitado por outras pessoas. Uma biblioteca de uso geral ou o código que só mantém um site específico não entra.
 
 Na dúvida, a análise automática não descarta o projeto: explica o motivo e deixa a decisão para quem mantém o mapa.
 

@@ -43,8 +43,8 @@ As ferramentas já publicadas, a exploração, a busca e o site fechado ao públ
 
 | Etapa | Situação |
 | --- | --- |
-| 1. Definição do que é uma ferramenta e do que conta como uma | Em andamento |
-| 2. Formulário, fila no banco e lista simples na revisão | Não começou |
+| 1. Definição do que é uma ferramenta e do que conta como uma | Escrita, à espera da confirmação da regra de código |
+| 2. Formulário, fila no banco e lista simples na revisão | Prévia em andamento |
 | 3. Lote da meia-noite, com o aviso no Telegram | Não começou |
 | 4. Decisão, publicação, e-mails de resultado, exclusão e contestação | Não começou |
 
@@ -52,4 +52,4 @@ O formulário só pode abrir ao público depois da etapa 4, porque antes dela a 
 
 ## Próximo passo
 
-A definição está em `docs/vision/proposition.md`. Falta quem mantém o mapa decidir quando um código sem site ou aplicativo pronto entra. Depois, preparar a prévia do formulário.
+A definição está em `docs/vision/proposition.md`. A regra sobre código ainda precisa do sim de quem mantém o mapa. A prévia do formulário fica em `preview/`, fora do Git, e precisa ser aprovada antes do código do produto.
